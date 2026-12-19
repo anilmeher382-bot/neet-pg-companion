@@ -14,7 +14,8 @@ window.QUESTION_BANK = [
   "q": "A newborn delivered with shoulder dystocia holds the arm adducted, medially rotated, with the forearm pronated ('waiter's tip'). Which part of the brachial plexus is most likely injured?",
   "subject": "Anatomy",
   "topic": "Brachial plexus injury",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q1"
  },
  {
   "a": 2,
@@ -28,7 +29,8 @@ window.QUESTION_BANK = [
   "q": "Which cranial nerve division passes through the foramen ovale of the sphenoid bone?",
   "subject": "Anatomy",
   "topic": "Skull foramina",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q2"
  },
  {
   "a": 1,
@@ -42,7 +44,8 @@ window.QUESTION_BANK = [
   "q": "An indirect inguinal hernia sac protrudes through the deep inguinal ring. This ring lies in which relation to the inferior epigastric vessels?",
   "subject": "Anatomy",
   "topic": "Inguinal hernia",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q3"
  },
  {
   "a": 3,
@@ -56,7 +59,8 @@ window.QUESTION_BANK = [
   "q": "A patient develops hoarseness after surgery for an aortic arch aneurysm. Which nerve was most likely injured, and around which structure does it loop on the left?",
   "subject": "Anatomy",
   "topic": "Recurrent laryngeal nerve",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q4"
  },
  {
   "a": 2,
@@ -70,7 +74,8 @@ window.QUESTION_BANK = [
   "q": "The portal vein is formed behind the neck of the pancreas by the union of which two veins?",
   "subject": "Anatomy",
   "topic": "Portal vein",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q5"
  },
  {
   "a": 3,
@@ -84,7 +89,8 @@ window.QUESTION_BANK = [
   "q": "Pulmonary surfactant, secreted by type II pneumocytes, primarily prevents alveolar collapse at end-expiration by:",
   "subject": "Physiology",
   "topic": "Surfactant",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q6"
  },
  {
   "a": 0,
@@ -98,7 +104,8 @@ window.QUESTION_BANK = [
   "q": "Antidiuretic hormone increases water reabsorption in the collecting duct mainly by acting on which receptor to insert aquaporin-2 channels?",
   "subject": "Physiology",
   "topic": "ADH action",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q7"
  },
  {
   "a": 2,
@@ -112,7 +119,8 @@ window.QUESTION_BANK = [
   "q": "During isovolumetric contraction of the ventricles, which statement is correct?",
   "subject": "Physiology",
   "topic": "Cardiac cycle",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q8"
  },
  {
   "a": 1,
@@ -126,7 +134,8 @@ window.QUESTION_BANK = [
   "q": "Insulin-stimulated glucose uptake in skeletal muscle and adipose tissue is mediated by translocation of which glucose transporter to the cell membrane?",
   "subject": "Physiology",
   "topic": "Glucose transporters",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q9"
  },
  {
   "a": 0,
@@ -140,7 +149,8 @@ window.QUESTION_BANK = [
   "q": "Central chemoreceptors on the ventral medulla are most directly stimulated by which change?",
   "subject": "Physiology",
   "topic": "Respiratory control",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q10"
  },
  {
   "a": 1,
@@ -154,7 +164,8 @@ window.QUESTION_BANK = [
   "q": "The rate-limiting, regulated step of cholesterol synthesis, inhibited by statins, is catalysed by:",
   "subject": "Biochemistry",
   "topic": "Cholesterol synthesis",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q11"
  },
  {
   "a": 3,
@@ -168,7 +179,8 @@ window.QUESTION_BANK = [
   "q": "The final activation of vitamin D to calcitriol (1,25-dihydroxycholecalciferol) occurs in the kidney by which enzyme?",
   "subject": "Biochemistry",
   "topic": "Vitamin D activation",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q12"
  },
  {
   "a": 0,
@@ -182,7 +194,8 @@ window.QUESTION_BANK = [
   "q": "The rate-limiting enzyme of the urea cycle, allosterically activated by N-acetylglutamate, is:",
   "subject": "Biochemistry",
   "topic": "Urea cycle",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q13"
  },
  {
   "a": 2,
@@ -196,7 +209,8 @@ window.QUESTION_BANK = [
   "q": "Which enzyme catalyses the committed, rate-limiting step of glycolysis, converting fructose-6-phosphate to fructose-1,6-bisphosphate?",
   "subject": "Biochemistry",
   "topic": "Glycolysis regulation",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q14"
  },
  {
   "a": 3,
@@ -210,7 +224,8 @@ window.QUESTION_BANK = [
   "q": "A child with intellectual disability, fair skin and a musty body odour most likely has a deficiency of which enzyme?",
   "subject": "Biochemistry",
   "topic": "Phenylketonuria",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q15"
  },
  {
   "a": 2,
@@ -224,7 +239,8 @@ window.QUESTION_BANK = [
   "q": "Caseating granulomas with central necrosis surrounded by epithelioid cells and Langhans giant cells are characteristic of:",
   "subject": "Pathology",
   "topic": "Granulomatous inflammation",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q16"
  },
  {
   "a": 1,
@@ -238,7 +254,8 @@ window.QUESTION_BANK = [
   "q": "Amyloid deposits stained with Congo red characteristically show which finding under polarised light?",
   "subject": "Pathology",
   "topic": "Amyloidosis",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q17"
  },
  {
   "a": 3,
@@ -252,7 +269,8 @@ window.QUESTION_BANK = [
   "q": "Which feature best distinguishes apoptosis from necrosis?",
   "subject": "Pathology",
   "topic": "Apoptosis",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q18"
  },
  {
   "a": 0,
@@ -266,7 +284,8 @@ window.QUESTION_BANK = [
   "q": "Reed-Sternberg cells in classical Hodgkin lymphoma characteristically express which immunophenotype?",
   "subject": "Pathology",
   "topic": "Hodgkin lymphoma",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q19"
  },
  {
   "a": 1,
@@ -280,7 +299,8 @@ window.QUESTION_BANK = [
   "q": "Liquefactive necrosis is most characteristically seen in which setting?",
   "subject": "Pathology",
   "topic": "Necrosis types",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q20"
  },
  {
   "a": 3,
@@ -294,7 +314,8 @@ window.QUESTION_BANK = [
   "q": "A non-selective beta blocker such as propranolol should be avoided in a patient with bronchial asthma primarily because it can cause:",
   "subject": "Pharmacology",
   "topic": "Beta blockers",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q21"
  },
  {
   "a": 0,
@@ -308,7 +329,8 @@ window.QUESTION_BANK = [
   "q": "The persistent dry cough seen with ACE inhibitors is attributed to accumulation of which mediator?",
   "subject": "Pharmacology",
   "topic": "ACE inhibitors",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q22"
  },
  {
   "a": 2,
@@ -322,7 +344,8 @@ window.QUESTION_BANK = [
   "q": "Warfarin produces anticoagulation by inhibiting which enzyme?",
   "subject": "Pharmacology",
   "topic": "Warfarin mechanism",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q23"
  },
  {
   "a": 3,
@@ -336,7 +359,8 @@ window.QUESTION_BANK = [
   "q": "In organophosphate poisoning, atropine is given primarily to counteract which effects?",
   "subject": "Pharmacology",
   "topic": "Organophosphate poisoning",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q24"
  },
  {
   "a": 1,
@@ -350,7 +374,8 @@ window.QUESTION_BANK = [
   "q": "Which statement about metformin is correct?",
   "subject": "Pharmacology",
   "topic": "Metformin",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q25"
  },
  {
   "a": 1,
@@ -364,7 +389,8 @@ window.QUESTION_BANK = [
   "q": "A man with purulent urethral discharge shows Gram-negative intracellular diplococci within neutrophils on Gram stain. The most likely organism is:",
   "subject": "Microbiology",
   "topic": "Neisseria gonorrhoeae",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q26"
  },
  {
   "a": 2,
@@ -378,7 +404,8 @@ window.QUESTION_BANK = [
   "q": "Cartridge-based nucleic acid amplification testing for Mycobacterium tuberculosis detects rifampicin resistance mainly by identifying mutations in which gene?",
   "subject": "Microbiology",
   "topic": "Tuberculosis drug resistance",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q27"
  },
  {
   "a": 3,
@@ -392,7 +419,8 @@ window.QUESTION_BANK = [
   "q": "During the window period of acute hepatitis B infection, when HBsAg has disappeared and anti-HBs has not yet appeared, which marker is typically detectable?",
   "subject": "Microbiology",
   "topic": "Hepatitis B serology",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q28"
  },
  {
   "a": 0,
@@ -406,7 +434,8 @@ window.QUESTION_BANK = [
   "q": "A patient presents on day 2 of high fever with retro-orbital pain and thrombocytopenia in a dengue-endemic area. Which test is most useful for early confirmation?",
   "subject": "Microbiology",
   "topic": "Dengue diagnosis",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q29"
  },
  {
   "a": 2,
@@ -420,7 +449,8 @@ window.QUESTION_BANK = [
   "q": "A patient with diabetic ketoacidosis develops a black nasal eschar. Biopsy shows broad, ribbon-like, aseptate hyphae branching at right angles. The most likely organism group is:",
   "subject": "Microbiology",
   "topic": "Mucormycosis",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q30"
  },
  {
   "a": 0,
@@ -434,7 +464,8 @@ window.QUESTION_BANK = [
   "q": "Which feature most strongly supports antemortem hanging rather than ligature strangulation?",
   "subject": "Forensic Medicine",
   "topic": "Hanging",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q31"
  },
  {
   "a": 3,
@@ -448,7 +479,8 @@ window.QUESTION_BANK = [
   "q": "Which statement about a dying declaration is correct?",
   "subject": "Forensic Medicine",
   "topic": "Dying declaration",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q32"
  },
  {
   "a": 0,
@@ -462,7 +494,8 @@ window.QUESTION_BANK = [
   "q": "Cherry-red postmortem lividity is classically associated with poisoning by:",
   "subject": "Forensic Medicine",
   "topic": "Carbon monoxide poisoning",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q33"
  },
  {
   "a": 1,
@@ -476,7 +509,8 @@ window.QUESTION_BANK = [
   "q": "Which epiphysis is generally the last to fuse and is therefore useful for estimating age around 21-25 years?",
   "subject": "Forensic Medicine",
   "topic": "Age estimation",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q34"
  },
  {
   "a": 3,
@@ -490,7 +524,8 @@ window.QUESTION_BANK = [
   "q": "A farmer presents with miosis, excessive salivation, bronchorrhoea, diarrhoea, and muscle fasciculations after pesticide exposure. The specific antidote combination is:",
   "subject": "Forensic Medicine",
   "topic": "Organophosphate poisoning",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q35"
  },
  {
   "a": 2,
@@ -504,7 +539,8 @@ window.QUESTION_BANK = [
   "q": "A screening test is positive in 90 of 100 people who truly have the disease. The sensitivity of the test is:",
   "subject": "Community Medicine",
   "topic": "Sensitivity",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q36"
  },
  {
   "a": 0,
@@ -518,7 +554,8 @@ window.QUESTION_BANK = [
   "q": "The measure of association most appropriately calculated from a case-control study is:",
   "subject": "Community Medicine",
   "topic": "Case-control study",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q37"
  },
  {
   "a": 1,
@@ -532,7 +569,8 @@ window.QUESTION_BANK = [
   "q": "Infant mortality rate is defined as deaths of children below 1 year of age per:",
   "subject": "Community Medicine",
   "topic": "Infant mortality rate",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q38"
  },
  {
   "a": 3,
@@ -546,7 +584,8 @@ window.QUESTION_BANK = [
   "q": "Among the following vaccines, which is the most heat-sensitive and requires the strictest cold-chain maintenance?",
   "subject": "Community Medicine",
   "topic": "Cold chain",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q39"
  },
  {
   "a": 1,
@@ -560,7 +599,8 @@ window.QUESTION_BANK = [
   "q": "The duration of quarantine for contacts of an infectious disease is generally based on the:",
   "subject": "Community Medicine",
   "topic": "Quarantine",
-  "exam": "INI-CET"
+  "exam": "INI-CET",
+  "id": "q40"
  },
  {
   "a": 2,
@@ -574,7 +614,8 @@ window.QUESTION_BANK = [
   "q": "A 58-year-old man has crushing central chest pain for 1 hour with sweating. ECG shows ST elevation in leads V1-V4 with reciprocal ST depression in inferior leads. The culprit vessel is most likely the:",
   "subject": "Medicine",
   "topic": "Anterior STEMI",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q41"
  },
  {
   "a": 0,
@@ -588,7 +629,8 @@ window.QUESTION_BANK = [
   "q": "A 19-year-old with type 1 diabetes presents with vomiting, deep rapid breathing, dehydration, blood glucose 480 mg/dL, arterial pH 7.18, bicarbonate 10 mEq/L, and positive urine ketones. The acid-base disorder is:",
   "subject": "Medicine",
   "topic": "Diabetic ketoacidosis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q42"
  },
  {
   "a": 3,
@@ -602,7 +644,8 @@ window.QUESTION_BANK = [
   "q": "A patient with chronic kidney disease has serum potassium 7.1 mEq/L and ECG showing tall peaked T waves with widened QRS complexes. The first drug to stabilise the cardiac membrane is:",
   "subject": "Medicine",
   "topic": "Hyperkalaemia",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q43"
  },
  {
   "a": 1,
@@ -616,7 +659,8 @@ window.QUESTION_BANK = [
   "q": "A 6-year-old boy has periorbital oedema, frothy urine, urine protein 4+, serum albumin 2.0 g/dL, and raised serum cholesterol, with normal blood pressure. The most likely diagnosis is:",
   "subject": "Medicine",
   "topic": "Nephrotic syndrome",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q44"
  },
  {
   "a": 2,
@@ -630,7 +674,8 @@ window.QUESTION_BANK = [
   "q": "A 32-year-old woman has weight loss, palpitations, heat intolerance, diffuse goitre with bruit, and bilateral proptosis. The most likely diagnosis is:",
   "subject": "Medicine",
   "topic": "Graves disease",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q45"
  },
  {
   "a": 0,
@@ -644,7 +689,8 @@ window.QUESTION_BANK = [
   "q": "A 22-year-old man has pain that began around the umbilicus and later shifted to the right iliac fossa, with anorexia, low-grade fever, and tenderness at McBurney point. The most likely diagnosis is:",
   "subject": "Surgery",
   "topic": "Acute appendicitis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q46"
  },
  {
   "a": 1,
@@ -658,7 +704,8 @@ window.QUESTION_BANK = [
   "q": "After chest trauma, a patient has severe dyspnoea, hypotension, absent breath sounds and hyperresonance on the right, with tracheal deviation to the left. Immediate management is:",
   "subject": "Surgery",
   "topic": "Tension pneumothorax",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q47"
  },
  {
   "a": 2,
@@ -672,7 +719,8 @@ window.QUESTION_BANK = [
   "q": "A 55-year-old woman has a hard, irregular breast lump with dimpling and oedema of the overlying skin giving an orange-peel appearance. This skin change is due to:",
   "subject": "Surgery",
   "topic": "Breast carcinoma",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q48"
  },
  {
   "a": 0,
@@ -686,7 +734,8 @@ window.QUESTION_BANK = [
   "q": "An elderly woman presents with small bowel obstruction. Imaging shows pneumobilia and an ectopic gallstone impacted near the ileocaecal valve. The diagnosis is:",
   "subject": "Surgery",
   "topic": "Gallstone ileus",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q49"
  },
  {
   "a": 1,
@@ -700,7 +749,8 @@ window.QUESTION_BANK = [
   "q": "A 65-year-old man presents with progressive painless jaundice, weight loss, pale stools and dark urine. Examination reveals a palpable, non-tender gallbladder. The most likely cause is:",
   "subject": "Surgery",
   "topic": "Courvoisier sign",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q50"
  },
  {
   "a": 1,
@@ -714,7 +764,8 @@ window.QUESTION_BANK = [
   "q": "A 28-year-old woman at 34 weeks of gestation has BP 162/112 mmHg on repeat measurement, headache, blurred vision and 3+ proteinuria. Which drug is most important to prevent eclamptic seizures in this patient?",
   "subject": "Obstetrics & Gynaecology",
   "topic": "Severe pre-eclampsia",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q51"
  },
  {
   "a": 2,
@@ -728,7 +779,8 @@ window.QUESTION_BANK = [
   "q": "A 24-year-old woman with BMI 29 kg/m2 reports oligomenorrhoea, acne and hirsutism. She is not seeking pregnancy and has no contraindication to hormonal therapy. Apart from lifestyle modification, what is the first-line treatment for her menstrual irregularity and hyperandrogenic symptoms?",
   "subject": "Obstetrics & Gynaecology",
   "topic": "Polycystic ovary syndrome",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q52"
  },
  {
   "a": 0,
@@ -742,7 +794,8 @@ window.QUESTION_BANK = [
   "q": "A 30-year-old woman with 7 weeks of amenorrhoea presents with acute lower abdominal pain, shoulder-tip pain, BP 84/50 mmHg and a positive urine pregnancy test. Ultrasound shows free fluid in the abdomen and no intrauterine pregnancy. What is the most appropriate immediate management?",
   "subject": "Obstetrics & Gynaecology",
   "topic": "Ruptured ectopic pregnancy",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q53"
  },
  {
   "a": 3,
@@ -756,7 +809,8 @@ window.QUESTION_BANK = [
   "q": "A woman has heavy vaginal bleeding 20 minutes after vaginal delivery of the placenta, which appears complete. The uterus is soft and boggy and there are no genital tract tears. Which uterotonic is first-line?",
   "subject": "Obstetrics & Gynaecology",
   "topic": "Postpartum haemorrhage",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q54"
  },
  {
   "a": 1,
@@ -770,7 +824,8 @@ window.QUESTION_BANK = [
   "q": "A 32-year-old woman at 32 weeks of gestation presents with painless bright-red vaginal bleeding. The uterus is soft and non-tender and the fetal heart rate is normal. What is the most appropriate next step?",
   "subject": "Obstetrics & Gynaecology",
   "topic": "Placenta praevia",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q55"
  },
  {
   "a": 2,
@@ -784,7 +839,8 @@ window.QUESTION_BANK = [
   "q": "A term newborn is apnoeic with a heart rate of 80/min after drying, warming, positioning the airway and tactile stimulation. What is the next step in resuscitation?",
   "subject": "Paediatrics",
   "topic": "Neonatal resuscitation",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q56"
  },
  {
   "a": 0,
@@ -798,7 +854,8 @@ window.QUESTION_BANK = [
   "q": "An 8-month-old infant presents with 3 days of coryza followed by cough, wheeze, subcostal recession and diffuse crackles. He is feeding poorly but has no apnoea. What is the mainstay of treatment?",
   "subject": "Paediatrics",
   "topic": "Bronchiolitis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q57"
  },
  {
   "a": 3,
@@ -812,7 +869,8 @@ window.QUESTION_BANK = [
   "q": "A 4-year-old child has fever for 6 days, bilateral non-purulent conjunctivitis, cracked red lips with strawberry tongue, a polymorphous rash and a 2 cm cervical lymph node. What is the treatment of choice to reduce coronary artery complications?",
   "subject": "Paediatrics",
   "topic": "Kawasaki disease",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q58"
  },
  {
   "a": 1,
@@ -826,7 +884,8 @@ window.QUESTION_BANK = [
   "q": "An 18-month-old child presents with bow legs, widened wrists, delayed dentition and poor growth. Wrist X-ray shows cupping and fraying of the metaphyses. What is the most appropriate treatment?",
   "subject": "Paediatrics",
   "topic": "Nutritional rickets",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q59"
  },
  {
   "a": 2,
@@ -840,7 +899,8 @@ window.QUESTION_BANK = [
   "q": "A 2-year-old child with acute watery diarrhoea is restless and thirsty, drinks eagerly, has sunken eyes and skin pinch that returns slowly. He is not lethargic. How should he be managed?",
   "subject": "Paediatrics",
   "topic": "Dehydration in diarrhoea",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q60"
  },
  {
   "a": 0,
@@ -854,7 +914,8 @@ window.QUESTION_BANK = [
   "q": "A 3-year-old child presents with fever of 39°C, severe ear pain and a bulging, erythematous tympanic membrane. He has no drug allergy. What is the first-line antibiotic?",
   "subject": "ENT",
   "topic": "Acute otitis media",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q61"
  },
  {
   "a": 3,
@@ -868,7 +929,8 @@ window.QUESTION_BANK = [
   "q": "A 22-year-old man has persistent sneezing, nasal itching, watery rhinorrhoea and pale, boggy inferior turbinates, worse on exposure to dust. Which treatment is most effective for controlling his nasal symptoms?",
   "subject": "ENT",
   "topic": "Allergic rhinitis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q62"
  },
  {
   "a": 1,
@@ -882,7 +944,8 @@ window.QUESTION_BANK = [
   "q": "A 32-year-old woman has progressive bilateral conductive hearing loss with a normal tympanic membrane. Audiometry shows a Carhart notch at 2000 Hz and stapedial reflexes are absent. What is the most likely diagnosis?",
   "subject": "ENT",
   "topic": "Otosclerosis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q63"
  },
  {
   "a": 2,
@@ -896,7 +959,8 @@ window.QUESTION_BANK = [
   "q": "A 58-year-old man who smokes heavily presents with hoarseness persisting for 6 weeks without an upper respiratory infection. What is the most appropriate next step?",
   "subject": "ENT",
   "topic": "Hoarseness and laryngeal cancer",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q64"
  },
  {
   "a": 3,
@@ -910,7 +974,8 @@ window.QUESTION_BANK = [
   "q": "A 45-year-old woman has recurrent episodes of vertigo lasting about 2 hours, with tinnitus, aural fullness and fluctuating low-frequency sensorineural hearing loss in the right ear. What is the most likely diagnosis?",
   "subject": "ENT",
   "topic": "Meniere disease",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q65"
  },
  {
   "a": 2,
@@ -924,7 +989,8 @@ window.QUESTION_BANK = [
   "q": "A 62-year-old woman presents with severe right eye pain, headache, nausea, haloes around lights, a red eye, steamy cornea, a mid-dilated fixed pupil and intraocular pressure of 55 mmHg. Which drug should be given immediately to lower intraocular pressure?",
   "subject": "Ophthalmology",
   "topic": "Acute angle-closure glaucoma",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q66"
  },
  {
   "a": 1,
@@ -938,7 +1004,8 @@ window.QUESTION_BANK = [
   "q": "A 55-year-old man reports flashes of light, a shower of new floaters and a curtain-like shadow progressing across the vision of one eye, without pain. What is the most appropriate action?",
   "subject": "Ophthalmology",
   "topic": "Retinal detachment",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q67"
  },
  {
   "a": 3,
@@ -952,7 +1019,8 @@ window.QUESTION_BANK = [
   "q": "A 5-year-old child presents with night blindness, conjunctival xerosis and foamy triangular Bitot spots on the conjunctiva. What is the deficient nutrient?",
   "subject": "Ophthalmology",
   "topic": "Vitamin A deficiency",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q68"
  },
  {
   "a": 0,
@@ -966,7 +1034,8 @@ window.QUESTION_BANK = [
   "q": "A 70-year-old man has sudden, painless, profound loss of vision in one eye. Funduscopy shows a pale retina with a cherry-red spot at the macula and attenuated retinal arterioles. What is the diagnosis?",
   "subject": "Ophthalmology",
   "topic": "Central retinal artery occlusion",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q69"
  },
  {
   "a": 2,
@@ -980,7 +1049,8 @@ window.QUESTION_BANK = [
   "q": "A 30-year-old man presents with a painful red eye, photophobia, circumcorneal (ciliary) congestion, a small irregular pupil and cells and flare in the anterior chamber. What is the most appropriate treatment under ophthalmology supervision?",
   "subject": "Ophthalmology",
   "topic": "Acute anterior uveitis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q70"
  },
  {
   "a": 1,
@@ -994,7 +1064,8 @@ window.QUESTION_BANK = [
   "q": "A 68-year-old woman falls on an outstretched hand and presents with wrist pain and a dinner-fork deformity. X-ray shows a distal radius fracture with dorsal displacement and dorsal angulation. What is this fracture called?",
   "subject": "Orthopaedics",
   "topic": "Colles fracture",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q71"
  },
  {
   "a": 3,
@@ -1008,7 +1079,8 @@ window.QUESTION_BANK = [
   "q": "A 25-year-old man with a tibial shaft fracture in a cast develops pain out of proportion to the injury, pain on passive stretch of the toes, a tense calf and paraesthesia. What is the most appropriate management?",
   "subject": "Orthopaedics",
   "topic": "Acute compartment syndrome",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q72"
  },
  {
   "a": 0,
@@ -1022,7 +1094,8 @@ window.QUESTION_BANK = [
   "q": "A 62-year-old woman has knee pain worse on walking and climbing stairs, morning stiffness lasting 15 minutes, crepitus and varus deformity. X-ray shows joint space narrowing and osteophytes. What is the most likely diagnosis?",
   "subject": "Orthopaedics",
   "topic": "Knee osteoarthritis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q73"
  },
  {
   "a": 2,
@@ -1036,7 +1109,8 @@ window.QUESTION_BANK = [
   "q": "A 2-month-old girl born by breech delivery has limited hip abduction and a positive Ortolani test. Ultrasound confirms developmental dysplasia of the hip with a dislocated but reducible hip. What is the treatment of choice at this age?",
   "subject": "Orthopaedics",
   "topic": "Developmental dysplasia of hip",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q74"
  },
  {
   "a": 1,
@@ -1050,7 +1124,8 @@ window.QUESTION_BANK = [
   "q": "A 24-year-old man falls on an outstretched hand and has tenderness in the anatomical snuffbox. X-ray shows a fracture of the scaphoid waist. Which complication is he particularly at risk of because of the bone's retrograde blood supply?",
   "subject": "Orthopaedics",
   "topic": "Scaphoid fracture",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q75"
  },
  {
   "a": 1,
@@ -1064,7 +1139,8 @@ window.QUESTION_BANK = [
   "q": "A 28-year-old man presents with intense itching, worse at night, for 3 weeks. His wife has similar symptoms. Examination shows excoriated papules in the finger webs, wrists and genitalia, with short serpiginous burrows. What is the most likely diagnosis?",
   "subject": "Dermatology",
   "topic": "Scabies",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q76"
  },
  {
   "a": 0,
@@ -1078,7 +1154,8 @@ window.QUESTION_BANK = [
   "q": "A 45-year-old woman has painful oral erosions for 2 months followed by flaccid bullae on the trunk that rupture easily. Nikolsky sign is positive. Direct immunofluorescence shows intercellular IgG deposition in the epidermis. Antibodies are most likely directed against:",
   "subject": "Dermatology",
   "topic": "Pemphigus vulgaris",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q77"
  },
  {
   "a": 2,
@@ -1092,7 +1169,8 @@ window.QUESTION_BANK = [
   "q": "A 24-year-old man develops target-like lesions with three zones on the palms and forearms 10 days after an episode of herpes labialis. There is mild lip crusting but no extensive mucosal erosions or skin detachment. The most likely diagnosis is:",
   "subject": "Dermatology",
   "topic": "Erythema multiforme",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q78"
  },
  {
   "a": 3,
@@ -1106,7 +1184,8 @@ window.QUESTION_BANK = [
   "q": "A 68-year-old man has a slowly enlarging pearly papule on the nose for 2 years with a rolled border, surface telangiectasia and central ulceration. It bleeds on minor trauma. The most likely diagnosis is:",
   "subject": "Dermatology",
   "topic": "Basal cell carcinoma",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q79"
  },
  {
   "a": 2,
@@ -1120,7 +1199,8 @@ window.QUESTION_BANK = [
   "q": "A 32-year-old woman has well-demarcated erythematous plaques with silvery scale over elbows and knees, covering less than 5% body surface area, with nail pitting. Which topical agent is a first-line option for limited plaque psoriasis?",
   "subject": "Dermatology",
   "topic": "Psoriasis treatment",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q80"
  },
  {
   "a": 3,
@@ -1134,7 +1214,8 @@ window.QUESTION_BANK = [
   "q": "A 26-year-old man has 8 months of social withdrawal, auditory hallucinations commenting on his actions, and belief that thoughts are being inserted into his mind. There is no mood elevation or depression and no substance use. The most likely diagnosis is:",
   "subject": "Psychiatry",
   "topic": "Schizophrenia",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q81"
  },
  {
   "a": 2,
@@ -1148,7 +1229,8 @@ window.QUESTION_BANK = [
   "q": "A 30-year-old woman has 2 weeks of elevated mood, decreased need for sleep, pressured speech, grandiosity and excessive spending, causing marked impairment. Which feature most supports a manic episode rather than hypomania?",
   "subject": "Psychiatry",
   "topic": "Mania",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q82"
  },
  {
   "a": 0,
@@ -1162,7 +1244,8 @@ window.QUESTION_BANK = [
   "q": "A 78-year-old man, 2 days after hip surgery, becomes acutely confused, inattentive and agitated at night, with fluctuating level of consciousness. He was cognitively normal before admission. The most likely diagnosis is:",
   "subject": "Psychiatry",
   "topic": "Delirium",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q83"
  },
  {
   "a": 1,
@@ -1176,7 +1259,8 @@ window.QUESTION_BANK = [
   "q": "A patient taking sertraline is started on linezolid and develops agitation, hyperthermia, tremor, hyperreflexia and inducible clonus. The most likely syndrome is:",
   "subject": "Psychiatry",
   "topic": "Serotonin syndrome",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q84"
  },
  {
   "a": 3,
@@ -1190,7 +1274,8 @@ window.QUESTION_BANK = [
   "q": "A 22-year-old woman has recurrent intrusive thoughts of contamination that she recognises as excessive, with repetitive hand-washing to relieve anxiety, consuming over an hour daily. First-line treatment includes:",
   "subject": "Psychiatry",
   "topic": "OCD treatment",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q85"
  },
  {
   "a": 0,
@@ -1204,7 +1289,8 @@ window.QUESTION_BANK = [
   "q": "During general anaesthesia with sevoflurane and succinylcholine, a patient develops rising end-tidal CO2 despite hyperventilation, masseter and generalised muscle rigidity, tachycardia and hyperthermia. The specific treatment is:",
   "subject": "Anaesthesia",
   "topic": "Malignant hyperthermia",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q86"
  },
  {
   "a": 2,
@@ -1218,7 +1304,8 @@ window.QUESTION_BANK = [
   "q": "Shortly after a large dose of bupivacaine for a peripheral nerve block, a patient develops perioral numbness, seizures, hypotension and a wide-complex arrhythmia. In addition to airway support and stopping the drug, the specific therapy recommended is:",
   "subject": "Anaesthesia",
   "topic": "Local anaesthetic toxicity",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q87"
  },
  {
   "a": 3,
@@ -1232,7 +1319,8 @@ window.QUESTION_BANK = [
   "q": "Succinylcholine should be avoided in which of the following situations because of risk of life-threatening hyperkalaemia?",
   "subject": "Anaesthesia",
   "topic": "Succinylcholine contraindication",
-  "exam": "Both"
+  "exam": "Both",
+  "id": "q88"
  },
  {
   "a": 0,
@@ -1246,7 +1334,8 @@ window.QUESTION_BANK = [
   "q": "Five minutes after spinal anaesthesia for caesarean section, a patient develops nausea and blood pressure falls from 120/80 to 80/50 mmHg. The primary mechanism is:",
   "subject": "Anaesthesia",
   "topic": "Spinal anaesthesia hypotension",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q89"
  },
  {
   "a": 2,
@@ -1260,7 +1349,8 @@ window.QUESTION_BANK = [
   "q": "A patient with intestinal obstruction and a full stomach requires emergency general anaesthesia. Which technique is most appropriate to reduce aspiration risk during induction?",
   "subject": "Anaesthesia",
   "topic": "Rapid sequence induction",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q90"
  },
  {
   "a": 2,
@@ -1274,7 +1364,8 @@ window.QUESTION_BANK = [
   "q": "A 20-year-old man has a head injury with brief loss of consciousness, a lucid interval, then rapid deterioration. CT head shows a biconvex, lens-shaped hyperdense collection over the temporal region not crossing suture lines. The diagnosis is:",
   "subject": "Radiology",
   "topic": "Epidural haematoma",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q91"
  },
  {
   "a": 0,
@@ -1288,7 +1379,8 @@ window.QUESTION_BANK = [
   "q": "A 40-year-old woman has progressive dysphagia to both solids and liquids with regurgitation of undigested food. Barium swallow shows a dilated oesophagus with smooth tapering at the lower end giving a bird-beak appearance. The most likely diagnosis is:",
   "subject": "Radiology",
   "topic": "Achalasia cardia",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q92"
  },
  {
   "a": 3,
@@ -1302,7 +1394,8 @@ window.QUESTION_BANK = [
   "q": "A tall, thin 22-year-old man presents with sudden pleuritic chest pain and breathlessness. Erect chest X-ray shows a visceral pleural line with absence of lung markings peripheral to it on the right. The diagnosis is:",
   "subject": "Radiology",
   "topic": "Pneumothorax",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q93"
  },
  {
   "a": 1,
@@ -1316,7 +1409,8 @@ window.QUESTION_BANK = [
   "q": "A 16-year-old boy has pain and swelling around the distal femur. X-ray shows a metaphyseal lesion with periosteal reaction in a sunburst pattern and Codman triangle. The most likely diagnosis is:",
   "subject": "Radiology",
   "topic": "Osteosarcoma",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q94"
  },
  {
   "a": 0,
@@ -1330,7 +1424,8 @@ window.QUESTION_BANK = [
   "q": "A 45-year-old woman with right upper quadrant pain has an ultrasound showing echogenic foci in the gallbladder lumen that move with change in posture and cast posterior acoustic shadow. These findings indicate:",
   "subject": "Radiology",
   "topic": "Gallstones ultrasound",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q95"
  },
  {
   "a": 1,
@@ -1344,7 +1439,8 @@ window.QUESTION_BANK = [
   "q": "Minutes after intravenous penicillin, a patient develops urticaria, wheeze, stridor and hypotension. The immediate first-line treatment is:",
   "subject": "Emergency Medicine",
   "topic": "Anaphylaxis",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q96"
  },
  {
   "a": 0,
@@ -1358,7 +1454,8 @@ window.QUESTION_BANK = [
   "q": "After blunt chest trauma, a patient is hypotensive and hypoxic with absent breath sounds and hyperresonance on the right, distended neck veins and tracheal deviation to the left. The immediate next step is:",
   "subject": "Emergency Medicine",
   "topic": "Tension pneumothorax",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q97"
  },
  {
   "a": 3,
@@ -1372,7 +1469,8 @@ window.QUESTION_BANK = [
   "q": "A monitored patient in cardiac arrest has ventricular fibrillation on the monitor. After starting high-quality CPR, the next most important intervention is:",
   "subject": "Emergency Medicine",
   "topic": "VF cardiac arrest ACLS",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q98"
  },
  {
   "a": 2,
@@ -1386,7 +1484,8 @@ window.QUESTION_BANK = [
   "q": "A young man is brought in unconscious with respiratory rate 6/min, pinpoint pupils and needle track marks. The specific antidote to give, alongside airway and ventilatory support, is:",
   "subject": "Emergency Medicine",
   "topic": "Opioid overdose",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q99"
  },
  {
   "a": 1,
@@ -1400,6 +1499,279 @@ window.QUESTION_BANK = [
   "q": "A 30-year-old man has continuous generalised tonic-clonic seizures for 8 minutes without regaining consciousness. Airway, oxygen and IV access are secured and glucose is normal. The first-line drug is:",
   "subject": "Emergency Medicine",
   "topic": "Status epilepticus",
-  "exam": "NEET PG"
+  "exam": "NEET PG",
+  "id": "q100"
+ },
+ {
+  "subject": "Medicine",
+  "topic": "Image: ECG STEMI",
+  "exam": "NEET PG",
+  "q": "The ECG schematic (lead V3) is from a 55-year-old man with 1 hour of crushing chest pain. What is the most likely diagnosis?",
+  "o": [
+   "Anterior ST-elevation myocardial infarction",
+   "Hyperkalaemia",
+   "Atrial fibrillation",
+   "Complete heart block"
+  ],
+  "a": 0,
+  "e": "The trace shows ST-segment elevation merging with the T wave (tombstone pattern) in an anterior lead with ischaemic chest pain, diagnostic of anterior STEMI, usually from LAD occlusion. Hyperkalaemia gives tall peaked T waves without this ST elevation, and AF/heart block are rhythm diagnoses with irregular or dissociated beats. Pearl: ST elevation + chest pain = reperfuse first, ask questions later.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"32\" y1=\"0\" x2=\"32\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"0\" x2=\"48\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"64\" y1=\"0\" x2=\"64\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"112\" y1=\"0\" x2=\"112\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"128\" y1=\"0\" x2=\"128\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"176\" y1=\"0\" x2=\"176\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"192\" y1=\"0\" x2=\"192\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"224\" y1=\"0\" x2=\"224\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"256\" y1=\"0\" x2=\"256\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"272\" y1=\"0\" x2=\"272\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"288\" y1=\"0\" x2=\"288\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"304\" y1=\"0\" x2=\"304\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"320\" y2=\"0\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"16\" x2=\"320\" y2=\"16\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"32\" x2=\"320\" y2=\"32\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"48\" x2=\"320\" y2=\"48\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"80\" x2=\"320\" y2=\"80\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"96\" x2=\"320\" y2=\"96\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"112\" x2=\"320\" y2=\"112\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"128\" x2=\"320\" y2=\"128\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"144\" x2=\"320\" y2=\"144\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"176\" x2=\"320\" y2=\"176\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><polyline points=\"10,120 22,120 28,112 34,120 40,120 44,55 48,120 56,78 80,80 94,120 115,120 115,120 127,120 133,112 139,120 145,120 149,55 153,120 161,78 185,80 199,120 220,120 220,120 232,120 238,112 244,120 250,120 254,55 258,120 266,78 290,80 304,120 325,120\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"12\" y=\"22\" font-size=\"13\" fill=\"#333\">Lead V3</text></svg>",
+  "id": "q101"
+ },
+ {
+  "subject": "Medicine",
+  "topic": "Image: ECG hyperkalaemia",
+  "exam": "NEET PG",
+  "q": "This ECG schematic is from a patient with chronic kidney disease. The tall, narrow, symmetrical T waves most suggest:",
+  "o": [
+   "Hypocalcaemia",
+   "Hyperkalaemia",
+   "Hypokalaemia",
+   "Digoxin effect"
+  ],
+  "a": 1,
+  "e": "Tall, narrow-based, symmetrical 'tented' T waves are the earliest ECG sign of hyperkalaemia, progressing to flattened P waves and widened QRS. Hypokalaemia instead flattens T waves and produces U waves, while digoxin causes scooped ST depression. Pearl: peaked T in CKD = check potassium and give calcium if ECG changes are present.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"32\" y1=\"0\" x2=\"32\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"0\" x2=\"48\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"64\" y1=\"0\" x2=\"64\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"112\" y1=\"0\" x2=\"112\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"128\" y1=\"0\" x2=\"128\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"176\" y1=\"0\" x2=\"176\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"192\" y1=\"0\" x2=\"192\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"224\" y1=\"0\" x2=\"224\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"256\" y1=\"0\" x2=\"256\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"272\" y1=\"0\" x2=\"272\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"288\" y1=\"0\" x2=\"288\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"304\" y1=\"0\" x2=\"304\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"320\" y2=\"0\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"16\" x2=\"320\" y2=\"16\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"32\" x2=\"320\" y2=\"32\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"48\" x2=\"320\" y2=\"48\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"80\" x2=\"320\" y2=\"80\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"96\" x2=\"320\" y2=\"96\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"112\" x2=\"320\" y2=\"112\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"128\" x2=\"320\" y2=\"128\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"144\" x2=\"320\" y2=\"144\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"176\" x2=\"320\" y2=\"176\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><polyline points=\"10,120 24,120 30,110 36,120 42,120 46,60 50,120 62,120 72,45 82,120 115,120 115,120 129,120 135,110 141,120 147,120 151,60 155,120 167,120 177,45 187,120 220,120 220,120 234,120 240,110 246,120 252,120 256,60 260,120 272,120 282,45 292,120 325,120\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/><text x=\"12\" y=\"22\" font-size=\"13\" fill=\"#333\">Lead II</text></svg>",
+  "id": "q102"
+ },
+ {
+  "subject": "Medicine",
+  "topic": "Image: ECG atrial fibrillation",
+  "exam": "Both",
+  "q": "This rhythm strip schematic shows irregularly irregular QRS complexes with no discernible P waves. The rhythm is:",
+  "o": [
+   "Sinus tachycardia",
+   "Atrial flutter",
+   "Atrial fibrillation",
+   "Ventricular tachycardia"
+  ],
+  "a": 2,
+  "e": "An irregularly irregular ventricular response with absent P waves and a fibrillatory baseline is atrial fibrillation. Flutter shows regular saw-tooth flutter waves, sinus tachycardia keeps a P before every QRS, and VT has wide regular complexes. Pearl: irregularly irregular + no P waves = AF; then assess rate, anticoagulation and cause.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#ffffff\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"16\" y1=\"0\" x2=\"16\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"32\" y1=\"0\" x2=\"32\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"48\" y1=\"0\" x2=\"48\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"64\" y1=\"0\" x2=\"64\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"80\" y1=\"0\" x2=\"80\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"96\" y1=\"0\" x2=\"96\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"112\" y1=\"0\" x2=\"112\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"128\" y1=\"0\" x2=\"128\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"144\" y1=\"0\" x2=\"144\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"160\" y1=\"0\" x2=\"160\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"176\" y1=\"0\" x2=\"176\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"192\" y1=\"0\" x2=\"192\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"208\" y1=\"0\" x2=\"208\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"224\" y1=\"0\" x2=\"224\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"256\" y1=\"0\" x2=\"256\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"272\" y1=\"0\" x2=\"272\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"288\" y1=\"0\" x2=\"288\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"304\" y1=\"0\" x2=\"304\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"320\" y1=\"0\" x2=\"320\" y2=\"190\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"0\" x2=\"320\" y2=\"0\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"16\" x2=\"320\" y2=\"16\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"32\" x2=\"320\" y2=\"32\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"48\" x2=\"320\" y2=\"48\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"80\" x2=\"320\" y2=\"80\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"96\" x2=\"320\" y2=\"96\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"112\" x2=\"320\" y2=\"112\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"128\" x2=\"320\" y2=\"128\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"144\" x2=\"320\" y2=\"144\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"160\" x2=\"320\" y2=\"160\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><line x1=\"0\" y1=\"176\" x2=\"320\" y2=\"176\" stroke=\"#f3c6c6\" stroke-width=\"1\"/><polyline points=\"5,120 13,120 17,60 21,120 33,100 45,120 60,120 68,120 72,60 76,120 88,100 100,120 155,120 163,120 167,60 171,120 183,100 195,120 215,120 223,120 227,60 231,120 243,100 255,120 325,120 333,120 337,60 341,120 353,100 365,120\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.5\"/></svg>",
+  "id": "q103"
+ },
+ {
+  "subject": "Pathology",
+  "topic": "Image: peripheral smear",
+  "exam": "NEET PG",
+  "q": "A peripheral blood smear schematic from a child with recurrent painful crises and anaemia shows the crescent-shaped red cells highlighted. The underlying defect is:",
+  "o": [
+   "Deficiency of spectrin",
+   "A point mutation in the beta-globin gene",
+   "Deficiency of G6PD",
+   "Iron deficiency"
+  ],
+  "a": 1,
+  "e": "Crescent/sickle-shaped red cells indicate sickle cell disease, caused by a single point mutation (Glu to Val at position 6) in beta-globin producing HbS, which polymerises when deoxygenated. Spectrin defects cause spherocytes, and G6PD deficiency shows bite/blister cells. Pearl: sickle cells + painful crises = HbS polymerisation.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#fdf0ec\"/><circle cx=\"185\" cy=\"58\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"185\" cy=\"58\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"222\" cy=\"32\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"222\" cy=\"32\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"57\" cy=\"157\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"57\" cy=\"157\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"68\" cy=\"113\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"68\" cy=\"113\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"49\" cy=\"149\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"49\" cy=\"149\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"129\" cy=\"29\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"129\" cy=\"29\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"64\" cy=\"131\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"64\" cy=\"131\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"234\" cy=\"37\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"234\" cy=\"37\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"143\" cy=\"43\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"143\" cy=\"43\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"237\" cy=\"35\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"237\" cy=\"35\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"83\" cy=\"77\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"83\" cy=\"77\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"51\" cy=\"167\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"51\" cy=\"167\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"223\" cy=\"32\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"223\" cy=\"32\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"133\" cy=\"31\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"133\" cy=\"31\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"88\" cy=\"94\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"88\" cy=\"94\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"234\" cy=\"56\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"234\" cy=\"56\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"296\" cy=\"50\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"296\" cy=\"50\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"177\" cy=\"163\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"177\" cy=\"163\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"112\" cy=\"46\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"112\" cy=\"46\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"116\" cy=\"115\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"116\" cy=\"115\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"69\" cy=\"160\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"69\" cy=\"160\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"52\" cy=\"164\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"52\" cy=\"164\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"50\" cy=\"72\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"50\" cy=\"72\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"274\" cy=\"156\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"274\" cy=\"156\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"238\" cy=\"100\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"238\" cy=\"100\" r=\"5\" fill=\"#f6c9c9\"/><circle cx=\"258\" cy=\"169\" r=\"13\" fill=\"#e88\" stroke=\"#c55\"/><circle cx=\"258\" cy=\"169\" r=\"5\" fill=\"#f6c9c9\"/><path d=\"M 54 60 Q 80 38 106 56 Q 80 52 54 60\" fill=\"#b03030\" transform=\"rotate(20 80 60)\"/><path d=\"M 144 110 Q 170 88 196 106 Q 170 102 144 110\" fill=\"#b03030\" transform=\"rotate(-30 170 110)\"/><path d=\"M 224 55 Q 250 33 276 51 Q 250 47 224 55\" fill=\"#b03030\" transform=\"rotate(45 250 55)\"/><path d=\"M 94 150 Q 120 128 146 146 Q 120 142 94 150\" fill=\"#b03030\" transform=\"rotate(10 120 150)\"/><path d=\"M 244 145 Q 270 123 296 141 Q 270 137 244 145\" fill=\"#b03030\" transform=\"rotate(-15 270 145)\"/></svg>",
+  "id": "q104"
+ },
+ {
+  "subject": "Microbiology",
+  "topic": "Image: Gram stain",
+  "exam": "INI-CET",
+  "q": "A Gram-stain schematic of pus shows purple cocci arranged in grape-like clusters. The most likely organism is:",
+  "o": [
+   "Streptococcus pyogenes",
+   "Staphylococcus aureus",
+   "Neisseria gonorrhoeae",
+   "Escherichia coli"
+  ],
+  "a": 1,
+  "e": "Gram-positive (purple) cocci in irregular grape-like clusters are staphylococci; in pus, Staphylococcus aureus is the classic pathogen. Streptococci form chains, gonococci are Gram-negative diplococci, and E. coli is a Gram-negative rod. Pearl: clusters = staphylococci, chains = streptococci.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#f7f2fa\"/><circle cx=\"90\" cy=\"70\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"115\" cy=\"60\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"105\" cy=\"90\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"80\" cy=\"95\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"130\" cy=\"85\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"240\" cy=\"120\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"265\" cy=\"105\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"255\" cy=\"140\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"225\" cy=\"140\" r=\"14\" fill=\"#5b2a86\"/><circle cx=\"280\" cy=\"130\" r=\"14\" fill=\"#5b2a86\"/></svg>",
+  "id": "q105"
+ },
+ {
+  "subject": "Radiology",
+  "topic": "Image: chest X-ray pneumothorax",
+  "exam": "NEET PG",
+  "q": "A chest X-ray schematic shows a visceral pleural line on the left with absent lung markings peripheral to it. The diagnosis is:",
+  "o": [
+   "Pleural effusion",
+   "Pneumothorax",
+   "Lobar consolidation",
+   "Pulmonary oedema"
+  ],
+  "a": 1,
+  "e": "A visible visceral pleural line with hyperlucency and absent vascular markings beyond it defines pneumothorax. Effusion gives basal white opacity with a meniscus, consolidation gives air bronchograms, and oedema gives bilateral perihilar shadowing. Pearl: pleural line + no markings beyond = pneumothorax; tension features need immediate decompression.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#eee\"/><rect x=\"60\" y=\"15\" width=\"200\" height=\"165\" rx=\"18\" fill=\"#222\"/>\n<path d=\"M160 25 L160 175\" stroke=\"#ddd\" stroke-width=\"10\"/>\n<path d=\"M85 45 Q150 35 150 90 Q150 160 95 165 Q75 110 85 45\" fill=\"#555\"/>\n<path d=\"M235 45 Q175 35 172 90 Q175 160 228 165 Q248 110 235 45\" fill=\"#555\"/>\n<path d=\"M205 50 Q240 60 238 120 Q235 160 215 165 Q228 105 205 50\" fill=\"#0a0a0a\"/>\n<path d=\"M205 50 Q228 105 215 165\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/>\n<text x=\"70\" y=\"35\" fill=\"#fff\" font-size=\"12\">R</text><text x=\"238\" y=\"35\" fill=\"#fff\" font-size=\"12\">L</text></svg>",
+  "id": "q106"
+ },
+ {
+  "subject": "Radiology",
+  "topic": "Image: chest X-ray effusion",
+  "exam": "NEET PG",
+  "q": "A chest X-ray schematic shows homogeneous white opacity at the right base with a concave upper border (meniscus) obliterating the costophrenic angle. This is:",
+  "o": [
+   "Pneumothorax",
+   "Pleural effusion",
+   "Cavitary lesion",
+   "Diaphragmatic hernia"
+  ],
+  "a": 1,
+  "e": "Basal homogeneous opacity with a meniscus sign and blunted costophrenic angle is pleural effusion; fluid layers dependently and rises higher laterally. Pneumothorax is black/hyperlucent, the opposite density. Pearl: meniscus + blunted angle = effusion; confirm and tap under ultrasound guidance.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#eee\"/><rect x=\"60\" y=\"15\" width=\"200\" height=\"165\" rx=\"18\" fill=\"#222\"/>\n<path d=\"M160 25 L160 175\" stroke=\"#ddd\" stroke-width=\"10\"/>\n<path d=\"M85 45 Q150 35 150 90 Q150 160 95 165 Q75 110 85 45\" fill=\"#555\"/>\n<path d=\"M235 45 Q175 35 172 90 Q172 130 190 150 L240 165 Q248 110 235 45\" fill=\"#555\"/>\n<path d=\"M78 150 Q130 118 152 140 L152 172 Q100 175 80 168 Z\" fill=\"#e8e8e8\"/>\n<text x=\"70\" y=\"35\" fill=\"#fff\" font-size=\"12\">R</text></svg>",
+  "id": "q107"
+ },
+ {
+  "subject": "Ophthalmology",
+  "topic": "Image: fundus CRAO",
+  "exam": "NEET PG",
+  "q": "A fundus schematic after sudden painless monocular vision loss shows a pale retina with a cherry-red spot at the macula and attenuated arterioles. The diagnosis is:",
+  "o": [
+   "Central retinal vein occlusion",
+   "Central retinal artery occlusion",
+   "Diabetic macular oedema",
+   "Retinal detachment"
+  ],
+  "a": 1,
+  "e": "Retinal pallor from ischaemic swelling with a cherry-red spot (normal choroid showing through the thin fovea) and thread-like arterioles is central retinal artery occlusion, an ocular emergency often embolic. CRVO instead shows dilated tortuous veins with widespread haemorrhages ('blood and thunder'). Pearl: cherry-red spot + pale retina = CRAO; cherry-red spot also appears in Tay-Sachs.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#fff7ee\"/><circle cx=\"160\" cy=\"95\" r=\"88\" fill=\"#e9d8c8\"/><circle cx=\"215\" cy=\"95\" r=\"16\" fill=\"#f4e3b2\"/><line x1=\"160\" y1=\"95\" x2=\"245\" y2=\"95\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"220\" y2=\"155\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"180\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"100\" y2=\"155\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"75\" y2=\"95\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"100\" y2=\"35\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"10\" stroke=\"#a33\" stroke-width=\"2\"/><line x1=\"160\" y1=\"95\" x2=\"220\" y2=\"35\" stroke=\"#a33\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"95\" r=\"11\" fill=\"#c0272d\"/></svg>",
+  "id": "q108"
+ },
+ {
+  "subject": "Orthopaedics",
+  "topic": "Image: fracture diagram",
+  "exam": "Both",
+  "q": "A wrist X-ray schematic after a fall on an outstretched hand shows a distal radius fracture with dorsal displacement of the distal fragment. This is a:",
+  "o": [
+   "Smith fracture",
+   "Colles fracture",
+   "Bennett fracture",
+   "Monteggia fracture"
+  ],
+  "a": 1,
+  "e": "Distal radius fracture with dorsal displacement and angulation after a fall on an outstretched hand is a Colles fracture, giving the dinner-fork deformity. Smith fracture is the reverse (volar displacement, fall on flexed wrist), Bennett involves the thumb metacarpal base, and Monteggia is ulna fracture with radial head dislocation. Pearl: Colles = dorsal, Smith = volar.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#ffffff\"/><rect x=\"120\" y=\"10\" width=\"34\" height=\"95\" fill=\"#e8dcc0\" stroke=\"#999\"/>\n<rect x=\"132\" y=\"105\" width=\"34\" height=\"80\" fill=\"#e8dcc0\" stroke=\"#999\" transform=\"rotate(-14 149 105)\"/>\n<line x1=\"112\" y1=\"105\" x2=\"175\" y2=\"105\" stroke=\"#c0272d\" stroke-width=\"3\"/>\n<text x=\"185\" y=\"60\" font-size=\"12\" fill=\"#333\">radius</text>\n<text x=\"185\" y=\"150\" font-size=\"12\" fill=\"#333\">distal fragment</text>\n<text x=\"185\" y=\"166\" font-size=\"12\" fill=\"#333\">displaced dorsally</text></svg>",
+  "id": "q109"
+ },
+ {
+  "subject": "Radiology",
+  "topic": "Image: CT head extradural",
+  "exam": "NEET PG",
+  "q": "A CT head schematic after head injury shows a biconvex (lens-shaped) hyperdense collection that does not cross suture lines. The diagnosis is:",
+  "o": [
+   "Subdural haematoma",
+   "Extradural haematoma",
+   "Subarachnoid haemorrhage",
+   "Cerebral contusion"
+  ],
+  "a": 1,
+  "e": "A biconvex, lens-shaped collection limited by suture lines is an extradural (epidural) haematoma, classically from middle meningeal artery rupture with a lucid interval. Subdural blood is crescent-shaped, crosses sutures and follows the brain contour. Pearl: lens = extradural (arterial); crescent = subdural (venous).",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#f4f4f4\"/><ellipse cx=\"160\" cy=\"95\" rx=\"105\" ry=\"82\" fill=\"#d9d9d9\" stroke=\"#888\" stroke-width=\"6\"/>\n<ellipse cx=\"160\" cy=\"95\" rx=\"88\" ry=\"66\" fill=\"#b9b9b9\"/>\n<path d=\"M238 55 Q268 95 238 138 Q222 95 238 55\" fill=\"#f2f2f2\" stroke=\"#666\"/>\n<path d=\"M150 40 Q165 95 150 150\" stroke=\"#888\" fill=\"none\"/></svg>",
+  "id": "q110"
+ },
+ {
+  "subject": "Physiology",
+  "topic": "Image: flow-volume loop",
+  "exam": "INI-CET",
+  "q": "A flow-volume loop schematic shows a scooped-out expiratory limb with reduced peak flow. This pattern indicates:",
+  "o": [
+   "Restrictive lung disease",
+   "Obstructive lung disease",
+   "Upper airway obstruction with flattened loop",
+   "Normal spirometry"
+  ],
+  "a": 1,
+  "e": "Expiratory flow limitation from narrowed airways scoops the expiratory limb of the flow-volume loop in obstructive diseases such as asthma and COPD, with reduced FEV1/FVC. Restriction gives a small but normally shaped loop, and fixed upper-airway obstruction flattens both limbs. Pearl: scooped = obstructive; small loop = restrictive.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#ffffff\"/><line x1=\"60\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#333\"/><line x1=\"60\" y1=\"15\" x2=\"60\" y2=\"175\" stroke=\"#333\"/>\n<path d=\"M70 95 Q120 20 175 35 Q235 55 265 95\" fill=\"none\" stroke=\"#245b91\" stroke-width=\"3\"/>\n<path d=\"M265 95 Q200 108 150 112 Q95 118 70 95\" fill=\"none\" stroke=\"#c0272d\" stroke-width=\"3\"/>\n<text x=\"235\" y=\"88\" font-size=\"12\">Volume</text><text x=\"66\" y=\"28\" font-size=\"12\">Flow</text>\n<text x=\"150\" y=\"140\" font-size=\"12\" fill=\"#c0272d\">scooped expiratory limb</text></svg>",
+  "id": "q111"
+ },
+ {
+  "subject": "Biochemistry",
+  "topic": "Image: pedigree chart",
+  "exam": "INI-CET",
+  "q": "A pedigree schematic shows affected individuals in every generation, males and females equally affected, with male-to-male transmission. The inheritance pattern is:",
+  "o": [
+   "Autosomal recessive",
+   "Autosomal dominant",
+   "X-linked recessive",
+   "Mitochondrial"
+  ],
+  "a": 1,
+  "e": "Vertical transmission in every generation, equal sex involvement and male-to-male transmission define autosomal dominant inheritance; each child of an affected parent has a 50% risk. X-linked recessive cannot show male-to-male transmission, and recessive disorders often skip generations. Pearl: every generation + male-to-male = autosomal dominant.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#ffffff\"/><rect x=\"69\" y=\"29\" width=\"22\" height=\"22\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"40\" r=\"12\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"91\" y1=\"40\" x2=\"118\" y2=\"40\" stroke=\"#222\"/><line x1=\"105\" y1=\"40\" x2=\"105\" y2=\"75\" stroke=\"#222\"/><line x1=\"60\" y1=\"75\" x2=\"200\" y2=\"75\" stroke=\"#222\"/><circle cx=\"60\" cy=\"100\" r=\"12\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"94\" y=\"89\" width=\"22\" height=\"22\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"155\" cy=\"100\" r=\"12\" fill=\"#222\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"189\" y=\"89\" width=\"22\" height=\"22\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"60\" y1=\"75\" x2=\"60\" y2=\"88\" stroke=\"#222\"/><line x1=\"105\" y1=\"75\" x2=\"105\" y2=\"89\" stroke=\"#222\"/><line x1=\"155\" y1=\"75\" x2=\"155\" y2=\"88\" stroke=\"#222\"/><line x1=\"200\" y1=\"75\" x2=\"200\" y2=\"89\" stroke=\"#222\"/><text x=\"40\" y=\"160\" font-size=\"12\">Filled = affected. Both sexes affected, every generation.</text></svg>",
+  "id": "q112"
+ },
+ {
+  "subject": "Pathology",
+  "topic": "Histopathology: Reed-Sternberg cell",
+  "exam": "Both",
+  "q": "A histopathology slide schematic of a lymph node shows a large binucleate cell with prominent inclusion-like nucleoli ('owl-eye' appearance) in a mixed inflammatory background. The diagnosis is:",
+  "o": [
+   "Non-Hodgkin lymphoma",
+   "Classical Hodgkin lymphoma",
+   "Reactive follicular hyperplasia",
+   "Metastatic carcinoma"
+  ],
+  "a": 1,
+  "e": "The binucleate Reed-Sternberg cell with mirror-image nuclei and prominent eosinophilic nucleoli ('owl eyes'), sitting in a reactive background of lymphocytes, eosinophils and plasma cells, defines classical Hodgkin lymphoma; the cells are CD15+ CD30+. Pearl: owl-eye binucleate cell = Reed-Sternberg = Hodgkin lymphoma.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#fdf4f8\"/><circle cx=\"160\" cy=\"95\" r=\"58\" fill=\"#f2c9d8\" stroke=\"#a55\" stroke-width=\"2\"/>\n<circle cx=\"138\" cy=\"88\" r=\"24\" fill=\"#7a3b69\"/><circle cx=\"184\" cy=\"88\" r=\"24\" fill=\"#7a3b69\"/>\n<circle cx=\"138\" cy=\"88\" r=\"8\" fill=\"#e8b4d8\"/><circle cx=\"184\" cy=\"88\" r=\"8\" fill=\"#e8b4d8\"/>\n<circle cx=\"70\" cy=\"50\" r=\"12\" fill=\"#c9a0dc\"/><circle cx=\"255\" cy=\"45\" r=\"12\" fill=\"#c9a0dc\"/><circle cx=\"60\" cy=\"145\" r=\"12\" fill=\"#c9a0dc\"/><circle cx=\"260\" cy=\"150\" r=\"12\" fill=\"#c9a0dc\"/>\n<text x=\"78\" y=\"182\" font-size=\"12\">Histopathology slide schematic (lymph node)</text></svg>",
+  "id": "q113"
+ },
+ {
+  "subject": "Pathology",
+  "topic": "Histopathology: caseating granuloma",
+  "exam": "Both",
+  "q": "A histopathology slide schematic shows a granuloma with central caseous necrosis, surrounded by epithelioid cells, with a multinucleate giant cell whose nuclei are arranged in a horseshoe at the periphery. The most likely cause is:",
+  "o": [
+   "Sarcoidosis",
+   "Tuberculosis",
+   "Crohn disease",
+   "Foreign body reaction"
+  ],
+  "a": 1,
+  "e": "Caseating granulomas with Langhans giant cells (nuclei in a peripheral horseshoe) are the hallmark of tuberculosis. Sarcoid and Crohn granulomas are typically non-caseating, and foreign-body giant cells have haphazardly scattered nuclei. Pearl: caseation + Langhans giant cell = TB until proven otherwise.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#fdf8f0\"/><circle cx=\"150\" cy=\"95\" r=\"72\" fill=\"#e6c9a8\" stroke=\"#a87\" stroke-width=\"2\"/>\n<circle cx=\"150\" cy=\"95\" r=\"38\" fill=\"#f7ead2\"/>\n<text x=\"118\" y=\"99\" font-size=\"11\" fill=\"#876\">caseous centre</text>\n<circle cx=\"238\" cy=\"70\" r=\"34\" fill=\"#f2c9d8\" stroke=\"#a55\"/><circle cx=\"214\" cy=\"61\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"222\" cy=\"50\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"235\" cy=\"44\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"249\" cy=\"47\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"260\" cy=\"56\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"264\" cy=\"70\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"260\" cy=\"84\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"249\" cy=\"93\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"235\" cy=\"96\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"222\" cy=\"90\" r=\"6\" fill=\"#5b2a86\"/><circle cx=\"214\" cy=\"79\" r=\"6\" fill=\"#5b2a86\"/>\n<text x=\"55\" y=\"182\" font-size=\"12\">Histopathology slide schematic (lung)</text></svg>",
+  "id": "q114"
+ },
+ {
+  "subject": "Pathology",
+  "topic": "Histopathology: signet ring cells",
+  "exam": "NEET PG",
+  "q": "A histopathology slide schematic of a gastric biopsy shows tumour cells with a large intracytoplasmic mucin vacuole pushing the nucleus to the periphery. These are:",
+  "o": [
+   "Psammoma bodies",
+   "Signet ring cells of diffuse gastric adenocarcinoma",
+   "Reed-Sternberg cells",
+   "Anitschkov cells"
+  ],
+  "a": 1,
+  "e": "A mucin vacuole that distends the cytoplasm and flattens the nucleus against the cell membrane creates the signet-ring appearance of diffuse-type gastric adenocarcinoma, often with loss of E-cadherin (CDH1) and linitis plastica. Pearl: signet ring cell = diffuse gastric cancer; think CDH1 and leather-bottle stomach.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#f4f8fc\"/><circle cx=\"90\" cy=\"70\" r=\"30\" fill=\"#eef3f8\" stroke=\"#89a\"/><circle cx=\"90\" cy=\"70\" r=\"21\" fill=\"#ffffff\"/><ellipse cx=\"112\" cy=\"84\" rx=\"9\" ry=\"6\" fill=\"#5b2a86\" transform=\"rotate(35 112 84)\"/><circle cx=\"160\" cy=\"60\" r=\"30\" fill=\"#eef3f8\" stroke=\"#89a\"/><circle cx=\"160\" cy=\"60\" r=\"21\" fill=\"#ffffff\"/><ellipse cx=\"182\" cy=\"74\" rx=\"9\" ry=\"6\" fill=\"#5b2a86\" transform=\"rotate(35 182 74)\"/><circle cx=\"235\" cy=\"75\" r=\"30\" fill=\"#eef3f8\" stroke=\"#89a\"/><circle cx=\"235\" cy=\"75\" r=\"21\" fill=\"#ffffff\"/><ellipse cx=\"257\" cy=\"89\" rx=\"9\" ry=\"6\" fill=\"#5b2a86\" transform=\"rotate(35 257 89)\"/><circle cx=\"110\" cy=\"135\" r=\"30\" fill=\"#eef3f8\" stroke=\"#89a\"/><circle cx=\"110\" cy=\"135\" r=\"21\" fill=\"#ffffff\"/><ellipse cx=\"132\" cy=\"149\" rx=\"9\" ry=\"6\" fill=\"#5b2a86\" transform=\"rotate(35 132 149)\"/><circle cx=\"190\" cy=\"130\" r=\"30\" fill=\"#eef3f8\" stroke=\"#89a\"/><circle cx=\"190\" cy=\"130\" r=\"21\" fill=\"#ffffff\"/><ellipse cx=\"212\" cy=\"144\" rx=\"9\" ry=\"6\" fill=\"#5b2a86\" transform=\"rotate(35 212 144)\"/><circle cx=\"260\" cy=\"140\" r=\"30\" fill=\"#eef3f8\" stroke=\"#89a\"/><circle cx=\"260\" cy=\"140\" r=\"21\" fill=\"#ffffff\"/><ellipse cx=\"282\" cy=\"154\" rx=\"9\" ry=\"6\" fill=\"#5b2a86\" transform=\"rotate(35 282 154)\"/><text x=\"62\" y=\"182\" font-size=\"12\">Histopathology slide schematic (stomach)</text></svg>",
+  "id": "q115"
+ },
+ {
+  "subject": "Pathology",
+  "topic": "Histopathology: psammoma bodies",
+  "exam": "INI-CET",
+  "q": "A histopathology slide schematic of a thyroid tumour shows papillary structures with round, concentrically laminated calcified bodies. These bodies are called:",
+  "o": [
+   "Negri bodies",
+   "Psammoma bodies",
+   "Councilman bodies",
+   "Mallory bodies"
+  ],
+  "a": 1,
+  "e": "Concentrically laminated calcifications are psammoma bodies, a classic feature of papillary thyroid carcinoma (also seen in serous ovarian carcinoma and meningioma). Papillary thyroid cancer also shows orphan-Annie-eye nuclei and nuclear grooves. Pearl: psammoma bodies + papillae = papillary thyroid carcinoma.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#faf5fd\"/><circle cx=\"100\" cy=\"70\" r=\"26\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"100\" cy=\"70\" r=\"20\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"100\" cy=\"70\" r=\"14\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"100\" cy=\"70\" r=\"8\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"190\" cy=\"55\" r=\"20\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"190\" cy=\"55\" r=\"14\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"190\" cy=\"55\" r=\"8\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"105\" r=\"28\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"105\" r=\"22\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"105\" r=\"16\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"250\" cy=\"105\" r=\"10\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"135\" r=\"22\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"135\" r=\"16\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"140\" cy=\"135\" r=\"10\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"225\" cy=\"150\" r=\"16\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><circle cx=\"225\" cy=\"150\" r=\"10\" fill=\"none\" stroke=\"#7a5aa0\" stroke-width=\"2.5\"/><path d=\"M40 160 Q110 110 170 150 Q240 185 300 140\" fill=\"none\" stroke=\"#c58\" stroke-width=\"5\"/><text x=\"52\" y=\"182\" font-size=\"12\">Histopathology slide schematic (thyroid)</text></svg>",
+  "id": "q116"
+ },
+ {
+  "subject": "Pathology",
+  "topic": "Histopathology: glomerular crescent",
+  "exam": "NEET PG",
+  "q": "A histopathology slide schematic of a glomerulus shows proliferation of parietal epithelial cells and macrophages filling Bowman's space in a crescent shape, compressing the tuft. This finding indicates:",
+  "o": [
+   "Minimal change disease",
+   "Rapidly progressive glomerulonephritis",
+   "Diabetic nephropathy",
+   "Membranous nephropathy"
+  ],
+  "a": 1,
+  "e": "Cellular crescents in Bowman's space are the histological hallmark of rapidly progressive (crescentic) glomerulonephritis, causing rapid loss of renal function; causes include anti-GBM disease, ANCA vasculitis and immune-complex disease. Pearl: crescent = RPGN = treat urgently, do not wait.",
+  "svg": "<svg viewBox=\"0 0 320 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect width=\"320\" height=\"190\" fill=\"#fdf4f4\"/><circle cx=\"160\" cy=\"95\" r=\"75\" fill=\"#f6dede\" stroke=\"#a55\" stroke-width=\"2\"/>\n<path d=\"M95 55 Q160 5 228 52 Q190 78 160 72 Q122 78 95 55\" fill=\"#c0392b\"/>\n<circle cx=\"135\" cy=\"105\" r=\"26\" fill=\"#e88\"/><circle cx=\"185\" cy=\"110\" r=\"24\" fill=\"#e88\"/><circle cx=\"160\" cy=\"140\" r=\"22\" fill=\"#e88\"/>\n<text x=\"196\" y=\"42\" font-size=\"12\" fill=\"#c0392b\">crescent</text>\n<text x=\"52\" y=\"185\" font-size=\"12\">Histopathology slide schematic (kidney glomerulus)</text></svg>",
+  "id": "q117"
  }
 ];
