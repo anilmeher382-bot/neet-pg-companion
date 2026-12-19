@@ -25,13 +25,13 @@ input[type=checkbox]{width:19px;height:19px;accent-color:var(--accent)}
 .choice{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border:1px solid var(--line);background:white;border-radius:10px;color:var(--ink)}
 .choice:disabled{opacity:1}.correct{border-color:var(--good);background:#eaf7f0}.wrong{border-color:#b54747;background:#fff0f0}
 section[hidden]{display:none}.timer{font-size:42px;text-align:center;font-weight:650;margin:15px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid2 input,.grid2 select{width:100%}.chart{display:flex;align-items:flex-end;gap:6px;height:110px;margin:12px 0 4px}.chart div{flex:1;text-align:center}.chart i{display:block;background:var(--accent);border-radius:6px 6px 0 0;min-height:3px;margin:0 auto;width:70%}.entry{padding:10px 0;border-bottom:1px solid var(--line)}.entry:last-child{border:0}label.small{display:block;font-size:12px;color:var(--muted);margin:0 0 4px}footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid2 input,.grid2 select{width:100%}.chart{display:flex;align-items:flex-end;gap:6px;height:110px;margin:12px 0 4px}.chart div{flex:1;text-align:center}.chart i{display:block;background:var(--accent);border-radius:6px 6px 0 0;min-height:3px;margin:0 auto;width:70%}.entry{padding:10px 0;border-bottom:1px solid var(--line)}.entry:last-child{border:0}label.small{display:block;font-size:12px;color:var(--muted);margin:0 0 4px}.flashcard{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#eef4fb;border:2px solid var(--accent);border-radius:16px;padding:22px;margin:14px 0;cursor:pointer}.flashcard .fcText{font-size:20px;font-weight:600;line-height:1.45}.flashcard.back{background:#eaf7f0;border-color:var(--good)}footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
 </style></head>
 <body>
 <header><h1>NEET PG Companion</h1><p>NEET PG • INI-CET study planner</p></header>
 <main>
 <div class="panel stats"><div class="stat"><b id="streak">0</b><span class="muted">Day streak</span></div><div class="stat"><b id="weekHours">0h</b><span class="muted">Hours this week</span></div><div class="stat"><b id="due">0</b><span class="muted">Topics to revise</span></div></div>
-<nav id="nav"><button class="active" data-tab="today">Today</button><button data-tab="subjects">Subjects</button><button data-tab="mcq">MCQs</button><button data-tab="revision">Revision</button><button data-tab="progress">Progress</button><button data-tab="mocks">Mocks</button></nav>
+<nav id="nav"><button class="active" data-tab="today">Today</button><button data-tab="subjects">Subjects</button><button data-tab="mcq">MCQs</button><button data-tab="revision">Revision</button><button data-tab="progress">Progress</button><button data-tab="mocks">Mocks</button><button data-tab="flash">Flashcards</button></nav>
 <section id="today">
 <div class="panel"><div class="row"><b>Exam countdown</b><b id="daysLeft">Set date</b></div><div class="row" style="margin-top:10px"><input type="date" id="examDate" style="flex:1"><button class="primary" id="saveExam">Save</button></div><p class="muted" id="examNote">Set your NEET PG / INI-CET exam date to see days left.</p></div>
 <div class="panel"><div class="row"><b>Today's study goal</b><span class="muted" id="goalText">0 / 8 h</span></div><div class="bar"><span id="goalBar" style="width:0%"></span></div><div class="row"><input type="number" id="dailyGoal" min="1" max="16" step="0.5" style="width:90px"><span class="muted">hours/day</span><button class="btn" id="saveGoal">Set goal</button></div></div>
@@ -66,9 +66,24 @@ section[hidden]{display:none}.timer{font-size:42px;text-align:center;font-weight
 <button class="primary" id="addMock" style="margin-top:12px;width:100%">Add mock result</button><p class="muted">Score is calculated as +4 for correct, −1 for wrong (max 800).</p></div>
 <div class="panel"><b>Mock history</b><div id="mockList"></div></div>
 </section>
+<section id="flash" hidden>
+<div class="panel"><div class="row"><b>Flashcards</b><span class="muted" id="fcCount"></span></div>
+<p class="muted">High-yield one-liners in original wording. Tap the card to flip it.</p>
+<div class="row" style="flex-wrap:wrap"><select id="fcSubject" style="flex:1"></select><button class="btn" id="fcShuffle">Shuffle</button></div>
+<p class="muted" id="fcCounts" style="margin:10px 0 0"></p>
+<div class="flashcard" id="fcCard"><div class="muted" id="fcMeta"></div><div class="fcText" id="fcText"></div><div class="muted" id="fcHint" style="margin-top:12px">Tap to reveal answer</div></div>
+<div class="row"><button class="btn" id="fcDont" style="flex:1">Don't know</button><button class="primary" id="fcKnow" style="flex:1">Know</button></div>
+</div>
+<div class="panel"><b>Add your own flashcard</b>
+<div style="margin-top:10px"><label class="small">Front (question)</label><input type="text" id="fcFront" style="width:100%" placeholder="e.g. Most common cause of ...?"></div>
+<div style="margin-top:10px"><label class="small">Back (answer)</label><input type="text" id="fcBack" style="width:100%" placeholder="Answer"></div>
+<div style="margin-top:10px"><label class="small">Subject</label><select id="fcAddSubject" style="width:100%"></select></div>
+<button class="primary" id="fcAdd" style="margin-top:12px;width:100%">Add flashcard</button></div>
+</section>
 <footer>NEET PG Companion • Track daily study, subjects, revisions and mocks</footer>
 </main>
 <script src="questions.js"></script>
+<script src="flashcards.js"></script>
 <script>
 const subjects=['Anatomy','Physiology','Biochemistry','Pathology','Pharmacology','Microbiology','Forensic Medicine','Community Medicine','Medicine','Surgery','Obstetrics & Gynaecology','Paediatrics','ENT','Ophthalmology','Orthopaedics','Dermatology','Psychiatry','Anaesthesia','Radiology','Emergency Medicine'];
 const qs=[
@@ -78,9 +93,9 @@ const qs=[
 {q:'Ferritin primarily functions as:',o:['Iron storage protein','Iron transport protein','Heme-degrading enzyme','Copper transporter'],a:0,e:'Ferritin stores iron intracellularly; transferrin transports iron in plasma.'},
 {q:'Acanthocytes are RBCs with:',o:['Uniform short projections','Irregularly spaced projections','Target appearance','Spherical shape'],a:1,e:'Acanthocytes (spur cells) have irregularly spaced, variably sized thorn-like projections.'}
 ];
-const defaultState={tasks:['Study main topic','Make concise notes','Solve 50 MCQs','Revise yesterday’s topic','Review image-based questions'].map(t=>({t,done:false})),completed:[],attempted:0,correct:0,revisions:[],logs:[],mocks:[],subjectStatus:{},examDate:'',dailyGoal:8,pyqPapers:{}};
+const defaultState={tasks:['Study main topic','Make concise notes','Solve 50 MCQs','Revise yesterday’s topic','Review image-based questions'].map(t=>({t,done:false})),completed:[],attempted:0,correct:0,revisions:[],logs:[],mocks:[],subjectStatus:{},examDate:'',dailyGoal:8,pyqPapers:{},flashStatus:{},customCards:[]};
 let state;try{state={...defaultState,...JSON.parse(localStorage.getItem('neetpg-state')||'{}')}}catch{state=structuredClone(defaultState)}
-state.pyqPapers=state.pyqPapers||{};state.logs=state.logs||[];state.mocks=state.mocks||[];state.subjectStatus=state.subjectStatus||{};state.dailyGoal=state.dailyGoal||8;(state.completed||[]).forEach(s=>{if(!state.subjectStatus[s])state.subjectStatus[s]={status:'Completed',confidence:3}});
+state.pyqPapers=state.pyqPapers||{};state.flashStatus=state.flashStatus||{};state.customCards=state.customCards||[];state.logs=state.logs||[];state.mocks=state.mocks||[];state.subjectStatus=state.subjectStatus||{};state.dailyGoal=state.dailyGoal||8;(state.completed||[]).forEach(s=>{if(!state.subjectStatus[s])state.subjectStatus[s]={status:'Completed',confidence:3}});
 function todayKey(d=new Date()){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 function save(){localStorage.setItem('neetpg-state',JSON.stringify(state));render()}
 const $=id=>document.getElementById(id);
@@ -116,7 +131,7 @@ $('mockDate').value=todayKey();
 $('addMock').onclick=()=>{let name=$('mockName').value.trim()||'Mock test',c=+$('mockCorrect').value||0,w=+$('mockWrong').value||0;if(c+w>200){alert('Correct + wrong cannot exceed 200.');return}state.mocks.push({name,date:$('mockDate').value||todayKey(),correct:c,wrong:w,pct:$('mockPct').value,score:c*4-w});$('mockName').value='';$('mockCorrect').value='';$('mockWrong').value='';$('mockPct').value='';save()};
 $('exportData').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'}));a.download='neet-pg-progress-backup.json';a.click()};
 $('importData').onchange=e=>{let f=e.target.files[0];if(!f)return;f.text().then(t=>{try{state={...structuredClone(defaultState),...JSON.parse(t)};save();alert('Backup imported.')}catch{alert('That file could not be imported.')}})};
-$('nav').onclick=e=>{let b=e.target.closest('button[data-tab]');if(!b)return;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));['today','subjects','mcq','revision','progress','mocks'].forEach(id=>$(id).hidden=id!==b.dataset.tab)};
+$('nav').onclick=e=>{let b=e.target.closest('button[data-tab]');if(!b)return;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));['today','subjects','mcq','revision','progress','mocks','flash'].forEach(id=>$(id).hidden=id!==b.dataset.tab)};
 $('addTask').onclick=()=>{let v=$('taskInput').value.trim();if(v){state.tasks.push({t:v,done:false});$('taskInput').value='';save()}};
 $('addRevision').onclick=()=>{let v=$('topic').value.trim();if(!v)return;let d=new Date();let dates=[1,7,30].map(x=>{let z=new Date(d);z.setDate(z.getDate()+x);return z.toLocaleDateString()});state.revisions.push({topic:v,dates});$('topic').value='';save()};
 const bank=qs.map(q=>({subject:'Mixed',topic:'High-yield basics',...q})).concat(window.QUESTION_BANK||[]);
@@ -127,11 +142,23 @@ function question(){answered=false;if(!order.length){$('question').textContent='
 $('qSubject').innerHTML='';['All subjects'].concat(subjects).forEach(s=>{let o=document.createElement('option');o.textContent=s;$('qSubject').append(o)});
 $('qSubject').onchange=applyFilter;
 $('qShuffle').onclick=applyFilter;
-$('next').onclick=()=>{qi++;question()};$('reset').onclick=()=>{if(confirm('Clear all saved progress on this device?')){state=structuredClone(defaultState);sessionAtt=0;sessionCorr=0;save();applyFilter()}};
+$('next').onclick=()=>{qi++;question()};$('reset').onclick=()=>{if(confirm('Clear all saved progress on this device?')){state=structuredClone(defaultState);sessionAtt=0;sessionCorr=0;save();applyFilter();fcApply()}};
+let fcOrder=[],fcI=0,fcFlipped=false;
+function fcDeck(){return (window.FLASHCARDS||[]).concat(state.customCards||[])}
+function fcKey(c){return c.subject+'|'+c.front}
+function fcApply(){let f=$('fcSubject').value;fcOrder=shuffled(fcDeck().filter(c=>f==='All subjects'||c.subject===f));fcI=0;fcShow()}
+function fcShow(){fcFlipped=false;let deck=fcDeck();let known=deck.filter(c=>state.flashStatus[fcKey(c)]==='know').length;let review=deck.filter(c=>state.flashStatus[fcKey(c)]==='dont').length;$('fcCounts').textContent=known+' known • '+review+' to review • '+(deck.length-known-review)+' not marked yet (of '+deck.length+' cards)';if(!fcOrder.length){$('fcText').textContent='No cards in this subject yet.';$('fcMeta').textContent='';$('fcCount').textContent='';$('fcHint').textContent='';return}let c=fcOrder[fcI%fcOrder.length];$('fcCount').textContent='Card '+(fcI%fcOrder.length+1)+' of '+fcOrder.length;$('fcMeta').textContent=c.subject+(state.flashStatus[fcKey(c)]?' • '+(state.flashStatus[fcKey(c)]==='know'?'Known':'To review'):'');$('fcText').textContent=c.front;$('fcHint').textContent='Tap to reveal answer';$('fcCard').classList.remove('back')}
+$('fcCard').onclick=()=>{if(!fcOrder.length)return;let c=fcOrder[fcI%fcOrder.length];fcFlipped=!fcFlipped;$('fcText').textContent=fcFlipped?c.back:c.front;$('fcHint').textContent=fcFlipped?'Tap to see question':'Tap to reveal answer';$('fcCard').classList.toggle('back',fcFlipped)};
+function fcMark(v){if(!fcOrder.length)return;let c=fcOrder[fcI%fcOrder.length];state.flashStatus[fcKey(c)]=v;fcI++;save();fcShow()}
+$('fcKnow').onclick=()=>fcMark('know');$('fcDont').onclick=()=>fcMark('dont');
+$('fcSubject').innerHTML='';['All subjects'].concat(subjects).forEach(s=>{let o=document.createElement('option');o.textContent=s;$('fcSubject').append(o)});
+$('fcAddSubject').innerHTML='';subjects.forEach(s=>{let o=document.createElement('option');o.textContent=s;$('fcAddSubject').append(o)});
+$('fcSubject').onchange=fcApply;$('fcShuffle').onclick=fcApply;
+$('fcAdd').onclick=()=>{let f=$('fcFront').value.trim(),b=$('fcBack').value.trim();if(!f||!b){alert('Write both the front and back of the card.');return}state.customCards.push({subject:$('fcAddSubject').value,front:f,back:b});$('fcFront').value='';$('fcBack').value='';save();fcApply();alert('Flashcard added.')};
 let secs=1500,timer=null;function clock(){$('clock').textContent=String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0')}
 $('duration').onchange=()=>{clearInterval(timer);timer=null;secs=+$('duration').value*60;clock();$('timerToggle').textContent='Start'};
 $('timerToggle').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('timerToggle').textContent='Resume'}else{$('timerToggle').textContent='Pause';timer=setInterval(()=>{secs--;clock();if(secs<=0){clearInterval(timer);timer=null;$('timerToggle').textContent='Start';alert('Focus session complete. Take a short break!')}},1000)}};
 $('timerReset').onclick=()=>{clearInterval(timer);timer=null;secs=+$('duration').value*60;clock();$('timerToggle').textContent='Start'};
-render();applyFilter();clock();
+render();applyFilter();fcApply();clock();
 </script>
 <script>if("serviceWorker" in navigator && (location.protocol==="https:" || location.hostname==="localhost")) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script></body></html>
