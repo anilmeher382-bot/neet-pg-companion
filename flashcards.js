@@ -400,54 +400,554 @@ window.FLASHCARDS = [
   "front": "Potassium 7.2 mEq/L with peaked T waves and wide QRS — what is the first drug, and what does it do?",
   "subject": "Emergency Medicine"
  },
-{
- "back": "Acute bacterial meningitis. Pearl: Viral = lymphocytes + normal glucose; TB/fungal = lymphocytes + low glucose.",
- "front": "CSF: neutrophils 1500, low glucose, high protein — diagnosis?",
- "subject": "Microbiology"
-},
-{
- "back": "Listeria monocytogenes — add ampicillin, because cephalosporins do not cover Listeria.",
- "front": "Meningitis in a patient over 50 years — which extra organism must be covered, and with what?",
- "subject": "Microbiology"
-},
-{
- "back": "Single-dose ciprofloxacin (alternatives: rifampicin 2 days or single-dose ceftriaxone) to clear nasopharyngeal carriage.",
- "front": "Close contacts of meningococcal meningitis — prophylaxis?",
- "subject": "Microbiology"
-},
-{
- "back": "IV acyclovir immediately for HSV encephalitis; do not wait for CSF PCR.",
- "front": "Temporal lobe hyperintensity + fever + personality change — first drug?",
- "subject": "Microbiology"
-},
-{
- "back": "Cryptococcus neoformans; opening pressure is dangerously high, so therapeutic lumbar punctures are part of treatment.",
- "front": "India ink positive CSF in HIV — organism and key pressure problem?",
- "subject": "Microbiology"
-},
-{
- "back": "Neurocysticercosis (larval Taenia solium). Give steroids with albendazole and exclude ocular disease first.",
- "front": "Seizures + cystic brain lesion with scolex (hole-with-dot) — diagnosis?",
- "subject": "Microbiology"
-},
-{
- "back": "Botulism blocks acetylcholine release (flaccid); tetanus blocks glycine/GABA release (spasms). Opposite toxins, opposite pictures.",
- "front": "Descending flaccid paralysis with diplopia after canned food vs spasms after a wound?",
- "subject": "Microbiology"
-},
-{
- "back": "Poliomyelitis (anterior horn cells). GBS is symmetric, ascending, areflexic, with albuminocytologic dissociation.",
- "front": "Asymmetric flaccid paralysis with fever, sensation intact — polio or GBS?",
- "subject": "Microbiology"
-},
-{
- "back": "Tuberculous meningitis. Treat with anti-tubercular therapy plus corticosteroids.",
- "front": "Basal meningeal enhancement + cranial nerve palsy + low CSF glucose — diagnosis?",
- "subject": "Microbiology"
-},
-{
- "back": "Meningeal irritation; both have low sensitivity, so their absence never excludes meningitis — do not delay antibiotics for signs.",
- "front": "Kernig and Brudzinski signs indicate what, and how reliable are they?",
- "subject": "Microbiology"
-}
+ {
+  "back": "Acute bacterial meningitis. Pearl: Viral = lymphocytes + normal glucose; TB/fungal = lymphocytes + low glucose.",
+  "front": "CSF: neutrophils 1500, low glucose, high protein — diagnosis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Listeria monocytogenes — add ampicillin, because cephalosporins do not cover Listeria.",
+  "front": "Meningitis in a patient over 50 years — which extra organism must be covered, and with what?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Single-dose ciprofloxacin (alternatives: rifampicin 2 days or single-dose ceftriaxone) to clear nasopharyngeal carriage.",
+  "front": "Close contacts of meningococcal meningitis — prophylaxis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "IV acyclovir immediately for HSV encephalitis; do not wait for CSF PCR.",
+  "front": "Temporal lobe hyperintensity + fever + personality change — first drug?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Cryptococcus neoformans; opening pressure is dangerously high, so therapeutic lumbar punctures are part of treatment.",
+  "front": "India ink positive CSF in HIV — organism and key pressure problem?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Neurocysticercosis (larval Taenia solium). Give steroids with albendazole and exclude ocular disease first.",
+  "front": "Seizures + cystic brain lesion with scolex (hole-with-dot) — diagnosis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Botulism blocks acetylcholine release (flaccid); tetanus blocks glycine/GABA release (spasms). Opposite toxins, opposite pictures.",
+  "front": "Descending flaccid paralysis with diplopia after canned food vs spasms after a wound?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Poliomyelitis (anterior horn cells). GBS is symmetric, ascending, areflexic, with albuminocytologic dissociation.",
+  "front": "Asymmetric flaccid paralysis with fever, sensation intact — polio or GBS?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Tuberculous meningitis. Treat with anti-tubercular therapy plus corticosteroids.",
+  "front": "Basal meningeal enhancement + cranial nerve palsy + low CSF glucose — diagnosis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Meningeal irritation; both have low sensitivity, so their absence never excludes meningitis — do not delay antibiotics for signs.",
+  "front": "Kernig and Brudzinski signs indicate what, and how reliable are they?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Axillary nerve (C5-C6); loss of deltoid abduction contour and sensation over the regimental badge area. Pearl: It winds around the surgical neck with the posterior circumflex humeral artery.",
+  "front": "Fracture of surgical neck of humerus: nerve injured and classic sensory loss?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "The arch of the aorta (at the ligamentum arteriosum); the right loops under the right subclavian artery. Pearl: Left-sided hoarseness can be the first clue to an aortic arch or mediastinal lesion.",
+  "front": "Left recurrent laryngeal nerve loops under which structure, unlike the right?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Portal vein posteriorly, hepatic artery proper, and common bile duct. Pearl: The epiploic foramen lies posterior to this free edge, connecting greater and lesser sacs.",
+  "front": "Which structures form the portal triad in the free edge of the lesser omentum?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Adductor pollicis, supplied by the deep branch of the ulnar nerve. Pearl: Flexor pollicis longus (median nerve) compensates, flexing the thumb IP joint.",
+  "front": "Positive Froment sign with thumb IP flexion on pinching paper indicates weakness of which muscle/nerve?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Oculomotor (III), trochlear (IV), ophthalmic (V1) and maxillary (V2) divisions of trigeminal. Pearl: Abducens (VI) runs inside the sinus beside the internal carotid artery, so it is hit early in cavernous sinus thrombosis.",
+  "front": "Structures in the lateral wall of cavernous sinus, from above down?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "It lowers surface tension, and more so as alveoli shrink, opposing Laplace-driven collapse. Pearl: Deficiency causes neonatal respiratory distress syndrome with stiff, low-compliance lungs.",
+  "front": "Why does surfactant prevent alveolar collapse at low lung volumes?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "V2 receptors raise cAMP and insert aquaporin-2 channels, increasing water reabsorption. Pearl: Central diabetes insipidus lacks ADH; nephrogenic DI has renal resistance to it.",
+  "front": "ADH acts on collecting duct principal cells via which receptor and channel?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "NaCl reabsorption by the thick ascending limb of Henle (countercurrent multiplier), aided by urea recycling. Pearl: The thick ascending limb is water-impermeable, so tubular fluid leaving it is dilute.",
+  "front": "What mainly creates the medullary osmotic gradient for concentrating urine?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "The AV node; the delay lets atrial contraction complete ventricular filling before systole. Pearl: PR >200 ms is first-degree AV block; a short PR suggests pre-excitation such as WPW.",
+  "front": "The PR interval on ECG chiefly reflects delay at which site, and why is it useful?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Acidic chyme (low duodenal pH); it stimulates pancreatic ductal bicarbonate-rich secretion. Pearl: Secretin is nature's antacid, neutralising gastric acid entering the duodenum.",
+  "front": "Secretin is released by duodenal S cells in response to what, and what does it stimulate?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "HMG-CoA reductase, inhibited by statins. Pearl: Statins upregulate hepatic LDL receptors, increasing LDL clearance from blood.",
+  "front": "Rate-limiting enzyme of cholesterol synthesis and drug class that inhibits it?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Proline and lysine residues (prolyl/lysyl hydroxylases need ascorbate). Pearl: Weak collagen explains scurvy: bleeding gums, poor wound healing and perifollicular haemorrhages.",
+  "front": "Vitamin C deficiency impairs collagen by blocking hydroxylation of which residues?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Branched-chain amino acids: leucine, isoleucine and valine (branched-chain alpha-keto acid dehydrogenase defect). Pearl: Leucine accumulation is chiefly neurotoxic, causing encephalopathy in newborns.",
+  "front": "Maple syrup urine disease is a defect in metabolism of which amino acids?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Homocysteine and methylmalonic acid. Pearl: Folate deficiency raises homocysteine only, so methylmalonic acid helps distinguish B12 deficiency.",
+  "front": "Vitamin B12 deficiency raises which two metabolites in blood?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Carbamoyl phosphate synthetase I, activated by N-acetylglutamate. Pearl: CPS I is mitochondrial and uses free ammonia, unlike cytosolic CPS II of pyrimidine synthesis.",
+  "front": "Rate-limiting step of the urea cycle and its allosteric activator?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Apple-green birefringence. Pearl: Amyloid is misfolded beta-pleated sheet protein, resistant to proteolysis and deposited extracellularly.",
+  "front": "Amyloid on Congo red under polarised light shows what classic appearance?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Tuberculosis; soft, friable, cheese-like white-yellow material. Pearl: Microscopically it is amorphous granular debris within granulomas, with architecture obliterated.",
+  "front": "Caseous necrosis is the hallmark of which infection, and how does it look grossly?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Classical Hodgkin lymphoma (typically CD15+ and CD30+). Pearl: Spread is usually contiguous to neighbouring lymph node groups, unlike many non-Hodgkin lymphomas.",
+  "front": "Reed-Sternberg cells with owl-eye nuclei in a mixed inflammatory background define which tumour?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "DNA damage activates p53, causing cell-cycle arrest for repair or apoptosis if damage is irreparable. Pearl: Germline TP53 mutation causes Li-Fraumeni syndrome with multiple early-onset cancers.",
+  "front": "Why is p53 called the guardian of the genome?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Hepatocellular carcinoma and yolk sac tumour (also some germ cell tumours). Pearl: AFP is also raised in pregnancy and neural tube defects, so context matters.",
+  "front": "Raised alpha-fetoprotein in an adult points most strongly to which two tumours?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Vitamin K epoxide reductase, reducing functional factors II, VII, IX, X and proteins C and S. Pearl: Factor VII falls first, so PT/INR rises early, but full antithrombotic effect takes days.",
+  "front": "Warfarin anticoagulates by inhibiting which enzyme, affecting which factors?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Bradykinin, because ACE normally breaks it down. Pearl: ARBs do not raise bradykinin appreciably, so cough is far less common with them.",
+  "front": "Dry cough and angioedema with ACE inhibitors are due to accumulation of what?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "It mainly decreases hepatic glucose output and improves insulin sensitivity without stimulating insulin secretion. Pearl: Its feared adverse effect is lactic acidosis, especially with renal impairment or hypoxia.",
+  "front": "Why does metformin rarely cause hypoglycaemia when used alone?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "30S subunit, causing misreading of mRNA; nephrotoxicity and ototoxicity (vestibular/cochlear). Pearl: They need oxygen-dependent uptake, so they are ineffective against anaerobes.",
+  "front": "Aminoglycosides kill bacteria by binding which ribosomal subunit, and their two classic toxicities?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Atropine blocks muscarinic excess (secretions, bronchospasm, bradycardia); pralidoxime reactivates acetylcholinesterase before ageing. Pearl: Atropine does not reverse nicotinic muscle weakness, so ventilation may still be needed.",
+  "front": "In organophosphate poisoning, atropine treats which features and pralidoxime does what?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Vibrio cholerae — it ferments sucrose, giving yellow colonies on TCBS. Pearl: Cholera toxin locks Gs in the 'on' state, driving profuse secretory diarrhoea without invasion.",
+  "front": "Rice-water stools with yellow colonies on TCBS agar point to which organism?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Plasmodium falciparum. Pearl: It infects red cells of all ages and causes cytoadherence, so parasitaemia can be high and disease severe.",
+  "front": "Multiple infected red cells, accole forms and banana-shaped gametocytes indicate which malaria parasite?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "IgM anti-HBc — HBsAg has disappeared and anti-HBs has not yet appeared. Pearl: Anti-HBs alone means vaccine immunity; anti-HBc means past natural infection.",
+  "front": "In the window period of acute hepatitis B, which marker is the clue to diagnosis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "NS1 antigen (or RT-PCR) in the early febrile phase. Pearl: IgM becomes useful later, typically after about 5 days of illness.",
+  "front": "Which dengue test is most useful in the first few days of fever?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Staphylococcus aureus. Pearl: Protein A binds the Fc portion of IgG, helping it evade phagocytosis.",
+  "front": "A catalase-positive, coagulase-positive coccus in grape-like clusters is most likely what?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "It starts in 1-2 hours in small muscles such as eyelids and jaw, and is usually complete by about 12 hours. Pearl: Heat and exertion before death hasten its onset.",
+  "front": "When does rigor mortis usually become complete, and where does it appear first?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "About 8-12 hours after death. Pearl: Lividity is absent where pressure compresses skin, such as under tight clothing or contact areas.",
+  "front": "After what time does postmortem lividity usually become fixed and stop blanching on pressure?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "A close-range shot, from unburnt powder and smoke reaching the skin. Pearl: Abrasion collar is seen at entry wounds at all ranges, unlike tattooing.",
+  "front": "Tattooing and blackening around a firearm entry wound suggest what about range?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Organophosphates — they inhibit acetylcholinesterase. Pearl: Atropine counters muscarinic effects; pralidoxime reactivates the enzyme if given early.",
+  "front": "Miosis, salivation, bronchorrhoea and fasciculations after pesticide exposure suggest poisoning by what class?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Hanging. Pearl: In strangulation the mark is more often horizontal, complete and lower on the neck.",
+  "front": "An oblique, incomplete ligature mark high on the neck is more typical of hanging or strangulation?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "The odds ratio. Pearl: Relative risk is calculated directly in a cohort study; in rare diseases the odds ratio approximates relative risk.",
+  "front": "Which measure of association is estimated from a case-control study?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Positive predictive value falls. Pearl: Sensitivity and specificity are test properties, but predictive values change with prevalence.",
+  "front": "If prevalence of a disease falls, what happens to the positive predictive value of the same test?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "NNT = 1 / absolute risk reduction. Pearl: A smaller NNT means a more effective treatment; NNH is calculated the same way for harm.",
+  "front": "How is number needed to treat (NNT) calculated?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Live births in the same year, expressed per 1,000 live births. Pearl: Neonatal deaths are those within the first 28 days of life.",
+  "front": "What is the denominator for infant mortality rate?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "At -20 degrees Celsius or below in a deep freezer. Pearl: OPV is among the most heat-sensitive vaccines, so the vaccine vial monitor is checked before use.",
+  "front": "At what temperature is oral polio vaccine stored long-term in the cold chain?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Inferior wall, usually from right coronary artery occlusion. Pearl: Check right-sided leads for RV infarction before giving nitrates.",
+  "front": "ST elevation in leads II, III and aVF with reciprocal depression in I and aVL indicates infarction of which wall?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Nephrotic syndrome. Pearl: Loss of antithrombin III in urine increases thrombotic risk, including renal vein thrombosis.",
+  "front": "Proteinuria above 3.5 g/day with hypoalbuminaemia, oedema and hyperlipidaemia defines what syndrome?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "SIADH — inappropriate ADH causes water retention and dilutional hyponatraemia. Pearl: Correct chronic hyponatraemia slowly to avoid osmotic demyelination.",
+  "front": "Euvolaemic hyponatraemia with concentrated urine and urine sodium above 40 mmol/L suggests what?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "HyperCalcaemia, Renal failure, Anaemia and Bone lesions. Pearl: A monoclonal spike with rouleaux formation and lytic punched-out lesions supports the diagnosis.",
+  "front": "What does CRAB stand for in multiple myeloma?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Confusion, Urea above 7 mmol/L, Respiratory rate 30 or more, low Blood pressure, and age 65 or more. Pearl: Higher scores guide hospital admission and level of care.",
+  "front": "Which five features make up the CURB-65 pneumonia severity score?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "The inferior epigastric vessels — direct hernias emerge medial to them, indirect hernias lateral to them. Pearl: Indirect hernias follow the spermatic cord through the deep ring.",
+  "front": "Which vessel distinguishes a direct from an indirect inguinal hernia?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Maximum 10; tenderness in the right iliac fossa and leucocytosis score 2 each. Pearl: A score of 7 or more strongly supports acute appendicitis.",
+  "front": "What is the maximum Alvarado score, and which two features score 2 points each?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Papillary thyroid carcinoma. Pearl: It spreads mainly via lymphatics and generally carries the best prognosis among thyroid cancers.",
+  "front": "Orphan Annie eye nuclei and psammoma bodies are classic for which thyroid cancer?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Placental alkaline phosphatase (and sometimes beta-hCG) may rise; AFP stays normal. Pearl: A raised AFP in a presumed seminoma suggests a non-seminomatous component.",
+  "front": "A testicular seminoma typically raises which tumour marker, and which one stays normal?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Dermal lymphatics by tumour cells, causing skin oedema tethered at hair follicles. Pearl: It is a sign of locally advanced breast cancer (T4b).",
+  "front": "Peau d'orange appearance of the breast is caused by obstruction of what?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "IV calcium gluconate, 10 mL of 10% solution. Pearl: Loss of deep tendon reflexes is the earliest sign, before respiratory depression.",
+  "front": "Antidote for magnesium sulfate toxicity in eclampsia?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Vasa previa with ruptured fetal vessels. Pearl: Immediate caesarean delivery is needed; the Apt test differentiates fetal from maternal blood.",
+  "front": "Painless vaginal bleeding at membrane rupture with fetal bradycardia suggests?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Any 2 of 3: oligo/anovulation, hyperandrogenism, and polycystic ovaries on ultrasound. Pearl: Exclude thyroid disease, hyperprolactinaemia and androgen-secreting tumours first.",
+  "front": "Rotterdam criteria for PCOS require how many features?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "HPV 16, followed by HPV 18. Pearl: HPV 18 is relatively more associated with cervical adenocarcinoma.",
+  "front": "HPV types most strongly linked to cervical squamous cell carcinoma?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Uterine atony; IV oxytocin is first-line. Pearl: Tranexamic acid given within 3 hours reduces death from bleeding.",
+  "front": "Commonest cause of postpartum haemorrhage and its first-line uterotonic?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Kawasaki disease. Pearl: Give IVIG plus aspirin early to reduce the risk of coronary artery aneurysm.",
+  "front": "Fever for 5 days or more, bilateral non-exudative conjunctivitis, strawberry tongue and peeling palms in a toddler?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "On the buccal mucosa opposite the molars in measles, before the rash. Pearl: Vitamin A supplementation reduces measles mortality in deficient children.",
+  "front": "Koplik spots appear where, and in which infection?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Day 3-5 of life, resolving by 2 weeks. Pearl: Jaundice appearing in the first 24 hours is pathological until proven otherwise.",
+  "front": "Physiological jaundice in a term newborn typically peaks on which day?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "6 months to 5 years; generalised, under 15 minutes, and once in 24 hours. Pearl: Long-term antiepileptic prophylaxis is not needed for simple febrile seizures.",
+  "front": "Age range and typical features of a simple febrile seizure?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Hypertrophic pyloric stenosis. Pearl: Correct fluids and electrolytes before pyloromyotomy; ultrasound shows a thickened pyloric muscle.",
+  "front": "Projectile non-bilious vomiting at 4 weeks with hypochloraemic metabolic alkalosis suggests?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Otosclerosis with stapes footplate fixation. Pearl: It often worsens in pregnancy and may show a reddish Schwartze sign over the promontory.",
+  "front": "Progressive conductive hearing loss in a young adult with a normal tympanic membrane and a Carhart notch?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Meniere disease from endolymphatic hydrops. Pearl: Acute attacks respond to vestibular suppressants; a low-salt diet helps prevention.",
+  "front": "Episodic vertigo, roaring tinnitus and aural fullness with fluctuating low-frequency hearing loss?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Juvenile nasopharyngeal angiofibroma. Pearl: Avoid biopsy before imaging because of severe bleeding risk; CT may show the Holman-Miller sign.",
+  "front": "Recurrent epistaxis and nasal obstruction in an adolescent boy with a vascular nasopharyngeal mass?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Laryngeal carcinoma, most commonly squamous cell carcinoma. Pearl: Glottic tumours present early with hoarseness and carry the best prognosis.",
+  "front": "Hoarseness lasting more than 3 weeks in a smoker mandates exclusion of?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Otitis media with effusion (glue ear). Pearl: Persistent effusion with hearing loss may need ventilation tube insertion.",
+  "front": "Flat type B tympanogram with conductive loss in a child with adenoid hypertrophy suggests?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Acute angle-closure glaucoma. Pearl: Lower pressure first with acetazolamide or mannitol, then pilocarpine and definitive laser peripheral iridotomy.",
+  "front": "Painful red eye, mid-dilated fixed pupil, halos and very high intraocular pressure?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Nuclear sclerotic cataract causing a myopic shift. Pearl: The sclerosed nucleus has an increased refractive index.",
+  "front": "An elderly patient regains near vision without glasses ('second sight') due to?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Rhegmatogenous retinal detachment. Pearl: Tobacco-dust pigment in the vitreous (Shafer sign) strongly suggests a retinal break.",
+  "front": "Flashes, a shower of floaters and a curtain over vision suggest?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Optic neuritis. Pearl: It is strongly associated with multiple sclerosis and may worsen with heat (Uhthoff phenomenon).",
+  "front": "Painful unilateral vision loss worsened by eye movement, with a relative afferent pupillary defect?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Central retinal artery occlusion. Pearl: Treat it as an ocular stroke and urgently evaluate for a carotid or cardiac embolic source.",
+  "front": "Sudden painless monocular vision loss with a pale retina and cherry-red spot?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Colles fracture of the distal radius with dorsal displacement. Pearl: A Smith fracture is the reverse pattern, with volar displacement.",
+  "front": "'Dinner-fork' deformity after a fall on an outstretched hand in an elderly woman indicates?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Osteosarcoma, the commonest primary malignant bone tumour in adolescents. Pearl: It favours the metaphysis of long bones around the knee.",
+  "front": "Adolescent with distal femur pain, sunburst periosteal reaction and a Codman triangle?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Acute gout from monosodium urate crystals. Pearl: NSAIDs or colchicine treat the acute attack; allopurinol is for long-term urate lowering.",
+  "front": "Needle-shaped, negatively birefringent crystals in a hot first metatarsophalangeal joint?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Carpal tunnel syndrome. Pearl: Thenar wasting is a late sign; the Phalen test reproduces symptoms with wrist flexion.",
+  "front": "Nocturnal hand paraesthesia in the median distribution, relieved by shaking the hand, suggests?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Acute compartment syndrome. Pearl: Pulselessness is a late sign; urgent fasciotomy is the definitive treatment.",
+  "front": "Pain out of proportion and pain on passive stretch after a tibial fracture suggest?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Dermatitis herpetiformis — granular IgA deposits at the tips of dermal papillae. Pearl: strongly linked to coeliac disease; dapsone relieves itch rapidly, while a gluten-free diet controls the underlying disease.",
+  "front": "Intensely itchy grouped vesicles symmetrically over elbows, knees and buttocks — diagnosis and immunofluorescence pattern?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Wickham striae in lichen planus. Pearl: it shows Koebner phenomenon and is associated with hepatitis C; oral lesions appear as a lacy white network on the buccal mucosa.",
+  "front": "Purple, polygonal, flat-topped pruritic papules with fine white lacy lines on the surface — name the sign and disease.",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Pemphigus vulgaris — IgG against desmoglein 3 (and 1), giving a fish-net intercellular pattern on direct immunofluorescence. Pearl: suprabasal acantholysis with a 'row of tombstones' basal layer on histology.",
+  "front": "Flaccid bullae with painful oral erosions and a positive Nikolsky sign — which antibody and immunofluorescence pattern?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Erythema nodosum — a septal panniculitis without vasculitis. Pearl: common triggers include streptococcal infection, sarcoidosis, pregnancy, OCPs and inflammatory bowel disease.",
+  "front": "Tender, warm, red subcutaneous nodules over both shins in a young woman — diagnosis and type of panniculitis?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Scabies caused by Sarcoptes scabiei — topical 5% permethrin applied overnight. Pearl: treat all close contacts simultaneously and wash bedding/clothing, even if contacts have no symptoms yet.",
+  "front": "Itching worst at night, burrows in finger web spaces, and similarly itchy household contacts — causative organism and first-line treatment?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Schneider's first-rank symptoms of schizophrenia. Pearl: other first-rank features include voices commenting on actions, thought withdrawal/broadcasting and passivity phenomena.",
+  "front": "Thought echo, thought insertion and delusional perception in a psychotic patient — whose first-rank symptoms are these, and of which disorder?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Serotonin syndrome — clonus and hyperreflexia (greater in lower limbs) distinguish it from neuroleptic malignant syndrome. Pearl: stop serotonergic agents, give benzodiazepines and supportive cooling; cyproheptadine may help.",
+  "front": "Agitation, sweating, tremor, hyperreflexia and inducible clonus after combining an SSRI with an MAO inhibitor — syndrome and key distinguishing sign?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Delirium — acute onset, fluctuating consciousness and impaired attention. Pearl: dementia has insidious onset with clear consciousness early on; always search for and treat the underlying medical cause of delirium.",
+  "front": "Acute confusion with fluctuating course, inattention and disorientation in a hospitalised elderly patient — delirium or dementia?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Alcohol withdrawal — benzodiazepines (e.g. chlordiazepoxide, lorazepam in liver disease) are first-line. Pearl: withdrawal seizures occur at 12–48 hours and delirium tremens at 48–96 hours; give thiamine to prevent Wernicke's encephalopathy.",
+  "front": "Tremor, anxiety, sweating and tachycardia 6–12 hours after the last alcoholic drink — condition and drug class of choice?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Catatonia — a lorazepam challenge test supports the diagnosis. Pearl: ECT is the definitive treatment for malignant or lorazepam-refractory catatonia; avoid antipsychotics, which can worsen it.",
+  "front": "Mutism, posturing, waxy flexibility and negativism in a psychiatric patient — syndrome, bedside test and definitive treatment?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Malignant hyperthermia — stop triggers, hyperventilate with 100% oxygen and give IV dantrolene. Pearl: earliest sign is a rising end-tidal CO2; it is linked to RYR1 mutations and succinylcholine plus volatiles are triggers.",
+  "front": "Masseter rigidity, rising end-tidal CO2, tachycardia and hyperthermia after succinylcholine and a volatile agent — diagnosis and antidote?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Local anaesthetic systemic toxicity (LAST) — stop the drug, secure airway/oxygenation, control seizures and give 20% lipid emulsion. Pearl: bupivacaine is the most cardiotoxic local anaesthetic; avoid vasopressin and calcium-channel blockers in LAST arrest.",
+  "front": "Perioral numbness, tinnitus, metallic taste then seizures minutes after a bupivacaine block — complication and specific treatment?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Ketamine — an NMDA-receptor antagonist. Pearl: useful in hypovolaemia and severe asthma, but it increases salivation and can cause emergence hallucinations, reduced by co-administered benzodiazepines.",
+  "front": "Which IV induction agent causes dissociative anaesthesia, preserves airway reflexes, bronchodilates and raises heart rate and blood pressure?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Oesophageal intubation (until proven otherwise) — remove the tube and re-intubate under vision. Pearl: sustained exhaled CO2 waveform is the gold-standard confirmation of tracheal tube placement.",
+  "front": "A flat capnograph trace with no waveform immediately after intubation most likely indicates what?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Pseudocholinesterase deficiency prolongs succinylcholine action — keep the patient sedated and ventilated until spontaneous recovery. Pearl: the dibucaine number is low in atypical enzyme; succinylcholine also raises serum potassium by about 0.5 mEq/L normally.",
+  "front": "Prolonged apnoea after a single dose of succinylcholine in a patient with atypical plasma cholinesterase — explanation and management?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Extradural (epidural) haematoma — classically middle meningeal artery rupture. Pearl: a lucid interval may precede rapid deterioration; unlike subdural blood, it does not cross sutures but can cross the midline.",
+  "front": "CT head after temporal bone fracture shows a biconvex, lens-shaped hyperdense collection not crossing suture lines — diagnosis and vessel?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Aneurysmal subarachnoid haemorrhage — CT angiography to locate the aneurysm. Pearl: if CT is negative but suspicion remains high, lumbar puncture looking for xanthochromia is the next step.",
+  "front": "Thunderclap headache with hyperdense blood filling the basal cisterns on CT — diagnosis and next imaging step?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Ankylosing spondylitis. Pearl: squaring of vertebral bodies and shiny corner sign are early features; it is strongly associated with HLA-B27 and anterior uveitis.",
+  "front": "'Bamboo spine' with bilateral sacroiliitis and syndesmophytes on X-ray — diagnosis?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Osteosarcoma. Pearl: it favours the metaphysis around the knee (distal femur/proximal tibia) and commonly metastasises to the lungs.",
+  "front": "Sunburst periosteal reaction with a Codman triangle at the metaphysis of a long bone in an adolescent — tumour?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Hampton hump — pulmonary infarction from pulmonary embolism. Pearl: other PE signs include Westermark sign (focal oligaemia) and Palla sign (enlarged right pulmonary artery); CT pulmonary angiography is the investigation of choice.",
+  "front": "Peripheral wedge-shaped opacity at the lung base with pleuritic pain and haemoptysis — sign and underlying condition?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Anaphylaxis — IM adrenaline 0.5 mg (0.5 mL of 1 mg/mL) into the anterolateral thigh, repeated every 5 minutes as needed. Pearl: IM adrenaline is first-line; antihistamines and steroids are only adjuncts and never delay adrenaline.",
+  "front": "Hypotension, wheeze and urticaria minutes after IV penicillin — first drug, dose route and site?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Naloxone — titrate IV/IM/intranasally to restore ventilation, not necessarily full alertness. Pearl: naloxone's half-life is shorter than many opioids, so observe for renarcotisation and consider an infusion.",
+  "front": "Pinpoint pupils, respiratory depression and reduced consciousness after opioid use — antidote and caution?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Organophosphate poisoning — atropine for muscarinic effects plus pralidoxime to reactivate acetylcholinesterase. Pearl: decontaminate skin/clothing first and protect staff; atropine does not reverse nicotinic weakness.",
+  "front": "Pinpoint pupils, salivation, lacrimation, bronchorrhoea, diarrhoea and fasciculations after pesticide exposure — poisoning and antidotes?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Status epilepticus — IV lorazepam first-line (repeat once if needed), then IV levetiracetam/fosphenytoin as second-line. Pearl: check glucose early and give thiamine before dextrose if alcohol misuse is suspected; refractory cases need ICU and anaesthetic infusion.",
+  "front": "Continuous generalised seizure lasting over 5 minutes — first-line drug, and next step if it persists?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Sepsis with septic shock — measure lactate, take blood cultures, give broad-spectrum antibiotics, start IV crystalloid fluids and vasopressors if hypotension persists. Pearl: do not delay antibiotics for cultures if they cannot be obtained quickly; source control is equally essential.",
+  "front": "Fever, hypotension and lactate 4 mmol/L with suspected pneumonia — name the key elements of the first-hour sepsis bundle.",
+  "subject": "Emergency Medicine"
+ }
 ];
