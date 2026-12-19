@@ -399,5 +399,55 @@ window.FLASHCARDS = [
   "back": "IV calcium gluconate: it stabilises the myocardial membrane immediately (without lowering potassium), buying time for insulin-dextrose and other potassium-lowering therapy. Pearl: Calcium protects the heart first; insulin-dextrose then shifts potassium.",
   "front": "Potassium 7.2 mEq/L with peaked T waves and wide QRS — what is the first drug, and what does it do?",
   "subject": "Emergency Medicine"
- }
+ },
+{
+ "back": "Acute bacterial meningitis. Pearl: Viral = lymphocytes + normal glucose; TB/fungal = lymphocytes + low glucose.",
+ "front": "CSF: neutrophils 1500, low glucose, high protein — diagnosis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Listeria monocytogenes — add ampicillin, because cephalosporins do not cover Listeria.",
+ "front": "Meningitis in a patient over 50 years — which extra organism must be covered, and with what?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Single-dose ciprofloxacin (alternatives: rifampicin 2 days or single-dose ceftriaxone) to clear nasopharyngeal carriage.",
+ "front": "Close contacts of meningococcal meningitis — prophylaxis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "IV acyclovir immediately for HSV encephalitis; do not wait for CSF PCR.",
+ "front": "Temporal lobe hyperintensity + fever + personality change — first drug?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Cryptococcus neoformans; opening pressure is dangerously high, so therapeutic lumbar punctures are part of treatment.",
+ "front": "India ink positive CSF in HIV — organism and key pressure problem?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Neurocysticercosis (larval Taenia solium). Give steroids with albendazole and exclude ocular disease first.",
+ "front": "Seizures + cystic brain lesion with scolex (hole-with-dot) — diagnosis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Botulism blocks acetylcholine release (flaccid); tetanus blocks glycine/GABA release (spasms). Opposite toxins, opposite pictures.",
+ "front": "Descending flaccid paralysis with diplopia after canned food vs spasms after a wound?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Poliomyelitis (anterior horn cells). GBS is symmetric, ascending, areflexic, with albuminocytologic dissociation.",
+ "front": "Asymmetric flaccid paralysis with fever, sensation intact — polio or GBS?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Tuberculous meningitis. Treat with anti-tubercular therapy plus corticosteroids.",
+ "front": "Basal meningeal enhancement + cranial nerve palsy + low CSF glucose — diagnosis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Meningeal irritation; both have low sensitivity, so their absence never excludes meningitis — do not delay antibiotics for signs.",
+ "front": "Kernig and Brudzinski signs indicate what, and how reliable are they?",
+ "subject": "Microbiology"
+}
 ];
