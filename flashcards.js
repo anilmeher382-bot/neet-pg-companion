@@ -299,5 +299,105 @@ window.FLASHCARDS = [
   "back": "IV calcium gluconate — stabilises the cardiac membrane; it does not lower serum potassium, so follow with insulin–dextrose and potassium removal.",
   "front": "Peaked T waves and widened QRS in hyperkalaemia: first drug and its purpose?",
   "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Temporal branch (orbicularis oculi/frontalis) and buccal branch (buccinator/orbicularis oris). CN VII exits via the stylomastoid foramen, then divides within the parotid. Pearl: Facial nerve branches in parotid — To Zanzibar By Motor Car (Temporal, Zygomatic, Buccal, Marginal mandibular, Cervical).",
+  "front": "A parotid tumour surgery injures a facial nerve branch and the patient cannot close the eye tightly or puff out the cheek. Which branches are involved, and where does the facial nerve exit the skull?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "SA nodal cells have the fastest spontaneous phase-4 depolarisation, driven by the funny current (If, Na⁺ influx) plus T-type Ca²⁺ current, reaching threshold first and overdrive-suppressing slower pacemakers. Pearl: Fastest phase 4 wins — SA node ~70/min, AV node ~50, Purkinje ~30.",
+  "front": "Why does the SA node, rather than the AV node or His–Purkinje system, normally set the heart rate?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "DNA polymerase III (in eukaryotes, polymerases δ/ε) proofreads via 3′–5′ exonuclease activity, removing mispaired bases. Defective mismatch repair (e.g. MLH1/MSH2) causes microsatellite instability and Lynch syndrome cancers. Pearl: Proofreading fixes errors as they happen; mismatch repair fixes what slips through.",
+  "front": "Which enzyme provides the 3′–5′ exonuclease proofreading activity in DNA replication, and what happens if mismatch repair fails?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "BCR–ABL fusion on the Philadelphia chromosome, encoding a constitutively active tyrosine kinase that drives uncontrolled myeloid proliferation — the target of imatinib. Pearl: CML = BCR–ABL tyrosine kinase always ON; imatinib switches it off.",
+  "front": "A chronic myeloid leukaemia patient's cells carry t(9;22). What fusion gene/protein results, and why does it drive the disease?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Phenytoin, ethanol and high-dose aspirin (salicylates). A constant amount (not fraction) is eliminated per unit time, so small dose increases can cause disproportionate, prolonged rises in plasma concentration and toxicity. Pearl: Zero-order = saturated enzymes = tiny dose change, huge level change.",
+  "front": "Name three drugs that show zero-order (saturation) kinetics at therapeutic/toxic doses, and state the clinical consequence.",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Streptococcus pneumoniae. Pearl: Optochin + bile solubility separates pneumococcus from viridans streptococci.",
+  "front": "Optochin-sensitive, bile-soluble, alpha-haemolytic lancet-shaped diplococci — organism?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Heat coagulation/shortening of muscle proteins with flexor predominance. Pearl: It is a heat artefact and does not prove the victim was alive during the fire.",
+  "front": "Pugilistic attitude in a charred body — cause and significance?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Prevalence ≈ incidence × average duration. Pearl: Longer survival raises prevalence even if incidence is unchanged.",
+  "front": "How do incidence, duration and prevalence relate in steady state?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "≥250 cells/mm3 — start empiric antibiotics promptly without waiting for culture. Pearl: 250 neutrophils = treat as SBP.",
+  "front": "Ascitic fluid neutrophil count that mandates treatment for spontaneous bacterial peritonitis?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "4 mL × body weight (kg) × %TBSA burned, timed from the burn and titrated to urine output. Pearl: 4 × kg × %TBSA.",
+  "front": "Parkland formula for burn resuscitation in the first 24 hours?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Avoid combined estrogen-progestin contraception because estrogen raises ischaemic stroke risk in migraine with aura. Pearl: Aura means no estrogen; progestin-only or copper IUCD are safer options.",
+  "front": "Migraine with aura - which contraceptive must be avoided and why?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "MUAC <115 mm (11.5 cm), or weight-for-height < -3 SD, or bilateral pitting oedema. Pearl: Under 11.5 cm is the red zone - severe.",
+  "front": "MUAC cutoff for severe acute malnutrition in a child 6-59 months?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Cholesteatoma (atticoantral CSOM). It erodes bone and can cause facial palsy, labyrinthitis, meningitis or brain abscess, so it needs surgical clearance. Pearl: Attic plus foul discharge - dangerous ear.",
+  "front": "Attic perforation with foul-smelling discharge - diagnosis and danger?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Retinoblastoma. Urgent referral is essential because early treatment saves life and often the eye. Pearl: Leukocoria in a toddler is retinoblastoma until proved otherwise.",
+  "front": "White pupillary reflex (leukocoria) in a 2-year-old - first diagnosis to exclude?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Brachial artery injury (and median/anterior interosseous nerve), risking Volkmann ischaemic contracture; urgent assessment and reduction are needed. Pearl: Supracondylar fracture - always check the pulse.",
+  "front": "Child with extension-type supracondylar humerus fracture and weak radial pulse - what is at risk?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Bullous pemphigoid; antibodies against BP180 and BP230 hemidesmosomal proteins causing a subepidermal split. Pearl: Tense bulla = subepidermal = pemphigoid; flaccid bulla = intraepidermal = pemphigus.",
+  "front": "Tense bullae in an elderly patient, negative Nikolsky sign, linear IgG/C3 at the basement membrane — diagnosis and target antigens?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Parenteral thiamine first: this is Wernicke encephalopathy, and glucose without thiamine can precipitate or worsen it. Pearl: Thiamine before glucose in any malnourished patient.",
+  "front": "Alcoholic patient with confusion, ophthalmoplegia/nystagmus and ataxia — what must be given before IV glucose, and why?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Sugammadex — it encapsulates rocuronium (and vecuronium) molecules, inactivating them; no anticholinergic partner is needed. Pearl: Neostigmine has a ceiling effect and cannot reverse deep block.",
+  "front": "Which reversal agent can rapidly reverse even deep rocuronium blockade, and how does it work?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Usual interstitial pneumonia (UIP) pattern, the hallmark of idiopathic pulmonary fibrosis. Pearl: Honeycombing at the bases = UIP/IPF until proven otherwise.",
+  "front": "HRCT shows basal subpleural reticulation, honeycombing and traction bronchiectasis — which pattern and disease?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "IV calcium gluconate: it stabilises the myocardial membrane immediately (without lowering potassium), buying time for insulin-dextrose and other potassium-lowering therapy. Pearl: Calcium protects the heart first; insulin-dextrose then shifts potassium.",
+  "front": "Potassium 7.2 mEq/L with peaked T waves and wide QRS — what is the first drug, and what does it do?",
+  "subject": "Emergency Medicine"
  }
 ];
