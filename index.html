@@ -119,6 +119,7 @@ section[hidden]{display:none}.timer{font-size:42px;text-align:center;font-weight
 <div id="pearlList"></div></div>
 </section>
 <section id="videos" hidden>
+<div class="panel"><b>Dr. Zainab Vora mam - free videos</b><p class="muted">Free videos from CoreBTR YouTube channel. Tap Play to watch inside the app.</p><div id="zainabList"></div></div>
 <div class="panel"><b>Free explanation videos</b><p class="muted">Free YouTube lectures for NEET PG / INI-CET. Tap a video to play it inside the app.</p>
 <div style="position:relative;padding-top:56.25%;background:#000;border-radius:12px;overflow:hidden"><iframe id="videoPlayer" title="Explanation video" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer;autoplay;encrypted-media;picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 <p><b id="videoTitle">Select a video below</b></p><div id="videoList"></div></div>
@@ -274,6 +275,18 @@ const FREE_VIDEOS=[
 function playVideo(v){$('videoPlayer').src='https://www.youtube-nocookie.com/embed/'+v[2]+'?rel=0';$('videoTitle').textContent=v[0]}
 FREE_VIDEOS.forEach(v=>{let d=document.createElement('div');d.className='entry';let b=document.createElement('button');b.className='btn';b.textContent='Play';b.onclick=()=>playVideo(v);let t=document.createElement('span');t.textContent=' '+v[0]+' ';let m=document.createElement('span');m.className='muted';m.textContent='('+v[1]+')';d.append(b,t,m);$('videoList').append(d)});
 subjects.forEach(sub=>{let a=document.createElement('a');a.className='btn';a.style.textDecoration='none';a.target='_blank';a.rel='noopener';a.textContent=sub;a.href='https://www.youtube.com/results?search_query='+encodeURIComponent(sub+' NEET PG INI-CET rapid revision explanation');$('videoSubjects').append(a)});
+
+const ZAINAB_VIDEOS=[
+['Malaria life cycle through an MCQ','Microbiology','AMmzuoq5xaM'],
+['How to master PYQs','Strategy','wT-zmixMgO4'],
+['5 must-know radiology spotters','Radiology','LV98NjfWE0A'],
+['How to study content effectively - stepwise strategy','Strategy','UP1WTB8Vm1M'],
+['How to effectively use BTR and BTR T&D','Strategy','jrZJ2vcDs4s'],
+['Online schedule and strategy for INI-CET and NEET PG','Strategy','6YcuTD5Wsjc'],
+['INI-CET complete recall Part 2','Recall','yvZlmen4c1k'],
+['CoreBTR INI-CET bootcamp complete strategy','Strategy','Buh2S4wb-Xw']];
+ZAINAB_VIDEOS.forEach(v=>{let d=document.createElement('div');d.className='entry';let b=document.createElement('button');b.className='btn';b.textContent='Play';b.onclick=()=>{playVideo(v);$('videoPlayer').scrollIntoView({behavior:'smooth'})};let t=document.createElement('span');t.textContent=' '+v[0]+' ';let m=document.createElement('span');m.className='muted';m.textContent='('+v[1]+')';d.append(b,t,m);$('zainabList').append(d)});
+
 playVideo(FREE_VIDEOS[0]);
 
 
