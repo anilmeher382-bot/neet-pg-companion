@@ -1,0 +1,9 @@
+{
+  "name": "NEET PG Companion",
+  "short_name": "NEET PG",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#142b46",
+  "description": "Study planner and revision companion for NEET PG and INI-CET"
+}

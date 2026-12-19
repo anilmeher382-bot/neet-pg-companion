@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#142b46"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NEET PG Companion">
+<link rel="manifest" href="manifest.json"><title>NEET PG Companion</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#172b43;--muted:#61738a;--accent:#245b91;--line:#dce5ef;--good:#18794e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:#142b46;color:white;padding:22px 18px 18px;padding-top:calc(22px + env(safe-area-inset-top))}
+header h1{margin:0;font-size:23px}header p{margin:5px 0 0;color:#d4e1ef;font-size:13px}
+main{max-width:760px;margin:auto;padding:14px 13px 40px}
+nav{display:flex;gap:7px;overflow:auto;padding:3px 0 12px;position:sticky;top:0;background:var(--bg);z-index:3}
+nav button,.btn{border:1px solid var(--line);background:white;color:var(--ink);border-radius:11px;padding:10px 12px;font-size:14px;white-space:nowrap}
+nav button.active,.primary{background:var(--accent);color:white;border-color:var(--accent)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:15px;margin:0 0 12px;box-shadow:0 2px 8px #102b4610}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f0f5fa;border-radius:11px;padding:10px}.stat b{display:block;font-size:22px}.muted{color:var(--muted);font-size:13px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.task{display:flex;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}
+input[type=text],select{min-width:0;padding:11px;border:1px solid var(--line);border-radius:10px;background:white;color:var(--ink);font-size:15px}
+input[type=checkbox]{width:19px;height:19px;accent-color:var(--accent)}
+.bar{height:8px;background:var(--line);border-radius:20px;overflow:hidden;margin:10px 0}.bar span{display:block;height:100%;background:var(--accent)}
+.primary{border:0;border-radius:10px;padding:11px 14px;font-size:15px}
+.choice{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border:1px solid var(--line);background:white;border-radius:10px;color:var(--ink)}
+.choice:disabled{opacity:1}.correct{border-color:var(--good);background:#eaf7f0}.wrong{border-color:#b54747;background:#fff0f0}
+section[hidden]{display:none}.timer{font-size:42px;text-align:center;font-weight:650;margin:15px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
+</style></head>
+<body>
+<header><h1>NEET PG Companion</h1><p>NEET PG • INI-CET study planner</p></header>
+<main>
+<div class="panel stats"><div class="stat"><b id="tasksDone">0</b><span class="muted">Tasks done</span></div><div class="stat"><b id="accuracy">—</b><span class="muted">MCQ accuracy</span></div><div class="stat"><b id="due">0</b><span class="muted">Topics to revise</span></div></div>
+<nav id="nav"><button class="active" data-tab="today">Today</button><button data-tab="subjects">Subjects</button><button data-tab="mcq">MCQs</button><button data-tab="revision">Revision</button><button data-tab="progress">Progress</button></nav>
+<section id="today">
+<div class="panel"><div class="row"><b>Today's checklist</b><span class="muted" id="taskCount">0/5</span></div><div class="bar"><span id="taskBar" style="width:0%"></span></div><div id="taskList"></div><div class="row" style="margin-top:12px"><input id="taskInput" type="text" placeholder="Add a task" style="flex:1"><button class="primary" id="addTask">Add</button></div></div>
+<div class="panel"><b>Focus timer</b><div class="timer" id="clock">25:00</div><div class="row" style="justify-content:center;flex-wrap:wrap"><select id="duration"><option value="25">25 minutes</option><option value="45">45 minutes</option><option value="50">50 minutes</option></select><button class="primary" id="timerToggle">Start</button><button class="btn" id="timerReset">Reset</button></div><p class="muted" style="text-align:center">Use focused sessions with short breaks.</p></div>
+<div class="panel"><b>Suggested daily structure</b><p>Concepts & notes — 3 h<br>MCQs & explanations — 2 h<br>Second subject / revision — 2 h<br>Image-based questions — 1 h<br>Quick review — 1 h</p><p class="muted">Adjust around duty, gym and rest.</p></div>
+</section>
+<section id="subjects" hidden><div class="panel"><b>20-subject tracker</b><div class="bar"><span id="subjectBar"></span></div><p class="muted" id="subjectCount">0 of 20 completed</p><div id="subjectList"></div></div></section>
+<section id="mcq" hidden><div class="panel"><div class="row"><b>Original high-yield practice</b><span class="muted" id="qCount"></span></div><h3 id="question"></h3><div id="options"></div><p id="explanation"></p><button class="primary" id="next" hidden>Next question</button></div><div class="panel muted">Answer first, then read the explanation. These are sample original questions, not an official question bank.</div></section>
+<section id="revision" hidden><div class="panel"><b>Spaced revision planner</b><p class="muted">Add a topic after studying it. Suggested intervals: 1, 7 and 30 days.</p><div class="row"><input type="text" id="topic" placeholder="Topic studied" style="flex:1"><button class="primary" id="addRevision">Add</button></div></div><div id="revisionList"></div></section>
+<section id="progress" hidden><div class="panel"><b>Your progress</b><div class="stats" style="margin-top:12px"><div class="stat"><b id="pTasks">0</b><span class="muted">Tasks</span></div><div class="stat"><b id="pMcq">0</b><span class="muted">MCQs</span></div><div class="stat"><b id="pCorrect">0</b><span class="muted">Correct</span></div></div><p id="pSubjects" class="muted"></p></div><div class="panel"><b>Data & privacy</b><p class="muted">Your checklist, subject marks, revision topics and scores are saved in this browser on this device. Clearing browser data may erase them.</p><button class="btn" id="reset">Reset all progress</button></div></section>
+<footer>NEET PG Companion • Standalone web app prototype</footer>
+</main>
+<script>
+const subjects=['Anatomy','Physiology','Biochemistry','Pathology','Pharmacology','Microbiology','Forensic Medicine','Community Medicine','Medicine','Surgery','Obstetrics & Gynaecology','Paediatrics','ENT','Ophthalmology','Orthopaedics','Dermatology','Psychiatry','Anaesthesia','Radiology','Emergency Medicine'];
+const qs=[
+{q:'Which vitamin is required for conversion of homocysteine to methionine?',o:['Vitamin B1','Vitamin B6','Vitamin B12','Vitamin C'],a:2,e:'Vitamin B12 is a cofactor for methionine synthase. Folate provides the methyl group.'},
+{q:'Which RBC morphology is classically seen in megaloblastic anemia?',o:['Microcyte','Macro-ovalocyte','Spherocyte','Target cell'],a:1,e:'Megaloblastic anemia classically shows macro-ovalocytes and hypersegmented neutrophils.'},
+{q:'Which stain is commonly used for reticulocyte counting?',o:['Ziehl–Neelsen','New methylene blue','PAS','Prussian blue'],a:1,e:'New methylene blue is a supravital stain that demonstrates residual reticular RNA.'},
+{q:'Ferritin primarily functions as:',o:['Iron storage protein','Iron transport protein','Heme-degrading enzyme','Copper transporter'],a:0,e:'Ferritin stores iron intracellularly; transferrin transports iron in plasma.'},
+{q:'Acanthocytes are RBCs with:',o:['Uniform short projections','Irregularly spaced projections','Target appearance','Spherical shape'],a:1,e:'Acanthocytes (spur cells) have irregularly spaced, variably sized thorn-like projections.'}
+];
+const defaultState={tasks:['Study main topic','Make concise notes','Solve 50 MCQs','Revise yesterday’s topic','Review image-based questions'].map(t=>({t,done:false})),completed:[],attempted:0,correct:0,revisions:[]};
+let state;try{state={...defaultState,...JSON.parse(localStorage.getItem('neetpg-state')||'{}')}}catch{state=structuredClone(defaultState)}
+function save(){localStorage.setItem('neetpg-state',JSON.stringify(state));render()}
+const $=id=>document.getElementById(id);
+function render(){let n=state.tasks.filter(x=>x.done).length;$('tasksDone').textContent=n;$('taskCount').textContent=n+'/'+state.tasks.length;$('taskBar').style.width=(state.tasks.length?100*n/state.tasks.length:0)+'%';$('taskList').innerHTML='';state.tasks.forEach((t,i)=>{let l=document.createElement('label');l.className='task';let c=document.createElement('input');c.type='checkbox';c.checked=t.done;c.onchange=()=>{state.tasks[i].done=c.checked;save()};let s=document.createElement('span');s.textContent=t.t;l.append(c,s);$('taskList').append(l)});$('subjectList').innerHTML='';subjects.forEach(s=>{let l=document.createElement('label');l.className='task';let c=document.createElement('input');c.type='checkbox';c.checked=state.completed.includes(s);c.onchange=()=>{state.completed=c.checked?[...state.completed,s]:state.completed.filter(x=>x!==s);save()};let t=document.createElement('span');t.textContent=s;l.append(c,t);$('subjectList').append(l)});$('subjectBar').style.width=state.completed.length/20*100+'%';$('subjectCount').textContent=state.completed.length+' of 20 completed';$('accuracy').textContent=state.attempted?Math.round(state.correct/state.attempted*100)+'%':'—';$('due').textContent=state.revisions.length;$('pTasks').textContent=n;$('pMcq').textContent=state.attempted;$('pCorrect').textContent=state.correct;$('pSubjects').textContent=state.completed.length+'/20 subjects completed';$('revisionList').innerHTML='';if(!state.revisions.length)$('revisionList').textContent='No topics added yet.';state.revisions.forEach((r,i)=>{let d=document.createElement('div');d.className='panel';let b=document.createElement('b');b.textContent=r.topic;let p=document.createElement('p');p.className='muted';p.textContent='Review dates: '+r.dates.join(' • ');let x=document.createElement('button');x.className='btn';x.textContent='Remove';x.onclick=()=>{state.revisions.splice(i,1);save()};d.append(b,p,x);$('revisionList').append(d)})}
+$('nav').onclick=e=>{let b=e.target.closest('button[data-tab]');if(!b)return;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));['today','subjects','mcq','revision','progress'].forEach(id=>$(id).hidden=id!==b.dataset.tab)};
+$('addTask').onclick=()=>{let v=$('taskInput').value.trim();if(v){state.tasks.push({t:v,done:false});$('taskInput').value='';save()}};
+$('addRevision').onclick=()=>{let v=$('topic').value.trim();if(!v)return;let d=new Date();let dates=[1,7,30].map(x=>{let z=new Date(d);z.setDate(z.getDate()+x);return z.toLocaleDateString()});state.revisions.push({topic:v,dates});$('topic').value='';save()};
+let qi=0,answered=false;function question(){answered=false;let q=qs[qi%qs.length];$('qCount').textContent='Question '+(qi+1);$('question').textContent=q.q;$('options').innerHTML='';$('explanation').textContent='';$('next').hidden=true;q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='choice';b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>{if(answered)return;answered=true;state.attempted++;if(i===q.a)state.correct++;[...$('options').children].forEach((x,j)=>{x.disabled=true;if(j===q.a)x.classList.add('correct');else if(j===i)x.classList.add('wrong')});$('explanation').textContent=(i===q.a?'Correct! ':'Incorrect. Correct answer: '+q.o[q.a]+'. ')+q.e;$('next').hidden=false;save()};$('options').append(b)})}
+$('next').onclick=()=>{qi++;question()};$('reset').onclick=()=>{if(confirm('Clear all saved progress on this device?')){state=structuredClone(defaultState);save();qi=0;question()}};
+let secs=1500,timer=null;function clock(){$('clock').textContent=String(Math.floor(secs/60)).padStart(2,'0')+':'+String(secs%60).padStart(2,'0')}
+$('duration').onchange=()=>{clearInterval(timer);timer=null;secs=+$('duration').value*60;clock();$('timerToggle').textContent='Start'};
+$('timerToggle').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('timerToggle').textContent='Resume'}else{$('timerToggle').textContent='Pause';timer=setInterval(()=>{secs--;clock();if(secs<=0){clearInterval(timer);timer=null;$('timerToggle').textContent='Start';alert('Focus session complete. Take a short break!')}},1000)}};
+$('timerReset').onclick=()=>{clearInterval(timer);timer=null;secs=+$('duration').value*60;clock();$('timerToggle').textContent='Start'};
+render();question();clock();
+</script>
+<script>if("serviceWorker" in navigator && (location.protocol==="https:" || location.hostname==="localhost")) navigator.serviceWorker.register("./sw.js").catch(()=>{});</script></body></html>
