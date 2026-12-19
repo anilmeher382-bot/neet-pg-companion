@@ -1139,5 +1139,1205 @@ window.FLASHCARDS = [
   "chapter": "Emergency & critical care",
   "front": "Fever, hypotension and lactate 4 mmol/L with suspected pneumonia — name the key elements of the first-hour sepsis bundle.",
   "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Upper trunk of brachial plexus, C5–C6 (Erb palsy). Shoulder abductors/lateral rotators and elbow flexors/supinators are weak, so the arm hangs in the opposite posture. Pearl: Erb = upper trunk = waiter's tip; Klumpke = lower trunk (C8–T1) = claw hand.",
+  "chapter": "Nerves & upper limb",
+  "front": "A newborn after a difficult delivery has the arm hanging adducted, medially rotated and pronated — 'waiter's tip'. Which roots are injured?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Radial nerve, compressed in the spiral (radial) groove of the humerus. Wrist and finger extensors fail, with sensory loss over the dorsal first web space; triceps is usually spared because its branch arises proximal to the groove. Pearl: radial = wrist drop; median = ape/benediction hand; ulnar = claw hand.",
+  "chapter": "Nerves & upper limb",
+  "front": "Wrist drop after sleeping with the arm draped over a chair ('Saturday night palsy') — which nerve, and where is it compressed?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Median nerve in the carpal tunnel, beneath the flexor retinaculum (transverse carpal ligament). Sensory loss spares the thenar eminence because the palmar cutaneous branch passes outside the tunnel. Pearl: sparing of thenar-eminence skin points to carpal tunnel, not a proximal median lesion.",
+  "chapter": "Nerves & upper limb",
+  "front": "Nocturnal hand tingling relieved by shaking the hand, with thenar wasting in advanced disease — which nerve is trapped, and under which structure?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Indirect hernia sac lies lateral to the inferior epigastric artery (enters the deep inguinal ring); direct hernia bulges medial to it through Hesselbach triangle. Pearl: indirect = lateral to artery, follows the cord; direct = medial, pushes straight through the posterior wall.",
+  "chapter": "Abdomen & hernia",
+  "front": "At surgery, how do you tell an indirect from a direct inguinal hernia using the inferior epigastric artery?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Femoral hernia, through the femoral canal medial to the femoral vein. Order lateral-to-medial is nerve, artery, vein, canal/lymphatics. Pearl: inguinal hernia is above and medial to the pubic tubercle; femoral is below and lateral — and strangulates readily because the canal is rigid.",
+  "chapter": "Abdomen & hernia",
+  "front": "A groin lump below and lateral to the pubic tubercle that cannot be pushed back — which hernia, and what lies immediately lateral to its sac?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Anterior: free edge of lesser omentum with the portal triad; posterior: inferior vena cava; superior: caudate lobe of liver; inferior: first part of duodenum. Pearl: a finger through Winslow's foramen lets you clamp the portal triad (Pringle manoeuvre) to control hepatic inflow.",
+  "chapter": "Abdomen & hernia",
+  "front": "What are the boundaries of the epiploic foramen (of Winslow), the opening into the lesser sac?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Anterior branch of the middle meningeal artery, torn where it grooves the thin bone at the pterion, causing an extradural (epidural) haematoma. It is biconvex/lens-shaped on CT and limited by suture lines. Pearl: lucid interval + lens-shaped bleed = epidural; crescent crossing sutures = subdural (bridging veins).",
+  "chapter": "Head, neck & neuroanatomy",
+  "front": "A blow to the temple (pterion) followed by a lucid interval then rapid deterioration — which vessel is torn and what collection forms?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Glossopharyngeal (IX), vagus (X) and accessory (XI), exiting with the internal jugular vein. A lesion there gives dysphagia, hoarseness, loss of gag and weak shoulder shrug/head turning. Pearl: jugular foramen = IX, X, XI; superior orbital fissure = III, IV, V1, VI.",
+  "chapter": "Head, neck & neuroanatomy",
+  "front": "Which three cranial nerves leave the skull through the jugular foramen, and what do they share there?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "The right coronary artery in about 80–85% of people; whichever artery gives the posterior descending artery defines coronary dominance. Pearl: right-dominant is the norm — so an inferior MI usually means RCA territory, with AV nodal block as a clue.",
+  "chapter": "Thorax, pelvis & lower limb",
+  "front": "In most people, which artery gives the posterior descending (interventricular) artery, and what does that define?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "'Water (ureter) passes under the bridge (uterine artery)', about 1.5–2 cm lateral to the cervix. Ureteric constrictions: pelviureteric junction, pelvic brim (crossing common iliac bifurcation), and intramural part at the bladder — stones lodge there. Pearl: the pelvic-brim crossing is both a stone site and a surgical danger point.",
+  "chapter": "Thorax, pelvis & lower limb",
+  "front": "During hysterectomy the ureter is at risk where it passes under the uterine artery. What is the classic phrase, and where else is the ureter narrow?",
+  "subject": "Anatomy"
+ },
+ {
+  "back": "Within physiological limits, increased end-diastolic volume (preload) stretches cardiac myocytes and increases stroke volume. Stretch improves actin–myosin overlap and calcium sensitivity. Pearl: Starling matches right and left ventricular outputs beat to beat — it is intrinsic, needing no nerves or hormones.",
+  "chapter": "Cardiovascular",
+  "front": "What does the Frank–Starling law state, in one line?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Via the glossopharyngeal nerve (IX) to the nucleus tractus solitarius; aortic arch baroreceptors use the vagus (X). The reflex increases vagal and decreases sympathetic outflow, causing bradycardia and vasodilatation. Pearl: carotid sinus = IX, aortic arch = X — both converge on the medulla.",
+  "chapter": "Cardiovascular",
+  "front": "Stretch of carotid sinus baroreceptors after a sudden BP rise sends afferents via which nerve, producing what response?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Systolic contraction compresses intramyocardial vessels, especially subendocardially, so LV perfusion peaks in diastole when compression is released. Tachycardia shortens diastole and can therefore provoke ischaemia. Pearl: subendocardium is perfused last and infarcts first.",
+  "chapter": "Cardiovascular",
+  "front": "Why does left ventricular coronary blood flow occur mainly in diastole, unlike most other organs?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Myogenic response of the afferent arteriole (stretch → constriction) and tubuloglomerular feedback: macula densa senses distal NaCl delivery and adjusts afferent tone via adenosine. Pearl: macula densa is the sensor, juxtaglomerular cells are the renin source — together the juxtaglomerular apparatus.",
+  "chapter": "Renal & fluids",
+  "front": "Which two mechanisms keep GFR fairly constant despite changes in arterial pressure (renal autoregulation)?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "It increases epithelial Na+ channels (ENaC) and Na+/K+-ATPase, so Na+ (and water) is reabsorbed while K+ and H+ are secreted into the lumen. Excess aldosterone therefore gives hypertension with hypokalaemic alkalosis. Pearl: aldosterone = Na+ in, K+ and H+ out.",
+  "chapter": "Renal & fluids",
+  "front": "Aldosterone acts on collecting-duct principal cells to do what to Na+, K+ and H+?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "To H+ in cerebrospinal fluid; CO2 crosses the blood–brain barrier freely and is hydrated to carbonic acid, generating H+, whereas H+ itself crosses poorly. Peripheral carotid/aortic bodies mainly sense low arterial PO2. Pearl: central = CO2/H+ drive; peripheral = hypoxia drive.",
+  "chapter": "Respiratory & allergy",
+  "front": "Central chemoreceptors in the medulla respond chiefly to what, and why does CO2 reach them so easily?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Anatomical dead space is air in conducting airways that never reaches alveoli (~150 mL). Physiological dead space adds alveoli that are ventilated but not perfused; it rises in pulmonary embolism. Pearl: in health the two are nearly equal; a big gap means wasted ventilation.",
+  "chapter": "Respiratory & allergy",
+  "front": "What is the difference between anatomical and physiological dead space?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "GLUT4, translocated to the membrane in skeletal muscle and adipose tissue. Brain (GLUT1/GLUT3), red cells, liver and intestinal mucosa take up glucose independently of insulin. Pearl: brain glucose uptake never waits for insulin — hence neuroglycopenia is about supply, not insulin lack.",
+  "chapter": "Endocrine physiology",
+  "front": "Insulin recruits which glucose transporter, in which tissues — and which tissues do not need insulin for glucose uptake?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Insulin-like growth factor-1 (IGF-1/somatomedin C), produced mainly by the liver under GH stimulation. It drives cartilage and bone growth and feeds back to suppress GH. Pearl: measure IGF-1, not random GH, when assessing acromegaly or GH deficiency.",
+  "chapter": "Endocrine physiology",
+  "front": "Most growth-promoting effects of growth hormone are mediated indirectly by which hormone, made where?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Released in response to peptides/amino acids in the stomach, gastric distension and vagal input; inhibited by low antral pH via somatostatin. It stimulates parietal-cell HCl secretion (largely via histamine from ECL cells). Pearl: gastrinoma (Zollinger–Ellison) = acid hypersecretion, refractory ulcers, diarrhoea.",
+  "chapter": "Endocrine physiology",
+  "front": "Gastrin from antral G cells is released in response to what, and what is its main action?",
+  "subject": "Physiology"
+ },
+ {
+  "back": "Phenylketonuria: phenylalanine hydroxylase deficiency, so phenylalanine accumulates and cannot be converted to tyrosine, making tyrosine essential. Pearl: screen newborns, restrict phenylalanine; maternal PKU damages the fetus even if the baby is only a carrier.",
+  "chapter": "Metabolism",
+  "front": "A baby with a musty odour, fair skin and developmental delay if untreated — which enzyme is deficient and which amino acid becomes essential?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Homocystinuria from cystathionine beta-synthase deficiency; homocysteine accumulates, causing lens dislocation (typically downward/inferonasal), osteoporosis and arterial/venous thrombosis. Pearl: Marfan lens goes up, homocystinuria lens goes down; B6 (pyridoxine) helps some patients.",
+  "chapter": "Metabolism",
+  "front": "Downward lens dislocation, tall habitus and early thrombosis — which enzyme defect, and how does it differ from Marfan syndrome?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Galactose-1-phosphate uridylyltransferase (GALT) in classic galactosaemia; galactose-1-phosphate accumulates in liver, kidney and lens. Pearl: remove galactose/lactose from the diet at once — and remember cataract here is from galactitol in the lens.",
+  "chapter": "Metabolism",
+  "front": "A milk-fed neonate with vomiting, jaundice, cataracts and E. coli sepsis — which enzyme is missing?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Von Gierke disease (type I): glucose-6-phosphatase deficiency, so the liver cannot release free glucose from glycogen or gluconeogenesis. Pearl: 'doll face', protuberant abdomen and gout later; frequent feeds/cornstarch prevent hypoglycaemia.",
+  "chapter": "Metabolism",
+  "front": "Fasting hypoglycaemia with hepatomegaly, lactic acidosis, hyperuricaemia and hyperlipidaemia in a child — which glycogen storage disease and enzyme?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Phosphofructokinase-1 (PFK-1), converting fructose-6-phosphate to fructose-1,6-bisphosphate; fructose-2,6-bisphosphate (made by PFK-2, raised by insulin) is its strongest allosteric activator, while ATP and citrate inhibit it. Pearl: PFK-1 is the committed step — glucose-6-phosphate can still go elsewhere.",
+  "chapter": "Metabolism",
+  "front": "What is the rate-limiting enzyme of glycolysis, and what is its most potent activator?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Thiamine (B1), as thiamine pyrophosphate for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase, branched-chain ketoacid dehydrogenase and transketolase. Pearl: give thiamine before glucose in a malnourished alcoholic, or glucose can precipitate Wernicke syndrome.",
+  "chapter": "Vitamins & nutrition",
+  "front": "Which vitamin deficiency causes both wet/dry beriberi and Wernicke encephalopathy, and which enzymes need it?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Niacin (B3) deficiency causes pellagra; tryptophan can be converted to niacin, so pellagra also appears when tryptophan is diverted (carcinoid) or poorly absorbed (Hartnup disease). Pearl: photosensitive 'Casal necklace' rash is the giveaway.",
+  "chapter": "Vitamins & nutrition",
+  "front": "Dermatitis, diarrhoea and dementia (the 3 Ds) — which vitamin, and which amino acid can substitute for it?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Denaturation (~95°C), primer annealing (~55°C) and extension (~72°C). Taq polymerase from Thermus aquaticus is heat-stable, surviving repeated denaturation. Pearl: PCR amplifies DNA exponentially — about 2^n copies after n cycles.",
+  "chapter": "Virology & molecular",
+  "front": "Name the three steps of each PCR cycle and the property of Taq polymerase that makes PCR practical.",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Southern = DNA, Northern = RNA, Western = protein (detected with labelled antibody). Pearl: 'SNoW DRoP' — Southern DNA, Northern RNA, Western Protein; Eastern blot (glycoproteins) is rarely asked.",
+  "chapter": "Virology & molecular",
+  "front": "Southern, Northern and Western blots detect what, respectively?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "The LDL receptor, in familial hypercholesterolaemia (autosomal dominant); impaired hepatic LDL clearance raises plasma LDL and causes premature coronary disease. Pearl: heterozygotes present in their 30s–40s, homozygotes in childhood — statins plus ezetimibe/PCSK9 therapy are the mainstays.",
+  "chapter": "Metabolism",
+  "front": "Tendon xanthomas, corneal arcus in youth and very high LDL from birth — which receptor is defective?",
+  "subject": "Biochemistry"
+ },
+ {
+  "back": "Epithelioid macrophages (activated macrophages with abundant pale cytoplasm), often fused into Langhans giant cells, surrounded by lymphocytes. Th1-derived interferon-gamma activates the macrophages. Pearl: caseating granuloma suggests TB; non-caseating suggests sarcoidosis.",
+  "chapter": "General pathology",
+  "front": "What cell defines a granuloma, and which T-helper cytokine is central to forming it?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Abundant lysosomal enzymes and little structural protein cause complete enzymatic digestion, turning tissue into liquid; neutrophil enzymes do the same in an abscess. Pearl: most solid organs (heart, kidney, spleen) show coagulative necrosis with preserved outlines — brain is the classic exception.",
+  "chapter": "General pathology",
+  "front": "Why does dead brain tissue (and a bacterial abscess) undergo liquefactive rather than coagulative necrosis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Endothelial injury, abnormal blood flow (stasis or turbulence), and hypercoagulability. Pearl: arterial thrombi are usually platelet-rich and flow-related; venous thrombi are fibrin/red-cell rich and stasis-related — hence different drug strategies.",
+  "chapter": "General pathology",
+  "front": "What are the three components of Virchow triad for thrombosis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "A keloid grows beyond the original wound margins, rarely regresses and tends to recur after excision; a hypertrophic scar stays within the wound and often flattens with time. Both reflect excess collagen deposition. Pearl: keloids favour earlobes, shoulders and sternum, and are commoner in darker skin.",
+  "chapter": "General pathology",
+  "front": "How does a keloid differ from a hypertrophic scar?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "RB1 tumour suppressor on 13q; in hereditary disease one defective copy is inherited (first hit in every cell) and a somatic second hit in a retinal cell starts the tumour. Pearl: RB protein holds E2F in check at the G1/S checkpoint — lose RB, lose the brake.",
+  "chapter": "Neoplasia & haematology",
+  "front": "A child with retinoblastoma later develops osteosarcoma — which gene, and what is the 'two-hit' idea?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Burkitt lymphoma; t(8;14) places c-MYC (chromosome 8) beside the immunoglobulin heavy-chain locus (14), driving relentless B-cell proliferation. Pale macrophages among dark tumour cells give the starry-sky pattern. Pearl: fastest-growing human tumour — watch for tumour lysis on treatment.",
+  "chapter": "Neoplasia & haematology",
+  "front": "A jaw mass in an African child with a 'starry sky' histology and t(8;14) — diagnosis and gene involved?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Acute promyelocytic leukaemia (AML-M3): PML–RARA fusion blocks maturation; all-trans retinoic acid (ATRA) forces differentiation and, with arsenic trioxide, is curative in most. Pearl: suspect APL whenever AML presents with DIC — start ATRA on suspicion, do not wait for genetics.",
+  "chapter": "Neoplasia & haematology",
+  "front": "AML blasts with bundles of Auer rods ('faggot cells'), t(15;17) and DIC — which subtype and which differentiating drug?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Minimal change disease, the commonest cause of nephrotic syndrome in children; selective proteinuria and excellent steroid response. Pearl: normal light microscopy + effaced foot processes = minimal change; FSGS shows segmental scars and responds poorly.",
+  "chapter": "Systemic pathology",
+  "front": "A young child with nephrotic syndrome, normal light microscopy and diffuse podocyte foot-process effacement on EM — diagnosis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "The fatty streak: lipid-laden foam cells in the intima, derived mainly from macrophages that have ingested oxidised LDL via scavenger receptors. Pearl: scavenger receptors are not down-regulated by cholesterol — that is why foam cells keep filling up.",
+  "chapter": "Systemic pathology",
+  "front": "What is the earliest lesion of atherosclerosis, and which cell forms the foam cells within it?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Alpha-1 antitrypsin deficiency; unopposed neutrophil elastase destroys alveolar walls (panacinar, basal), while misfolded protein accumulating in hepatocytes causes liver disease. Pearl: smoking-related centriacinar emphysema hits the apices; A1AT deficiency hits the bases.",
+  "chapter": "Systemic pathology",
+  "front": "Panacinar emphysema worst at the lung bases in a young non-smoker with liver disease — which deficiency?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "NAPQI, normally conjugated by glutathione; once glutathione is depleted it causes centrilobular hepatic necrosis. N-acetylcysteine replenishes glutathione and is most effective when given early. Pearl: plot levels on the Rumack–Matthew nomogram, but never delay NAC in a staggered or late presentation.",
+  "chapter": "Drugs & toxicology",
+  "front": "In paracetamol overdose, which toxic metabolite accumulates, what normally detoxifies it, and what is the antidote?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Hypokalaemia (also hypomagnesaemia, hypercalcaemia); features include nausea/vomiting, yellow-green vision (xanthopsia) and arrhythmias such as bidirectional ventricular tachycardia or AV block with atrial tachycardia. Pearl: digoxin-specific Fab fragments are the antidote for life-threatening toxicity.",
+  "chapter": "Drugs & toxicology",
+  "front": "Which electrolyte abnormality potentiates digoxin toxicity, and what are two classic features of that toxicity?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Nephrogenic diabetes insipidus from lithium's action on collecting-duct principal cells; other classic effects are hypothyroidism, fine tremor, acne and Ebstein anomaly in the fetus. Pearl: lithium has a narrow therapeutic index — dehydration or thiazides can precipitate toxicity.",
+  "chapter": "Drugs & toxicology",
+  "front": "A patient on long-term lithium develops polyuria unresponsive to desmopressin — what has happened, and name one other classic lithium effect.",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Penicillin-binding proteins (transpeptidases), blocking peptidoglycan cross-linking so the wall fails. MRSA carries mecA encoding altered PBP2a with low beta-lactam affinity. Pearl: beta-lactamases are a different mechanism — that is what clavulanate/tazobactam inhibit.",
+  "chapter": "Antimicrobials",
+  "front": "Beta-lactam antibiotics kill by binding which bacterial targets, and how does MRSA resist them?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "It binds the D-Ala-D-Ala terminus of peptidoglycan precursors, preventing wall assembly. Rapid infusion causes 'red man' syndrome from histamine release — not true allergy. Pearl: vancomycin is IV for MRSA sepsis but oral (not absorbed) for C. difficile colitis.",
+  "chapter": "Antimicrobials",
+  "front": "Vancomycin binds which cell-wall precursor terminus, and what infusion reaction must you avoid by slow IV administration?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Isoniazid causes pyridoxine-responsive peripheral neuropathy (and hepatitis, seizures in overdose); ethambutol causes dose-related optic neuritis with red–green colour blindness. Pearl: rifampicin = orange urine and enzyme induction; pyrazinamide = hyperuricaemia/gout.",
+  "chapter": "Antimicrobials",
+  "front": "Which antitubercular drug causes peripheral neuropathy preventable with pyridoxine, and which causes optic neuritis?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "They close ATP-sensitive K+ channels on pancreatic beta cells, depolarising the cell and triggering insulin release regardless of glucose. Main adverse effects: hypoglycaemia and weight gain. Pearl: because they force insulin out, they need functioning beta cells — useless in type 1 diabetes.",
+  "chapter": "Endocrine & diabetes",
+  "front": "How do sulfonylureas lower glucose, and what are their two main adverse effects?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Agranulocytosis, a rare but dangerous adverse effect of thionamides; stop the drug immediately and check a full blood count urgently. Pearl: counsel every patient starting a thionamide — sore throat/fever means stop and get bloods the same day.",
+  "chapter": "Endocrine & diabetes",
+  "front": "A patient on methimazole (carbimazole) develops fever and sore throat — what must you suspect and do?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Alpha-1 vasoconstriction reverses hypotension and mucosal oedema, beta-1 increases cardiac output, and beta-2 bronchodilates and stabilises mast cells. Give intramuscularly into the anterolateral thigh. Pearl: antihistamines and steroids are adjuncts only — never delay adrenaline.",
+  "chapter": "Autonomic & cardiovascular",
+  "front": "Why is adrenaline (epinephrine) the drug of choice in anaphylaxis, receptor by receptor?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "Dihydropyridines dilate arterioles more than venules, raising capillary pressure and causing dose-dependent ankle oedema (not fluid retention). Verapamil (non-dihydropyridine) instead causes constipation and AV block, and should not be combined casually with beta-blockers. Pearl: amlodipine oedema does not respond well to diuretics.",
+  "chapter": "Autonomic & cardiovascular",
+  "front": "Amlodipine commonly causes ankle oedema — why, and how does verapamil's adverse-effect profile differ?",
+  "subject": "Pharmacology"
+ },
+ {
+  "back": "PBP2a, encoded by the mecA gene. It has low affinity for beta-lactams, so treatment relies on agents such as vancomycin or linezolid. Pearl: mecA = MRSA's alternative target.",
+  "chapter": "Bacteriology & parasitology",
+  "front": "MRSA resists beta-lactams by producing which altered penicillin-binding protein, encoded by which gene?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Corynebacterium diphtheriae exotoxin ADP-ribosylates elongation factor-2, halting protein synthesis. Toxigenicity is shown by the Elek test. Pearl: diphtheria toxin switches off EF-2.",
+  "chapter": "Bacteriology & parasitology",
+  "front": "A grey pseudomembrane over the tonsils with bull neck — which toxin action causes the damage?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Urease, which splits urea to ammonia and buffers acid around the organism. The urea breath test detects labelled CO2 from labelled urea. Pearl: urease-positive in the stomach = H. pylori.",
+  "chapter": "Bacteriology & parasitology",
+  "front": "Which enzyme lets Helicobacter pylori survive gastric acid, and which breath test exploits it?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Entamoeba histolytica. It can also cause an amoebic liver abscess, typically in the right lobe, with anchovy-sauce pus. Pearl: ingested RBCs in the trophozoite clinch E. histolytica.",
+  "chapter": "Bacteriology & parasitology",
+  "front": "Flask-shaped colonic ulcers with bloody mucoid diarrhoea and trophozoites containing ingested RBCs — organism?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Hypnozoites in the liver; primaquine gives radical cure. Check G6PD status first because primaquine can cause haemolysis in G6PD deficiency. Pearl: vivax hides in the liver — primaquine flushes it out.",
+  "chapter": "Bacteriology & parasitology",
+  "front": "Relapsing malaria months after treatment in P. vivax is due to which dormant stage, and which drug clears it?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Rabies, caused by a lyssavirus (a rhabdovirus). Negri bodies are eosinophilic intracytoplasmic inclusions, classically in hippocampal neurons. Pearl: bullet virus + Negri bodies = rabies.",
+  "chapter": "Virology & molecular",
+  "front": "Bullet-shaped virus, Negri bodies in neurons and hydrophobia after a dog bite — diagnosis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Measles virus. Years later it can cause subacute sclerosing panencephalitis (SSPE), a slow, fatal demyelinating illness. Pearl: Koplik spots precede the measles rash.",
+  "chapter": "Virology & molecular",
+  "front": "Koplik spots, coryza, conjunctivitis and a cephalocaudal rash in a child — organism and a late CNS complication?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Rotavirus. Its segmented dsRNA genome allows reassortment, and an oral live vaccine is part of India's Universal Immunisation Programme. Pearl: wheel-like (rota) virus, winter diarrhoea in infants.",
+  "chapter": "Virology & molecular",
+  "front": "Segmented double-stranded RNA virus that is the classic cause of severe dehydrating diarrhoea in infants?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Mucormycosis (Rhizopus/Mucor group). It invades blood vessels causing tissue necrosis; treat with liposomal amphotericin B and surgical debridement. Pearl: broad aseptate hyphae at 90 degrees = Mucor.",
+  "chapter": "Mycology & immunology",
+  "front": "Diabetic ketoacidosis with black nasal eschar and broad, ribbon-like aseptate hyphae branching at right angles — diagnosis?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Type IV, delayed-type (T-cell mediated) hypersensitivity. It is antibody-independent and driven by sensitised T lymphocytes and macrophages. Pearl: type IV is the only T-cell type — think TB test.",
+  "chapter": "Mycology & immunology",
+  "front": "Mantoux induration read at 48-72 hours and contact dermatitis are examples of which hypersensitivity type?",
+  "subject": "Microbiology"
+ },
+ {
+  "back": "Mummification, from rapid dehydration in hot, dry conditions. Contrast adipocere, the waxy saponification of fat in warm, moist surroundings. Pearl: dry heat mummifies; moist warmth makes adipocere.",
+  "chapter": "Forensic: death, asphyxia & poisoning",
+  "front": "A body recovered from a hot, dry environment is shrivelled and leathery with preserved features — this change is called what?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Drowning. Inhaled water churned with air and mucus forms fine froth; diatoms in bone marrow support antemortem drowning. Pearl: fine froth that reappears on wiping points to drowning.",
+  "chapter": "Forensic: death, asphyxia & poisoning",
+  "front": "Fine, persistent froth at the mouth and nostrils with voluminous, oedematous lungs suggests which mode of death?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "An incised wound, produced by a sharp-edged weapon. Lacerations from blunt force have irregular margins with tissue bridging and crushed hair bulbs. Pearl: bridging and crushed bulbs = blunt laceration.",
+  "chapter": "Injuries & identification",
+  "front": "A wound with clean-cut margins, no tissue bridging and hair bulbs cut through is an incised wound or a laceration?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "About 5-7 days old; the yellow colour is due to bilirubin formed as haemoglobin breaks down. Colour change proceeds red-blue to green (biliverdin) to yellow. Pearl: green then yellow means the bruise is several days old.",
+  "chapter": "Injuries & identification",
+  "front": "A bruise that has turned yellow is roughly how old, and which pigment causes the yellow colour?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Dactyloscopy (fingerprinting). Ridge patterns form in fetal life, remain unchanged, and are unique even in identical twins. Pearl: fingerprints beat every other identification method.",
+  "chapter": "Injuries & identification",
+  "front": "Which identification method, based on ridge patterns that never change through life, is considered the most reliable?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "The McNaughten rule, the basis of the insanity defence in Indian law. The defect must be of reason from disease of the mind at the time of the act. Pearl: McNaughten = did not know it was wrong.",
+  "chapter": "Injuries & identification",
+  "front": "Which legal rule excuses an accused who, from unsoundness of mind, did not know the nature or wrongness of the act?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "NAPQI, normally detoxified by glutathione; N-acetylcysteine replenishes glutathione and is most effective given early. Pearl: NAC for paracetamol — do not wait for symptoms.",
+  "chapter": "Drugs & toxicology",
+  "front": "Paracetamol overdose causes liver necrosis via which metabolite, and what is the antidote?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Methanol, metabolised to formic acid which damages the optic nerve. Block alcohol dehydrogenase with fomepizole (or ethanol) and dialyse in severe cases. Pearl: methanol blinds; ethanol/fomepizole blocks its activation.",
+  "chapter": "Drugs & toxicology",
+  "front": "Visual blurring described as a snowfield, with severe metabolic acidosis after drinking illicit liquor — poison and antidote?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Opioid poisoning, reversed by naloxone. Naloxone is short-acting, so watch for re-sedation and repeat or infuse as needed. Pearl: pinpoint + slow breathing = naloxone.",
+  "chapter": "Drugs & toxicology",
+  "front": "Pinpoint pupils, respiratory depression and coma form the classic triad of which poisoning, reversed by what?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "Lead. The gum line (Burton line) is lead sulphide; chelation with agents such as calcium disodium EDTA or succimer is used in significant poisoning. Pearl: Burton line + wrist drop = lead.",
+  "chapter": "Drugs & toxicology",
+  "front": "Blue line on the gums, wrist drop, abdominal colic and basophilic stippling of RBCs point to poisoning by which metal?",
+  "subject": "Forensic Medicine"
+ },
+ {
+  "back": "The proportion of truly disease-free people who test negative: true negatives divided by all without disease. A highly specific test rarely gives false positives. Pearl: sensitivity rules out (SnOUT); specificity rules in (SpIN).",
+  "chapter": "Epidemiology & biostatistics",
+  "front": "How is specificity of a screening test defined?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Incidence in the exposed divided by incidence in the unexposed. Above 1 means exposure is associated with higher risk of the outcome. Pearl: cohort gives incidence, so it gives relative risk directly.",
+  "chapter": "Epidemiology & biostatistics",
+  "front": "In a cohort study, how is relative risk calculated and what does a value above 1 mean?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "To balance known and unknown confounders between groups, so differences in outcome can be attributed to the intervention. Blinding separately reduces observer and performance bias. Pearl: randomisation fights confounding; blinding fights bias.",
+  "chapter": "Epidemiology & biostatistics",
+  "front": "What is the main purpose of randomisation in a randomised controlled trial?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "About 95% (95.4%). Roughly 68% lie within 1 SD and 99.7% within 3 SD. Pearl: 68-95-99.7 is the normal curve in three numbers.",
+  "chapter": "Epidemiology & biostatistics",
+  "front": "In a normal distribution, what proportion of values lies within mean plus or minus 2 standard deviations?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "If there were truly no effect, a result at least this extreme would occur by chance about 3% of the time. Below the conventional 0.05 threshold it is called statistically significant, which is not the same as clinically important. Pearl: p is about chance under the null, not the probability the treatment works.",
+  "chapter": "Epidemiology & biostatistics",
+  "front": "A p-value of 0.03 in a trial means what, in plain terms?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "BCG, oral polio vaccine (OPV-0) and hepatitis B birth dose, ideally within 24 hours of birth for hepatitis B. Pentavalent vaccine then follows at 6, 10 and 14 weeks. Pearl: birth trio — BCG, OPV, Hep B.",
+  "chapter": "National health programmes",
+  "front": "Under India's Universal Immunisation Programme, which three vaccines are given as birth doses?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Rs 5 lakh per family per year, on a family-floater basis for eligible vulnerable families. It is cashless at empanelled hospitals. Pearl: PM-JAY = 5 lakh per family per year.",
+  "chapter": "National health programmes",
+  "front": "Ayushman Bharat PM-JAY provides health cover of how much per family per year for secondary and tertiary hospitalisation?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Six months total: 2 months of isoniazid, rifampicin, pyrazinamide and ethambutol (HRZE), then 4 months of HRE. Cases are notified and tracked through the Ni-kshay portal. Pearl: drug-sensitive TB = 2HRZE/4HRE.",
+  "chapter": "National health programmes",
+  "front": "Under NTEP, what is the standard treatment duration and intensive-phase drug combination for drug-sensitive pulmonary TB?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "1 lakh IU at 9 months (with measles vaccine), then 2 lakh IU every 6 months up to 5 years of age. It prevents xerophthalmia and nutritional blindness. Pearl: 1 lakh first, then 2 lakh six-monthly.",
+  "chapter": "Nutrition & maternal-child health",
+  "front": "Under the national vitamin A prophylaxis programme, what dose is given at 9 months and thereafter?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Low height-for-age is stunting, reflecting chronic undernutrition; low weight-for-height is wasting, reflecting acute undernutrition. Low weight-for-age is underweight, a mix of both. Pearl: stunting is chronic (height), wasting is acute (weight for height).",
+  "chapter": "Nutrition & maternal-child health",
+  "front": "Low height-for-age versus low weight-for-height in a child — which is stunting and which is wasting?",
+  "subject": "Community Medicine"
+ },
+ {
+  "back": "Severe aortic stenosis. The triad reflects fixed cardiac output; symptoms mark a poor prognosis without valve replacement. Pearl: SAD triad — syncope, angina, dyspnoea — in aortic stenosis.",
+  "chapter": "Cardiovascular",
+  "front": "Exertional syncope, angina and dyspnoea with a slow-rising pulse and ejection systolic murmur radiating to the carotids — diagnosis?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Acute end-organ damage (encephalopathy, MI, pulmonary oedema, AKI, retinopathy) defines an emergency and needs controlled IV lowering; urgency has severe elevation without acute damage. Pearl: damage, not the number, makes it an emergency.",
+  "chapter": "Cardiovascular",
+  "front": "What distinguishes a hypertensive emergency from hypertensive urgency?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Infective endocarditis, diagnosed by the modified Duke criteria combining blood cultures and echocardiographic vegetations with clinical features. Osler nodes are painful (immunologic); Janeway lesions are painless (vascular). Pearl: painful Osler, painless Janeway.",
+  "chapter": "Cardiovascular",
+  "front": "Fever, new murmur, Osler nodes, Janeway lesions and splinter haemorrhages — which criteria confirm the diagnosis?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "FEV1/FVC below 0.70 defines obstruction. An FEV1 rise of at least 12% and 200 mL after bronchodilator indicates significant reversibility, favouring asthma over COPD. Pearl: obstruction under 0.70; reversibility points to asthma.",
+  "chapter": "Respiratory & allergy",
+  "front": "On spirometry, what FEV1/FVC ratio defines airflow obstruction, and what change after bronchodilator suggests asthma?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Light's criteria: exudate if pleural/serum protein ratio >0.5, pleural/serum LDH ratio >0.6, or pleural LDH > two-thirds the upper limit of normal serum LDH. Any one criterion makes it an exudate. Pearl: Light's — one positive and it is an exudate.",
+  "chapter": "Respiratory & allergy",
+  "front": "Which criteria separate a pleural exudate from a transudate using protein and LDH?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "CT pulmonary angiography, which directly shows clot in the pulmonary arteries. D-dimer is useful only to exclude PE in low-probability patients, not to confirm it. Pearl: D-dimer excludes; CTPA confirms.",
+  "chapter": "Respiratory & allergy",
+  "front": "Sudden dyspnoea, pleuritic pain and tachycardia after a long flight — best confirmatory test if the patient is stable?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Within 4.5 hours of symptom onset in eligible patients, after a non-contrast CT head excludes haemorrhage. Large-vessel occlusion may also qualify for mechanical thrombectomy. Pearl: CT first, then alteplase within 4.5 hours.",
+  "chapter": "Neurology",
+  "front": "Within what time window can IV thrombolysis be given for acute ischaemic stroke, and what scan comes first?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Parkinson disease, from loss of dopaminergic neurons in the substantia nigra. Levodopa (with a decarboxylase inhibitor such as carbidopa) is the most effective symptomatic treatment. Pearl: tremor, rigidity, bradykinesia — replace the missing dopamine.",
+  "chapter": "Neurology",
+  "front": "Resting pill-rolling tremor, rigidity, bradykinesia and a shuffling gait — diagnosis and mainstay drug?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Graves disease, caused by stimulating antibodies against the TSH receptor. The ophthalmopathy is specific to Graves among causes of thyrotoxicosis. Pearl: exophthalmos plus thyrotoxicosis = Graves.",
+  "chapter": "Endocrine & diabetes",
+  "front": "Weight loss, tremor, heat intolerance and exophthalmos with a diffuse goitre — diagnosis and antibody?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Primary adrenal insufficiency (Addison disease). A short Synacthen (ACTH stimulation) test showing inadequate cortisol rise confirms it; treat with hydrocortisone plus fludrocortisone. Pearl: pigmentation plus high potassium points to Addison.",
+  "chapter": "Endocrine & diabetes",
+  "front": "Hyperpigmentation, postural hypotension, hyponatraemia and hyperkalaemia — diagnosis and confirmatory test?",
+  "subject": "Medicine"
+ },
+ {
+  "back": "Acute pancreatitis; gallstones and alcohol are the two commonest causes. Lipase is more specific and stays elevated longer than amylase. Pearl: pain through to the back plus lipase 3x = pancreatitis.",
+  "chapter": "GI, liver & abdomen",
+  "front": "Severe epigastric pain radiating to the back with lipase more than three times normal — diagnosis and two commonest causes?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Colorectal carcinoma. CEA is not a screening test but is used for prognosis and monitoring recurrence after treatment. Pearl: CEA follows the cancer; it does not find it.",
+  "chapter": "GI, liver & abdomen",
+  "front": "Apple-core lesion on barium enema with altered bowel habit and weight loss — diagnosis, and role of CEA?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Perforated peptic ulcer with pneumoperitoneum. Resuscitate, give IV fluids and antibiotics, and proceed to surgery, usually omental patch closure. Pearl: free air under the diaphragm = perforated hollow viscus until proven otherwise.",
+  "chapter": "GI, liver & abdomen",
+  "front": "Sudden severe abdominal pain, board-like rigidity and free air under the diaphragm on erect chest X-ray — diagnosis?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Gastric outlet obstruction, classically from pyloric stenosis due to peptic ulcer scarring. Loss of gastric HCl causes the alkalosis, with paradoxical aciduria. Pearl: vomiting acid makes the blood alkaline.",
+  "chapter": "GI, liver & abdomen",
+  "front": "Projectile vomiting of stale food, succussion splash and hypochloraemic, hypokalaemic metabolic alkalosis — diagnosis?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Tension pneumothorax: decompress immediately (finger thoracostomy or large-bore needle), then insert a chest drain. Do not wait for a chest X-ray. Pearl: tension pneumothorax is a clinical diagnosis — decompress first.",
+  "chapter": "Trauma & burns",
+  "front": "Absent breath sounds, hyperresonance, tracheal deviation and hypotension after chest trauma — immediate action?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Emergency laparotomy, as free intraperitoneal fluid with instability implies significant bleeding. A stable patient instead goes for contrast CT to grade injuries. Pearl: FAST-positive plus unstable = theatre; stable = CT.",
+  "chapter": "Trauma & burns",
+  "front": "In blunt abdominal trauma, what does a positive FAST scan in a haemodynamically unstable patient mandate?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Benign prostatic hyperplasia. Alpha-blockers (e.g. tamsulosin) relax prostatic smooth muscle; 5-alpha-reductase inhibitors (e.g. finasteride) shrink the gland over months. Pearl: alpha-blockers act fast; finasteride shrinks slowly.",
+  "chapter": "Urology",
+  "front": "Hesitancy, poor stream, nocturia and a smoothly enlarged prostate in an older man — diagnosis and two drug classes?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Non-contrast CT of the kidneys, ureters and bladder (CT KUB), the most sensitive test for urinary calculi. NSAIDs such as diclofenac are first-line analgesia. Pearl: CT KUB without contrast finds the stone.",
+  "chapter": "Urology",
+  "front": "Colicky loin-to-groin pain with haematuria — which imaging is the investigation of choice for a ureteric stone?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Fibroadenoma, the commonest benign breast tumour in young women; its mobility earns it the name breast mouse. Rapid growth suggests a phyllodes tumour instead. Pearl: young, mobile and rubbery = fibroadenoma.",
+  "chapter": "Breast & endocrine surgery",
+  "front": "A painless, highly mobile, rubbery breast lump in a woman in her twenties — most likely diagnosis?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "Hypocalcaemia from inadvertent parathyroid removal or devascularisation, shown by Chvostek and Trousseau signs. Hoarseness after thyroidectomy suggests recurrent laryngeal nerve injury. Pearl: tingling after thyroidectomy = check calcium.",
+  "chapter": "Breast & endocrine surgery",
+  "front": "Perioral tingling and carpopedal spasm a day after total thyroidectomy — cause and the nerve injury that causes hoarseness?",
+  "subject": "Surgery"
+ },
+ {
+  "back": "McRoberts manoeuvre (hyperflex maternal thighs onto abdomen) plus suprapubic pressure, with gentle axial traction. Avoid fundal pressure, which worsens impaction. Pearl: Think 'legs up, pressure above the pubis — never push the fundus'.",
+  "chapter": "Obstetric emergencies",
+  "front": "Head delivered but shoulders stuck (shoulder dystocia): first manoeuvres, and what must be avoided?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Haemolysis, Elevated Liver enzymes, Low Platelets — a severe variant of pre-eclampsia. Stabilise (magnesium sulfate, control BP, correct coagulopathy) and deliver; delivery is definitive. Pearl: Right upper quadrant pain in a hypertensive pregnant woman is HELLP until proved otherwise.",
+  "chapter": "Obstetric emergencies",
+  "front": "HELLP syndrome: what do the letters stand for, and what is definitive management?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Call for help, place mother knee-chest or steep Trendelenburg, manually elevate the presenting part off the cord, handle cord minimally (keep warm and moist, do not push it back), fill bladder if delay expected, and proceed to emergency caesarean unless vaginal birth is imminent. Pearl: Relieve cord compression first; every minute counts for the fetus.",
+  "chapter": "Obstetric emergencies",
+  "front": "Cord prolapse after membrane rupture: immediate steps before delivery?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "5 cm cervical dilatation. Before that is the latent phase, where slower progress can still be normal. Pearl: 5 cm, not the older 4 cm, is the modern active-phase threshold.",
+  "chapter": "Labour & pregnancy",
+  "front": "In the WHO Labour Care Guide, the active first stage of labour begins at what cervical dilatation?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Routinely at about 28 weeks of pregnancy and again within 72 hours after delivery (and after any sensitising event such as abortion, ectopic pregnancy or amniocentesis). Pearl: Anti-D prevents sensitisation — it cannot undo antibodies already formed.",
+  "chapter": "Labour & pregnancy",
+  "front": "Rh-negative mother, Rh-positive baby: when is anti-D immunoglobulin given?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Single-step 75 g oral glucose load irrespective of fasting status; 2-hour plasma glucose of 140 mg/dL or more diagnoses gestational diabetes. Pearl: DIPSI = one value, 2 hours, 140.",
+  "chapter": "Labour & pregnancy",
+  "front": "DIPSI criteria for gestational diabetes in India: test and cutoff?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Endometrial carcinoma (classically oestrogen-driven endometrioid type). Assess with transvaginal ultrasound and obtain endometrial sampling, ideally hysteroscopy-directed biopsy. Pearl: Any postmenopausal bleeding is endometrial cancer until tissue proves otherwise.",
+  "chapter": "Gynaecology",
+  "front": "Postmenopausal bleeding in an obese woman: malignancy to exclude and how?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Red (carneous) degeneration of the fibroid. Manage conservatively with analgesia, rest and hydration; surgery is avoided in pregnancy. Pearl: Red degeneration is painful but self-limiting — treat the mother, spare the uterus.",
+  "chapter": "Gynaecology",
+  "front": "Pregnant woman with a fibroid develops acute localised pain, low-grade fever and raised WBC: diagnosis and management?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Copper intrauterine device, inserted within 5 days of unprotected intercourse (or within 5 days of earliest estimated ovulation); it also provides ongoing contraception. Pearl: Copper IUCD beats pills and keeps working afterwards.",
+  "chapter": "Contraception & endocrine",
+  "front": "Most effective emergency contraception, and up to how long after unprotected intercourse?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Baby under 6 months old, exclusive (or near-exclusive) breastfeeding day and night, and mother remains amenorrhoeic. Pearl: All three must hold — if any one fails, add another method.",
+  "chapter": "Contraception & endocrine",
+  "front": "Lactational amenorrhoea method: the three conditions for over 98% efficacy?",
+  "subject": "Obstetrics & Gynaecology"
+ },
+ {
+  "back": "Therapeutic hypothermia (whole-body cooling to about 33.5°C for 72 hours), started within 6 hours of birth in infants of 36 weeks or more. Pearl: Cool early, cool for 3 days, rewarm slowly.",
+  "chapter": "Neonatology",
+  "front": "Term newborn with moderate-severe hypoxic-ischaemic encephalopathy: neuroprotective treatment and its window?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Respiratory distress syndrome from surfactant deficiency. Antenatal corticosteroids prevent it; treat with CPAP and exogenous surfactant. Pearl: The more preterm the baby, the less surfactant, the stiffer the lung.",
+  "chapter": "Neonatology",
+  "front": "Preterm baby with grunting, retractions and a ground-glass chest X-ray with air bronchograms: diagnosis and key treatments?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Start within 1 hour of birth (colostrum first), exclusive breastfeeding for 6 months, then continued breastfeeding with complementary foods up to 2 years and beyond. Pearl: 1 hour, 6 months exclusive, 2 years and beyond.",
+  "chapter": "Neonatology",
+  "front": "Ideal breastfeeding practice: initiation, exclusivity and total duration?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "BCG, oral polio vaccine zero dose, and hepatitis B birth dose (within 24 hours, especially for institutional deliveries). Pearl: Birth trio — BCG, OPV-0, HepB.",
+  "chapter": "Immunisation & infections",
+  "front": "Which vaccines are given at birth under India's Universal Immunisation Programme?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Diphtheria (Corynebacterium diphtheriae). Give diphtheria antitoxin as early as possible plus penicillin or a macrolide, isolate the child and watch for myocarditis and neuropathy. Pearl: Antitoxin neutralises toxin — do not wait for culture to give it.",
+  "chapter": "Immunisation & infections",
+  "front": "Grey adherent throat membrane that bleeds on removal, with bull neck: diagnosis and urgent treatment?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Low-osmolarity oral rehydration solution to prevent/treat dehydration, plus zinc for 14 days — 20 mg daily if 6 months or older, 10 mg daily if under 6 months. Pearl: ORS saves life today; zinc shortens the episode and prevents the next.",
+  "chapter": "Immunisation & infections",
+  "front": "Acute watery diarrhoea in a child: cornerstone therapy and zinc dose?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Nutritional rickets from vitamin D deficiency: low or normal calcium, low phosphate, raised alkaline phosphatase and raised PTH. Pearl: Soft, unmineralised growing bone bends under the child's weight.",
+  "chapter": "Nutrition & development",
+  "front": "Toddler with wrist widening, rachitic rosary, bow legs and cupping-fraying of metaphyses: diagnosis and biochemistry?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Sits unsupported about 6-7 months, pincer grasp about 9-10 months, walks alone about 12-15 months, two-word phrases about 18-24 months. Pearl: Sit 6, pinch 9, walk 12, combine words by 2 years.",
+  "chapter": "Nutrition & development",
+  "front": "Approximate ages: sits unsupported, pincer grasp, walks alone, two-word phrases?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Nephrotic syndrome; minimal change disease is commonest in childhood, and oral prednisolone is first-line treatment. Pearl: Puffy eyes in the morning in a toddler — check urine protein.",
+  "chapter": "Paediatrics",
+  "front": "Child with periorbital oedema, heavy proteinuria, hypoalbuminaemia and hyperlipidaemia: diagnosis, commonest cause and first-line drug?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Acute bronchiolitis, most often respiratory syncytial virus. Management is supportive — oxygen, hydration/feeding support and monitoring; antibiotics, steroids and bronchodilators are not routinely helpful. Pearl: Bronchiolitis is a supportive-care disease, not an antibiotic disease.",
+  "chapter": "Paediatrics",
+  "front": "Infant under 2 years with coryza, cough, wheeze and crackles in winter: likeliest diagnosis, organism and management principle?",
+  "subject": "Paediatrics"
+ },
+ {
+  "back": "Loss of 30 dB or more over at least 3 consecutive frequencies within 72 hours. It is an otological emergency — urgent audiogram and ENT review, early corticosteroids, and MRI of the internal acoustic meatus to exclude a retrocochlear lesion. Pearl: Sudden deafness is to the ear what sudden blindness is to the eye.",
+  "chapter": "Ear",
+  "front": "Sudden sensorineural hearing loss: definition and urgency?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Benign paroxysmal positional vertigo, usually posterior semicircular canal canalithiasis. Treat with the Epley canalith repositioning manoeuvre. Pearl: Seconds-long positional vertigo that fatigues is BPPV, not Meniere disease.",
+  "chapter": "Ear",
+  "front": "Brief vertigo lasting under a minute on rolling over in bed, with fatigable torsional nystagmus on Dix-Hallpike: diagnosis and treatment?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Bell palsy, a lower motor neuron facial nerve lesion — forehead involvement distinguishes it from an upper motor neuron lesion where the forehead is spared. Give corticosteroids within 72 hours and protect the eye with lubrication. Pearl: Forehead involved = lower motor neuron.",
+  "chapter": "Ear",
+  "front": "Acute unilateral facial weakness including the forehead, with hyperacusis: diagnosis, why forehead involvement matters, and treatment?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Little area on the anteroinferior nasal septum (Kiesselbach plexus). Sit leaning forward and pinch the soft part of the nose firmly for 10-15 minutes. Pearl: Pinch the soft nose, lean forward — never tilt the head back.",
+  "chapter": "Nose & sinuses",
+  "front": "Commonest site of anterior epistaxis and correct first aid?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Symptoms persisting beyond 10 days without improvement, severe onset with high fever and purulent discharge for 3-4 days, or 'double worsening' after initial improvement. The maxillary sinus is most commonly involved. Pearl: Ten days, severe start, or double worsening — think bacterial.",
+  "chapter": "Nose & sinuses",
+  "front": "When does a common cold become acute bacterial rhinosinusitis, and which sinus is most often involved?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Asthma, nasal polyps (typically bilateral ethmoidal) and aspirin/NSAID sensitivity. Pearl: Asthma plus polyps — ask about aspirin intolerance before prescribing NSAIDs.",
+  "chapter": "Nose & sinuses",
+  "front": "Samter triad: the three components?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Both cords lie paramedian (near the midline), so the voice may be surprisingly preserved but the airway is narrowed, causing stridor and respiratory obstruction that may need tracheostomy. Pearl: One cord palsy loses voice; two cords palsy loses airway.",
+  "chapter": "Larynx & neck",
+  "front": "Bilateral recurrent laryngeal nerve palsy: cord position, main symptom and danger?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Ludwig angina, cellulitis of the submandibular space usually from a dental source. Securing the airway is the first priority, alongside IV antibiotics and drainage if needed. Pearl: In Ludwig angina, the airway kills before the infection does.",
+  "chapter": "Larynx & neck",
+  "front": "Woody swelling of the floor of mouth and submandibular region after dental infection, with drooling: diagnosis and first priority?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Branchial cyst, most often from the second branchial cleft. Definitive treatment is complete surgical excision when quiescent. Pearl: Anterior to sternocleidomastoid, upper neck — branchial cyst.",
+  "chapter": "Larynx & neck",
+  "front": "Painless fluctuant swelling at the upper anterior border of sternocleidomastoid in a young adult, enlarging after a cold: diagnosis and origin?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Thyroglossal duct cyst. Treat with the Sistrunk operation — excision of the cyst, tract and central part of the hyoid bone to prevent recurrence. Pearl: Moves with the tongue because the tract is anchored to the hyoid and tongue base.",
+  "chapter": "Larynx & neck",
+  "front": "Midline neck swelling that moves up on swallowing and on tongue protrusion: diagnosis and operation?",
+  "subject": "ENT"
+ },
+ {
+  "back": "Primary open-angle glaucoma. Prostaglandin analogues are first-line intraocular-pressure-lowering drops. Pearl: The silent thief of sight steals peripheral vision first.",
+  "chapter": "Glaucoma & retina",
+  "front": "Chronic painless peripheral visual field loss with optic disc cupping and an open angle: diagnosis and first-line drops?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Central retinal vein occlusion. Vision is often lost from macular oedema, treated with intravitreal anti-VEGF; also evaluate hypertension, diabetes and glaucoma. Pearl: CRVO bleeds everywhere; CRAO goes pale with a cherry-red spot.",
+  "chapter": "Glaucoma & retina",
+  "front": "Sudden painless unilateral vision loss with dilated tortuous veins and haemorrhages in all four quadrants ('blood and thunder' fundus): diagnosis?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Retinitis pigmentosa, a rod-cone dystrophy. Rods fail first, hence night blindness and peripheral field loss. Pearl: Rods for night and periphery — both go early in retinitis pigmentosa.",
+  "chapter": "Glaucoma & retina",
+  "front": "Night blindness, constricted visual fields, bone-spicule retinal pigmentation and waxy disc pallor: diagnosis?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Age-related macular degeneration. Sudden distortion or central blur suggests wet (neovascular) disease needing urgent intravitreal anti-VEGF therapy. Pearl: Drusen are dry; sudden metamorphopsia means wet until proved otherwise.",
+  "chapter": "Glaucoma & retina",
+  "front": "Elderly patient with drusen and central visual distortion: diagnosis, and what makes it an emergency?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Posterior subcapsular cataract, also seen with diabetes and radiation. It sits on the visual axis, so symptoms are early and glare is prominent. Pearl: Steroids cloud the back of the lens, right where light must pass.",
+  "chapter": "Cataract & red eye",
+  "front": "Glare and disproportionate difficulty with near vision in a patient on long-term steroids: cataract type?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Anterior uveitis (iritis). Treat with topical corticosteroids and a cycloplegic to relieve ciliary spasm and prevent posterior synechiae, after excluding infective causes. Pearl: Ciliary flush plus photophobia plus small pupil equals uveitis, not conjunctivitis.",
+  "chapter": "Cataract & red eye",
+  "front": "Painful red eye with photophobia, ciliary congestion, small pupil and cells/flare in the anterior chamber: diagnosis and treatment?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Herpes simplex keratitis. Treat with topical antivirals and avoid topical corticosteroids, which worsen epithelial herpetic disease. Pearl: Dendrite plus numb cornea — steroids are forbidden.",
+  "chapter": "Cataract & red eye",
+  "front": "Branching dendritic corneal ulcer staining with fluorescein, with reduced corneal sensation: organism and drug to avoid?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Papilloedema from raised intracranial pressure. Obtain neuroimaging before lumbar puncture to exclude a mass lesion. Pearl: Papilloedema enlarges the blind spot first; acuity falls late.",
+  "chapter": "Neuro-ophthalmology",
+  "front": "Bilateral optic disc swelling with transient visual obscurations but preserved acuity early: diagnosis and next step before lumbar puncture?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Third (oculomotor) nerve palsy. A dilated, pupil-involving palsy suggests compression, classically a posterior communicating artery aneurysm, and needs urgent imaging; pupil-sparing palsy is more often microvascular (e.g. diabetes). Pearl: Pupil involved, think aneurysm.",
+  "chapter": "Neuro-ophthalmology",
+  "front": "Ptosis with eye deviated down and out: nerve involved, and why does pupil involvement change urgency?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Optic chiasm, where crossing nasal retinal fibres are compressed — classically by a pituitary macroadenoma growing upward. Pearl: Loss of both outer fields points to the chiasm, and usually the pituitary below it.",
+  "chapter": "Neuro-ophthalmology",
+  "front": "Bitemporal hemianopia localises where, and what is the classic cause?",
+  "subject": "Ophthalmology"
+ },
+ {
+  "back": "Displaced intracapsular femoral neck fracture. The femoral head depends on retinacular vessels running along the neck, so displacement risks avascular necrosis and non-union; displaced fractures in the elderly are usually treated with arthroplasty. Pearl: Intracapsular neck fracture threatens the head's blood supply; intertrochanteric does not.",
+  "chapter": "Fractures & trauma",
+  "front": "Elderly woman falls and the leg is shortened and externally rotated: fracture type at risk of avascular necrosis, and why?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Scaphoid fracture, classically of the waist. Retrograde blood supply puts the proximal pole at risk of avascular necrosis; immobilise and obtain MRI (or repeat imaging) rather than discharging. Pearl: Snuffbox tenderness is a scaphoid fracture until proved otherwise.",
+  "chapter": "Fractures & trauma",
+  "front": "Fall on outstretched hand with anatomical snuffbox tenderness but normal initial X-ray: suspected fracture and danger?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Anterior shoulder dislocation. Test the axillary nerve (deltoid contraction, sensation over the regimental badge area); associated lesions are Bankart (anteroinferior labrum) and Hill-Sachs (posterolateral humeral head). Pearl: Anterior dislocation is commonest — check the axillary nerve before and after reduction.",
+  "chapter": "Fractures & trauma",
+  "front": "Squared-off shoulder after trauma with arm held abducted and externally rotated: dislocation direction, nerve to test, and associated lesions?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Fat embolism syndrome. Management is supportive with oxygen/ventilation as needed; early fracture stabilisation helps prevention. Pearl: Lungs, brain and skin — the fat embolism triad after long-bone fracture.",
+  "chapter": "Fractures & trauma",
+  "front": "24-72 hours after a femoral shaft fracture: hypoxaemia, confusion and axillary/conjunctival petechiae suggest?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Radial nerve compression in the spiral groove of the humerus, causing wrist drop and loss of finger extension with sensory loss over the dorsal first web space; triceps is largely spared. Pearl: Spiral groove lesion drops the wrist but spares the triceps.",
+  "chapter": "Nerves & upper limb",
+  "front": "'Saturday night palsy' after sleeping with the arm over a chair: nerve, site and deficit?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Ulnar nerve, commonly at the elbow. Froment sign is compensatory thumb interphalangeal flexion (median-innervated flexor pollicis longus) when pinching paper because adductor pollicis is weak. Pearl: Ulnar claw affects the medial two fingers; median claw affects the lateral two.",
+  "chapter": "Nerves & upper limb",
+  "front": "Clawing of ring and little fingers, interosseous wasting and a positive Froment sign: nerve injured?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Giant cell tumour of bone, typically at the epiphysis-metaphysis of distal femur, proximal tibia or distal radius in 20-40 year olds; locally aggressive with rare lung metastasis. Pearl: Epiphysis in a young adult equals giant cell tumour until proved otherwise.",
+  "chapter": "Bone tumours & spine",
+  "front": "Skeletally mature young adult with an eccentric lytic epiphyseal lesion at the distal femur with a soap-bubble appearance: tumour?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Ewing sarcoma, a small round blue cell tumour with EWSR1-FLI1 fusion from t(11;22); fever and raised inflammatory markers can mimic osteomyelitis. Pearl: Diaphysis plus onion skin plus fever in a child — think Ewing, not just infection.",
+  "chapter": "Bone tumours & spine",
+  "front": "Child with diaphyseal bone pain, fever, onion-skin periosteal reaction and t(11;22): tumour?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Cauda equina syndrome, usually from a large central disc prolapse. It needs urgent MRI and emergency surgical decompression. Pearl: Bladder plus saddle numbness is a surgical emergency, not routine sciatica.",
+  "chapter": "Bone tumours & spine",
+  "front": "Saddle anaesthesia, urinary retention and bilateral leg weakness with back pain: syndrome and action?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Ortolani manoeuvre reduces a dislocated hip and Barlow manoeuvre dislocates an unstable hip; ultrasound is the imaging of choice in early infancy. A Pavlik harness is used under about 6 months. Pearl: Ortolani puts it in, Barlow takes it out.",
+  "chapter": "Paediatric orthopaedics",
+  "front": "Newborn girl, breech delivery: hip examination manoeuvres for developmental dysplasia and treatment under 6 months?",
+  "subject": "Orthopaedics"
+ },
+ {
+  "back": "Pityriasis rosea. The first lesion is the herald patch; the eruption is usually self-limiting over about 6–8 weeks. Pearl: herald patch first, Christmas tree next.",
+  "chapter": "Bullous & papulosquamous disorders",
+  "front": "A single larger oval scaly patch followed by smaller salmon-pink oval plaques with collarette scale along cleavage lines on the back in a Christmas-tree pattern — diagnosis?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Secondary syphilis; the moist plaques are condyloma lata. Treat early syphilis with single-dose intramuscular benzathine penicillin G. Pearl: palms-and-soles rash — think secondary syphilis.",
+  "chapter": "Infections & STIs",
+  "front": "Non-itchy rash involving palms and soles, moist wart-like perianal plaques and patchy moth-eaten alopecia — stage of syphilis and treatment?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Chancroid, caused by Haemophilus ducreyi. Treat with azithromycin or ceftriaxone and aspirate a fluctuant bubo rather than incising it. Pearl: painful soft chancre = chancroid; painless hard chancre = syphilis.",
+  "chapter": "Infections & STIs",
+  "front": "Painful soft genital ulcer with ragged undermined edges plus a tender suppurative inguinal bubo — organism and disease?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Toxic epidermal necrolysis (TEN); under 10% detachment is Stevens–Johnson syndrome and 10–30% is overlap. Stop the culprit drug immediately and give burns-unit supportive care. Pearl: percentage of detachment separates SJS from TEN.",
+  "chapter": "Drug reactions & emergencies",
+  "front": "Painful dusky macules, mucosal erosions, positive Nikolsky sign and epidermal detachment over 30% of body surface after a new drug — diagnosis?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "DRESS (drug reaction with eosinophilia and systemic symptoms). Withdraw the drug; severe organ involvement usually needs systemic corticosteroids. Pearl: late onset plus eosinophilia plus hepatitis points to DRESS.",
+  "chapter": "Drug reactions & emergencies",
+  "front": "Fever, widespread rash with facial oedema, lymphadenopathy, eosinophilia, atypical lymphocytes and hepatitis 2–6 weeks after starting carbamazepine — syndrome?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Pityriasis (tinea) versicolor, caused by Malassezia species. The KOH pattern is 'spaghetti and meatballs'; treat with topical azoles or selenium sulfide. Pearl: pigment may take months to normalise after the fungus is gone.",
+  "chapter": "Infections & STIs",
+  "front": "Hypo- and hyperpigmented finely scaling patches over the trunk; KOH shows short hyphae with clusters of round spores — diagnosis and organism?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Type 2 lepra reaction (erythema nodosum leprosum), an immune-complex reaction. Continue multidrug therapy, use corticosteroids for severe episodes, and thalidomide for severe recurrent ENL. Pearl: ENL = type 2; thalidomide helps but is teratogenic.",
+  "chapter": "Infections & STIs",
+  "front": "Crops of tender red nodules with fever, neuritis and orchitis in a patient with lepromatous leprosy — type of lepra reaction and a drug for severe recurrent cases?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Vitiligo, from autoimmune destruction of melanocytes. Look for associated autoimmune thyroid disease; options include topical steroids/calcineurin inhibitors and phototherapy. Pearl: depigmented but sensation intact — vitiligo, not leprosy.",
+  "chapter": "Dermatology",
+  "front": "Sharply demarcated chalk-white depigmented patches around the mouth and on the hands, accentuated under Wood's lamp, with normal sensation — diagnosis?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Isotretinoin. It is highly teratogenic, so strict pregnancy prevention is mandatory; also monitor lipids and liver enzymes and expect cheilitis and dryness. Pearl: never combine isotretinoin with a tetracycline — risk of benign intracranial hypertension.",
+  "chapter": "Dermatology",
+  "front": "Severe nodulocystic scarring acne failing oral antibiotics: which oral drug is used, and what is its most important counselling point?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Basal cell carcinoma ('rodent ulcer'). It is locally invasive but metastasises very rarely; excision, or Mohs surgery for high-risk facial lesions, is standard. Pearl: pearly rolled edge with telangiectasia = BCC.",
+  "chapter": "Dermatology",
+  "front": "Slowly growing pearly papule on the nose with rolled border, surface telangiectasia and central ulceration — diagnosis and metastatic behaviour?",
+  "subject": "Dermatology"
+ },
+ {
+  "back": "Clozapine, for treatment-resistant schizophrenia. Monitor absolute neutrophil count because of agranulocytosis risk; also watch for seizures, myocarditis and severe constipation. Pearl: two failed antipsychotics — think clozapine.",
+  "chapter": "Mood & psychotic disorders",
+  "front": "Schizophrenia still uncontrolled after two adequate antipsychotic trials: which drug is next, and what blood monitoring is essential?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "At least 2 weeks of symptoms causing functional impairment, with at least five features including depressed mood or anhedonia, plus changes in sleep, appetite, energy, concentration, guilt or suicidal thoughts. Pearl: always assess suicide risk explicitly.",
+  "chapter": "Mood & psychotic disorders",
+  "front": "What minimum duration and core features define a major depressive episode?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Lithium toxicity, precipitated by reduced lithium clearance. Stop lithium and the precipitant, give IV hydration, check levels and renal function, and use haemodialysis for severe toxicity. Pearl: fine tremor is a side effect; coarse tremor with ataxia is toxicity.",
+  "chapter": "Substance use & psychopharmacology",
+  "front": "Patient on lithium with coarse tremor, ataxia, hyperreflexia, confusion and polyuria after starting a thiazide — diagnosis and immediate steps?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Panic disorder. First-line treatment is an SSRI plus cognitive behavioural therapy; benzodiazepines are only short-term. Pearl: exclude hyperthyroidism, phaeochromocytoma and cardiac causes in atypical presentations.",
+  "chapter": "Anxiety & trauma disorders",
+  "front": "Recurrent unexpected episodes peaking in minutes with palpitations, breathlessness, chest tightness and fear of dying, followed by persistent worry about further attacks — diagnosis and first-line treatment?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Post-traumatic stress disorder. Trauma-focused CBT or EMDR is preferred, with an SSRI as a pharmacological option. Pearl: intrusion + avoidance + hyperarousal beyond one month = PTSD.",
+  "chapter": "Anxiety & trauma disorders",
+  "front": "Nightmares, flashbacks, avoidance of reminders and hypervigilance persisting more than a month after a major trauma — diagnosis and preferred psychological therapy?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Attention-deficit/hyperactivity disorder. Stimulants such as methylphenidate are first-line; monitor growth, appetite, sleep, pulse and blood pressure. Pearl: symptoms must appear in at least two settings.",
+  "chapter": "Child psychiatry",
+  "front": "Child with inattention, hyperactivity and impulsivity in both school and home, onset before age 12 — diagnosis and first-line drug class?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Autism spectrum disorder. Management is early behavioural, speech and occupational therapy with family support; there is no drug for the core features. Pearl: social communication deficit plus repetitive behaviour defines autism.",
+  "chapter": "Child psychiatry",
+  "front": "Early-childhood deficits in social communication with restricted repetitive behaviours, insistence on sameness and unusual sensory interests — diagnosis?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Naltrexone reduces craving and heavy drinking, acamprosate supports abstinence, and disulfiram is aversive — it blocks aldehyde dehydrogenase so drinking causes acetaldehyde accumulation. Pearl: disulfiram needs fully informed, motivated consent.",
+  "chapter": "Substance use & psychopharmacology",
+  "front": "Match the relapse-prevention drug in alcohol dependence: craving reduction, abstinence maintenance, and aversive agent.",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Opioid withdrawal, which is distressing but rarely life-threatening. Long-term substitution uses methadone or buprenorphine; clonidine can ease autonomic symptoms. Pearl: withdrawal signs are the mirror image of opioid intoxication.",
+  "chapter": "Substance use & psychopharmacology",
+  "front": "Dilated pupils, piloerection, lacrimation, rhinorrhoea, yawning, myalgia and diarrhoea after stopping heroin — syndrome and substitution options?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Neuroleptic malignant syndrome. Stop the antipsychotic, give supportive care, cooling and benzodiazepines; dantrolene or bromocriptine may help. Pearl: rigidity with hyporeflexia = NMS; clonus with hyperreflexia = serotonin syndrome.",
+  "chapter": "Substance use & psychopharmacology",
+  "front": "Lead-pipe rigidity, fever, altered consciousness, autonomic instability, raised creatine kinase and reduced reflexes days after starting a high-potency antipsychotic — syndrome and management?",
+  "subject": "Psychiatry"
+ },
+ {
+  "back": "Grade III (epiglottis only) and grade IV (neither epiglottis nor glottis), both predicting difficult intubation. Pearl: grade I sees most of the glottis; grades III–IV mean prepare the difficult-airway plan.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "At laryngoscopy only the epiglottis is seen, and in another patient neither epiglottis nor glottis — which Cormack–Lehane grades are these?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Propofol, a GABA-A agonist formulated in lipid emulsion. Prolonged high-dose infusion can cause propofol infusion syndrome with metabolic acidosis and rhabdomyolysis. Pearl: propofol gives hypnosis and antiemesis, not analgesia.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "IV induction agent with rapid smooth onset, pain on injection, dose-dependent hypotension and apnoea, antiemetic effect but no analgesia — name it.",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Etomidate. It minimally depresses the cardiovascular system but inhibits 11β-hydroxylase, suppressing cortisol synthesis. Pearl: stable blood pressure, suppressed adrenals — etomidate.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "Induction agent of choice in haemodynamic instability that can cause myoclonus, vomiting and adrenal suppression even after one dose — name it.",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "MAC is the alveolar concentration preventing movement in 50% of patients in response to surgical incision. Sevoflurane is sweet-smelling and non-pungent with low blood–gas solubility, giving rapid smooth induction. Pearl: low blood–gas solubility means fast in, fast out.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "Define MAC, and why is sevoflurane preferred for inhalational induction in children?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Nitrous oxide diffuses into closed gas spaces faster than nitrogen leaves, expanding them. At the end it floods the alveoli and can cause diffusion hypoxia, so give supplemental oxygen. Pearl: nitrous expands trapped gas — avoid it in closed-space pathology.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "Why is nitrous oxide avoided in pneumothorax and bowel obstruction, and what must be given when it is switched off?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Atracurium (or cisatracurium), cleared by Hofmann elimination and ester hydrolysis independent of liver and kidney. Atracurium can release histamine; cisatracurium does so far less. Pearl: Hofmann elimination = organ-independent breakdown.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "Which non-depolarising muscle relaxant is preferred in combined renal and hepatic failure, and by what mechanism is it cleared?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Nipple T4, xiphoid T6, umbilicus T10. Caesarean section needs a block to about T4. Pearl: sympathetic block extends a few segments above the sensory level.",
+  "chapter": "Regional anaesthesia & monitoring",
+  "front": "Give the dermatome landmarks for nipple, xiphoid and umbilicus, and the block height aimed for in caesarean section under spinal anaesthesia.",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Interscalene block commonly paralyses the ipsilateral hemidiaphragm, so avoid it in severe respiratory disease. Supraclavicular block has the highest pneumothorax risk. Pearl: interscalene = phrenic; supraclavicular = pneumothorax.",
+  "chapter": "Regional anaesthesia & monitoring",
+  "front": "Which brachial plexus block almost always causes ipsilateral phrenic nerve palsy, and which carries the highest pneumothorax risk?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "I healthy, II mild systemic disease, III severe systemic disease, IV life-threatening disease, V moribund patient not expected to survive without surgery. E denotes an emergency procedure. Pearl: grade VI is a brain-dead organ donor.",
+  "chapter": "Regional anaesthesia & monitoring",
+  "front": "What do ASA physical status grades I to V represent, and what does the suffix E mean?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Declare the emergency and perform emergency front-of-neck access — scalpel-bougie cricothyrotomy through the cricothyroid membrane. Pearl: in 'can't intubate, can't oxygenate', cut the neck early rather than persisting with laryngoscopy.",
+  "chapter": "Airway & anaesthetic agents",
+  "front": "Cannot intubate and cannot oxygenate despite optimal attempts and a supraglottic airway — what is the definitive rescue step?",
+  "subject": "Anaesthesia"
+ },
+ {
+  "back": "Pneumothorax; the supine finding is the deep sulcus sign. Tension pneumothorax is a clinical diagnosis and must be decompressed without waiting for imaging. Pearl: no markings beyond the pleural line = pneumothorax.",
+  "chapter": "Chest imaging",
+  "front": "Erect chest X-ray shows a visceral pleural line with absent lung markings peripheral to it; in a supine patient an abnormally deep costophrenic sulcus — diagnosis and sign?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Air bronchogram within consolidation, and a positive silhouette sign localising it to the right middle lobe. Pearl: right heart border lost = right middle lobe; left heart border lost = lingula.",
+  "chapter": "Chest imaging",
+  "front": "Air-filled bronchi visible against opacified lung, with loss of the right heart border — name the signs and the lobe involved.",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Post-primary pulmonary tuberculosis; tree-in-bud reflects endobronchial spread of infection. Pearl: upper-lobe cavitation plus tree-in-bud strongly suggests active TB.",
+  "chapter": "Chest imaging",
+  "front": "HRCT in chronic cough and weight loss shows apical cavitation with centrilobular nodules in a branching 'tree-in-bud' pattern — diagnosis and meaning of the sign?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Subdural haematoma from torn bridging veins. Acute blood is hyperdense and chronic collections become hypodense. Pearl: crescent crosses sutures = subdural; lens shape stops at sutures = extradural.",
+  "chapter": "Neuroimaging",
+  "front": "CT head in an elderly anticoagulated patient after minor trauma shows a crescent-shaped collection crossing suture lines but limited by the falx — diagnosis and vessel type?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Neurocysticercosis, the dot being the scolex. Give corticosteroids with antiparasitic drugs and exclude ocular involvement first, as killing ocular cysts can blind. Pearl: hole-with-dot = cysticercus with scolex.",
+  "chapter": "Neuroimaging",
+  "front": "Seizures with a ring-enhancing brain lesion containing an eccentric nodule — 'hole-with-dot' — diagnosis and a precaution before antiparasitic therapy?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Acute appendicitis. Ultrasound is first-line in children and pregnancy; CT with contrast is preferred in adults when diagnosis is uncertain, showing wall thickening and periappendiceal fat stranding. Pearl: non-compressible appendix over 6 mm = appendicitis.",
+  "chapter": "Abdomen & modality choice",
+  "front": "Ultrasound shows a blind-ending non-compressible tubular structure over 6 mm in the right iliac fossa — diagnosis, and when is CT preferred?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "FAST looks for free fluid in Morison's pouch, the splenorenal recess, the pelvis and the pericardium. A positive scan in a haemodynamically unstable patient mandates operative intervention. Pearl: negative FAST does not exclude retroperitoneal or hollow-viscus injury.",
+  "chapter": "Abdomen & modality choice",
+  "front": "In unstable blunt trauma, which spaces does the FAST scan examine, and what does a positive scan mandate?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Give pre- and post-procedure isotonic IV hydration, use the lowest contrast dose, avoid concurrent nephrotoxins where possible and correct dehydration. Pearl: hydration is the mainstay of prevention.",
+  "chapter": "Contrast & radiation",
+  "front": "How is contrast-associated acute kidney injury risk reduced before iodinated contrast in a patient with low eGFR?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Nephrogenic systemic fibrosis from gadolinium-based agents when eGFR is very low, causing skin thickening and fibrosis of joints and organs. Pearl: severe renal failure — think twice before gadolinium.",
+  "chapter": "Contrast & radiation",
+  "front": "Which MRI contrast complication is feared in severe renal impairment, and how does it present?",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Deterministic effects have a threshold and worsen in severity with dose, e.g. skin erythema or cataract. Stochastic effects have no assumed threshold and rise in probability with dose, e.g. cancer induction. Pearl: deterministic = severity; stochastic = probability — hence ALARA.",
+  "chapter": "Contrast & radiation",
+  "front": "Distinguish deterministic from stochastic effects of radiation, with one example of each.",
+  "subject": "Radiology"
+ },
+ {
+  "back": "Catastrophic external haemorrhage control comes first, then Airway with cervical-spine protection, Breathing, Circulation, Disability and Exposure. Treat life-threats as they are found and reassess. Pearl: stop the catastrophic bleed before the airway.",
+  "chapter": "Shock & resuscitation",
+  "front": "In the trauma primary survey, what does the '<C>ABCDE' sequence prioritise first, and what are the remaining steps?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Haemorrhagic shock. Give tranexamic acid 1 g IV as early as possible and within 3 hours of injury, alongside balanced blood-product resuscitation and haemorrhage control. Pearl: TXA after 3 hours loses benefit and may harm.",
+  "chapter": "Shock & resuscitation",
+  "front": "Trauma patient with cool clammy skin, tachycardia, narrow pulse pressure and delayed capillary refill — type of shock and the time window for tranexamic acid?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Cardiac tamponade (Beck's triad). IV fluids are only a bridge; definitive treatment is pericardiocentesis or surgical pericardial window/thoracotomy. Pearl: tamponade is obstructive shock — drain the pericardium.",
+  "chapter": "Shock & resuscitation",
+  "front": "Hypotension, raised JVP and muffled heart sounds after chest trauma, with pulsus paradoxus and electrical alternans on ECG — diagnosis and definitive treatment?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "With a pulse and instability, use synchronised cardioversion (sedate if time allows). Pulseless VT/VF needs unsynchronised defibrillation with CPR, adrenaline 1 mg every 3–5 minutes and amiodarone after the third shock. Pearl: pulse present = synchronise; no pulse = defibrillate.",
+  "chapter": "Emergency & critical care",
+  "front": "Unstable tachyarrhythmia with a pulse versus pulseless ventricular tachycardia — how does electrical therapy differ?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Give atropine 500 micrograms IV repeated to a maximum of 3 mg; if ineffective, start transcutaneous pacing or an adrenaline/isoprenaline infusion and seek expert help for transvenous pacing. Pearl: treat the patient, not the number — and correct hypoxia first.",
+  "chapter": "Emergency & critical care",
+  "front": "Symptomatic bradycardia with hypotension unresponsive to atropine — next steps in management?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "The nomogram applies only to a single acute ingestion with a level taken at or after 4 hours. Do not delay N-acetylcysteine if presentation is beyond 8 hours, the ingestion was staggered, or timing is unknown. Pearl: NAC works best within 8 hours — start it, don't wait.",
+  "chapter": "Poisoning & antidotes",
+  "front": "Paracetamol overdose: when is the Rumack–Matthew nomogram valid, and when should N-acetylcysteine not wait for a level?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Methanol poisoning; formic acid injures the retina and optic nerve. Give fomepizole to block alcohol dehydrogenase, plus folinic acid, and use haemodialysis for severe acidosis or visual loss. Pearl: methanol blinds, ethylene glycol damages kidneys.",
+  "chapter": "Poisoning & antidotes",
+  "front": "'Snowfield' vision, optic disc hyperaemia and high anion-gap metabolic acidosis after drinking illicit liquor — poison, toxic metabolite and antidote?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "IV sodium bicarbonate boluses to narrow the QRS, with benzodiazepines for seizures. Avoid phenytoin, flumazenil and physostigmine. Pearl: wide QRS in TCA overdose — give bicarbonate.",
+  "chapter": "Poisoning & antidotes",
+  "front": "Tricyclic antidepressant overdose with wide QRS, terminal R wave in aVR, seizures and hypotension — specific treatment and a drug to avoid?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Glucagon (raises cAMP independent of the beta receptor) and high-dose insulin euglycaemia therapy, alongside vasopressors, calcium and pacing as needed. Pearl: glucagon and high-dose insulin are the classic beta-blocker antidotes.",
+  "chapter": "Poisoning & antidotes",
+  "front": "Beta-blocker overdose with bradycardia, hypotension and hypoglycaemia poorly responsive to atropine — which therapies bypass the blocked receptor?",
+  "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Both have systemic envenomation (neurotoxic and viper respectively) and need antivenom with resuscitation facilities ready. Immobilise the limb; never apply a tight tourniquet, incise or suck the wound. Pearl: antivenom for systemic signs, splint and transport — no tourniquet.",
+  "chapter": "Poisoning & antidotes",
+  "front": "Ptosis and descending paralysis after a snake bite in one patient; incoagulable blood on the 20-minute whole-blood clotting test in another — what treatment is indicated and what first-aid is forbidden?",
+  "subject": "Emergency Medicine"
  }
 ];
