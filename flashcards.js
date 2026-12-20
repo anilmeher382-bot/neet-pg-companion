@@ -2339,5 +2339,215 @@ window.FLASHCARDS = [
   "chapter": "Poisoning & antidotes",
   "front": "Ptosis and descending paralysis after a snake bite in one patient; incoagulable blood on the 20-minute whole-blood clotting test in another — what treatment is indicated and what first-aid is forbidden?",
   "subject": "Emergency Medicine"
+ },
+ {
+  "back": "Iron deficiency anaemia; serum ferritin best reflects iron stores (low ferritin = empty stores). Pearl: ferritin is also an acute-phase reactant, so inflammation can falsely raise it.",
+  "chapter": "RBC disorders",
+  "front": "Microcytic anaemia with low ferritin, high RDW and pencil cells on smear — diagnosis and the single best test of iron stores?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Iron deficiency; Plummer-Vinson (Paterson-Brown-Kelly) syndrome = iron deficiency + oesophageal webs + dysphagia + glossitis. Pearl: webs raise squamous cell carcinoma risk of hypopharynx/oesophagus.",
+  "chapter": "RBC disorders",
+  "front": "Koilonychia, pica and angular cheilitis with microcytic anaemia point to which deficiency, and what syndrome adds oesophageal webs and dysphagia?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Chronic gastrointestinal blood loss — malignancy until proven otherwise; investigate the GI tract. Pearl: in premenopausal women menstrual loss is commonest, but GI loss still needs consideration.",
+  "chapter": "RBC disorders",
+  "front": "In an adult man with iron deficiency anaemia, what cause must be excluded first?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Iron deficiency anaemia. Pearl: TIBC rises because transferrin synthesis increases when iron is scarce — the opposite of chronic disease.",
+  "chapter": "RBC disorders",
+  "front": "Iron studies: low serum iron, high TIBC, low ferritin and low transferrin saturation — which anaemia?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "ACD: ferritin normal/high, TIBC low. IDA: ferritin low, TIBC high. Pearl: hepcidin traps iron in macrophages in ACD, so stores look full but iron is unavailable.",
+  "chapter": "RBC disorders",
+  "front": "Anaemia of chronic disease vs iron deficiency: how do ferritin and TIBC differ?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Hepcidin — it internalises ferroportin, trapping iron in enterocytes and macrophages. Pearl: hepcidin is low in iron deficiency and thalassaemia, high in inflammation.",
+  "chapter": "RBC disorders",
+  "front": "Which hormone, raised by inflammation (IL-6), blocks ferroportin and causes anaemia of chronic disease?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Raised HbA2 (above ~3.5%). Pearl: Mentzer index = MCV/RBC count; <13 favours thalassaemia trait, >13 favours iron deficiency.",
+  "chapter": "RBC disorders",
+  "front": "Beta thalassaemia trait: microcytosis with a normal/high RBC count and Mentzer index below 13 — what confirms it on electrophoresis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Beta thalassaemia major; absent/reduced beta-globin chains with excess alpha chains damaging red cell precursors. Pearl: ineffective erythropoiesis drives marrow expansion and skeletal deformity.",
+  "chapter": "RBC disorders",
+  "front": "Child with severe anaemia, chipmunk facies, hair-on-end skull X-ray and HbF predominance — diagnosis and defective chain?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Hydrops fetalis; Hb Bart's (gamma-4 tetramers) which cannot release oxygen to tissues. Pearl: three-gene deletion gives HbH disease (beta-4).",
+  "chapter": "RBC disorders",
+  "front": "Alpha thalassaemia: deletion of all four alpha genes causes what, and what haemoglobin is found?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Lead poisoning; lead inhibits ALA dehydratase and ferrochelatase, blocking haem synthesis. Pearl: sideroblastic anaemia shows iron-loaded mitochondria ringing the nucleus.",
+  "chapter": "RBC disorders",
+  "front": "Basophilic stippling, ring sideroblasts and Burton lines on gums in a battery worker — cause and mechanism?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Isoniazid, by antagonising pyridoxine (vitamin B6), a cofactor for ALA synthase. Pearl: give pyridoxine with isoniazid to prevent both sideroblastic anaemia and neuropathy.",
+  "chapter": "RBC disorders",
+  "front": "Sideroblastic anaemia from a drug: which antitubercular drug, and what vitamin reverses it?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Vitamin B12 and folate deficiency (megaloblastic anaemia); only B12 deficiency causes subacute combined degeneration of the cord. Pearl: never give folate alone before excluding B12 deficiency — it can worsen neurology.",
+  "chapter": "RBC disorders",
+  "front": "Macro-ovalocytes with hypersegmented neutrophils — which two vitamin deficiencies, and which one causes neurological signs?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Folate deficiency. Pearl: B12 deficiency raises both homocysteine and methylmalonic acid; folate raises homocysteine only.",
+  "chapter": "RBC disorders",
+  "front": "Raised homocysteine with normal methylmalonic acid suggests which vitamin deficiency?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Anti-intrinsic factor (and anti-parietal cell) antibodies with autoimmune atrophic gastritis; loss of intrinsic factor prevents ileal B12 absorption. Pearl: associated with other autoimmune diseases and gastric carcinoma risk.",
+  "chapter": "RBC disorders",
+  "front": "Pernicious anaemia: what autoantibodies and what gastric finding cause B12 malabsorption?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Hereditary spherocytosis; defects in ankyrin/spectrin/band 3; increased osmotic fragility (and eosin-5-maleimide binding test). Pearl: spherocytes lack central pallor because membrane is lost, not volume.",
+  "chapter": "RBC disorders",
+  "front": "Spherocytes, raised MCHC, splenomegaly and gallstones in a young patient — diagnosis, defective proteins and confirmatory test?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "The spleen destroys the rigid spherocytes, so removing it stops haemolysis; give pneumococcal, meningococcal and Hib vaccines beforehand. Pearl: spherocytes persist after splenectomy, anaemia does not.",
+  "chapter": "RBC disorders",
+  "front": "Why does splenectomy help hereditary spherocytosis, and what must be given before it?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "G6PD deficiency; X-linked recessive; failure of the pentose phosphate pathway to generate NADPH/glutathione, so oxidant stress denatures haemoglobin. Pearl: bite cells form when splenic macrophages pluck out Heinz bodies.",
+  "chapter": "RBC disorders",
+  "front": "Bite cells and Heinz bodies after primaquine in a man with episodic dark urine — diagnosis, inheritance and enzyme pathway affected?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Old enzyme-deficient cells have already lysed; surviving reticulocytes have near-normal enzyme levels. Pearl: repeat the assay 2-3 months after the crisis.",
+  "chapter": "RBC disorders",
+  "front": "Why can G6PD levels be falsely normal during an acute haemolytic crisis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Glutamate to valine at position 6 of beta-globin (HbS); deoxygenation, dehydration, acidosis and infection trigger polymerisation and sickling. Pearl: HbF protects — hence hydroxyurea, which raises HbF.",
+  "chapter": "RBC disorders",
+  "front": "Sickle cell disease: which amino-acid substitution, and what triggers vaso-occlusive crisis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Splenic sequestration crisis (reticulocytes high) vs aplastic crisis from parvovirus B19 (reticulocytes near zero). Pearl: aplastic crisis = production stops; sequestration = cells trapped in spleen.",
+  "chapter": "RBC disorders",
+  "front": "A sickle cell child with sudden splenic enlargement, falling Hb and reticulocytosis vs one with reticulocytopenia after parvovirus — name both crises.",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Functional asplenia (autosplenectomy from repeated infarcts); high risk of sepsis from encapsulated organisms like Streptococcus pneumoniae. Pearl: vaccinate and give penicillin prophylaxis in childhood.",
+  "chapter": "RBC disorders",
+  "front": "Howell-Jolly bodies in an adult with sickle cell disease indicate what, and what infection risk follows?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "IgG, extravascular haemolysis in the spleen, spherocytes on smear; direct Coombs positive. Pearl: warm AIHA associates with CLL, SLE and drugs like methyldopa; responds to steroids/splenectomy.",
+  "chapter": "RBC disorders",
+  "front": "Warm autoimmune haemolytic anaemia: antibody class, site of destruction and smear finding?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "IgM binding in the cold, complement-mediated (C3b) hepatic clearance; triggered by Mycoplasma pneumoniae and EBV. Pearl: cold AIHA is Coombs positive for C3 only, and steroids/splenectomy help little.",
+  "chapter": "RBC disorders",
+  "front": "Cold agglutinin disease: antibody class, complement involvement and classic triggers?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Donath-Landsteiner biphasic IgG anti-P antibody; Donath-Landsteiner test. Pearl: classically follows viral illness in children, with haemoglobinuria after cold exposure.",
+  "chapter": "RBC disorders",
+  "front": "Paroxysmal cold haemoglobinuria: which antibody and which test?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Paroxysmal nocturnal haemoglobinuria; acquired PIGA mutation; loss of GPI-anchored CD55 and CD59 makes cells complement-sensitive. Pearl: pancytopenia + thrombosis at odd sites = PNH until proven otherwise.",
+  "chapter": "RBC disorders",
+  "front": "Pancytopenia, haemolysis and hepatic vein thrombosis (Budd-Chiari) — diagnosis, gene and missing surface proteins?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Flow cytometry for CD55/CD59 deficiency, ideally FLAER assay on granulocytes. Pearl: Ham test is of historical interest; eculizumab (anti-C5) is modern therapy, transplant is curative.",
+  "chapter": "RBC disorders",
+  "front": "PNH diagnosis today: which test replaces the old Ham acidified-serum test?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Aplastic anaemia; causes include drugs (chloramphenicol), benzene, viral hepatitis, Fanconi anaemia and PNH. Pearl: dry tap with fat replacing marrow; reticulocytes are low.",
+  "chapter": "RBC disorders",
+  "front": "Pancytopenia with a fatty, empty marrow and no splenomegaly — diagnosis and two classic causes?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "TTP: fever, neurological signs, ADAMTS13 deficiency, adults; HUS: renal failure predominates, often post Shiga-toxin E. coli diarrhoea in children. Pearl: both are microangiopathic haemolysis — schistocytes + low platelets + normal coagulation.",
+  "chapter": "RBC disorders",
+  "front": "Schistocytes with thrombocytopenia: how do TTP and HUS differ clinically?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Thalassaemia, liver disease (especially obstructive jaundice), HbC disease and post-splenectomy state. Pearl: target cells have excess membrane relative to haemoglobin content.",
+  "chapter": "RBC disorders",
+  "front": "Target cells on smear: name three causes.",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Primary myelofibrosis; marrow fibrosis squeezes cells into tear shapes and pushes immature cells out. Pearl: dry tap on aspiration with JAK2 mutation in most cases.",
+  "chapter": "RBC disorders",
+  "front": "Tear-drop red cells (dacrocytes) with leukoerythroblastic smear and massive splenomegaly — diagnosis?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "High reticulocytes = marrow responding (blood loss or haemolysis); low = production failure (nutritional deficiency, aplasia, marrow infiltration). Pearl: correct the count for haematocrit — raw percentage misleads in severe anaemia.",
+  "chapter": "RBC disorders",
+  "front": "Reticulocyte count high vs low in anaemia: what does each tell you?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Microcytic: iron deficiency, thalassaemia, chronic disease, sideroblastic. Normocytic: acute blood loss, haemolysis, chronic disease, marrow failure. Macrocytic: B12/folate deficiency, alcohol, hypothyroidism, liver disease. Pearl: MCV first, then reticulocytes, then smear.",
+  "chapter": "RBC disorders",
+  "front": "Classify anaemia by MCV: microcytic, normocytic and macrocytic causes in one line each.",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Direct Coombs detects antibody/complement already coating the patient's red cells (AIHA, haemolytic transfusion reaction, HDN). Indirect detects free antibody in serum (pre-transfusion screening). Pearl: direct = on the cell; indirect = in the serum.",
+  "chapter": "RBC disorders",
+  "front": "Direct vs indirect Coombs test: what does each detect?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Autosomal recessive; echinocytes (burr cells) may be seen; chronic haemolysis improves after splenectomy. Pearl: it is the commonest glycolytic enzyme defect causing hereditary non-spherocytic haemolytic anaemia.",
+  "chapter": "RBC disorders",
+  "front": "Pyruvate kinase deficiency: inheritance, smear clue and why splenectomy helps?",
+  "subject": "Pathology"
+ },
+ {
+  "back": "Increased: hereditary spherocytosis (cells already swollen, lyse easily). Decreased: thalassaemia and iron deficiency (flat, membrane-rich cells resist lysis). Pearl: fragility mirrors the surface-area-to-volume ratio.",
+  "chapter": "RBC disorders",
+  "front": "Increased osmotic fragility vs decreased osmotic fragility: which conditions?",
+  "subject": "Pathology"
  }
 ];
