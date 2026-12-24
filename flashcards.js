@@ -2549,5 +2549,185 @@ window.FLASHCARDS = [
   "chapter": "RBC disorders",
   "front": "Increased osmotic fragility vs decreased osmotic fragility: which conditions?",
   "subject": "Pathology"
- }
+ },
+{
+ "back": "Group B Streptococcus, E. coli (K1) and Listeria. Empiric: ampicillin + cefotaxime (avoid ceftriaxone in neonates). Pearl: ampicillin is for Listeria, which cephalosporins miss.",
+ "chapter": "CNS infections",
+ "front": "Neonate with meningitis: commonest organisms and empiric cover?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae type b. Hib has fallen where vaccine coverage is good. Pearl: pneumococcus is now the commonest overall.",
+ "chapter": "CNS infections",
+ "front": "Child 1 month-5 years with bacterial meningitis: classic organisms?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Ceftriaxone + vancomycin; add ampicillin if age >50 years, pregnant, alcoholic or immunocompromised (Listeria cover). Pearl: do not delay antibiotics for CT/LP.",
+ "chapter": "CNS infections",
+ "front": "Adult bacterial meningitis: empiric antibiotics before culture?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Focal neurology, papilloedema, seizures, reduced consciousness, immunocompromise or known CNS mass. Pearl: blood cultures first, antibiotics first, CT/LP after.",
+ "chapter": "CNS infections",
+ "front": "When should CT be done before lumbar puncture in meningitis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Give with or just before first antibiotic dose, mainly for pneumococcal meningitis (and Hib in children) to reduce hearing loss/neurological sequelae. Pearl: stop if organism is not pneumococcus/Hib per guidelines.",
+ "chapter": "CNS infections",
+ "front": "Dexamethasone in bacterial meningitis: when and why?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Purpura/petechiae, Gram-negative intracellular diplococci. Give ceftriaxone immediately, isolate droplet precautions, prophylax close contacts. Pearl: Waterhouse-Friderichsen = adrenal haemorrhage in fulminant meningococcaemia.",
+ "chapter": "CNS infections",
+ "front": "Meningococcal meningitis: rash, CSF Gram stain and immediate action?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Gram-positive lancet-shaped diplococci. Risk: otitis/sinusitis, skull fracture/CSF leak, asplenia, alcoholism. Pearl: recurrent pneumococcal meningitis suggests CSF leak or complement/asplenia problem.",
+ "chapter": "CNS infections",
+ "front": "Pneumococcal meningitis: Gram stain, risk factors and vaccine clue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Neonates, elderly, pregnant, immunocompromised; food-borne (unpasteurised dairy). CSF may show monocytosis. Treatment: ampicillin/amoxicillin + gentamicin. Pearl: cephalosporins do not cover Listeria.",
+ "chapter": "CNS infections",
+ "front": "Listeria meningitis: who, CSF clue and treatment?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Viral: lymphocytic, normal glucose, mildly raised protein. Bacterial: neutrophilic, low glucose (<40% serum), high protein, turbid. Pearl: low CSF glucose also in TB, fungal and carcinomatous meningitis.",
+ "chapter": "CNS infections",
+ "front": "Viral meningitis CSF vs bacterial CSF in one line?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Commonest viral meningitis; summer/autumn, faecal-oral spread, children. Diagnosis by CSF PCR. Pearl: echovirus/coxsackievirus; usually self-limiting.",
+ "chapter": "CNS infections",
+ "front": "Enterovirus meningitis: season, spread and diagnosis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Medial temporal lobe; CSF lymphocytic with red cells/xanthochromia, PCR diagnostic. Start IV aciclovir immediately on suspicion. Pearl: personality change + seizures + fever = HSV until proved otherwise.",
+ "chapter": "CNS infections",
+ "front": "HSV encephalitis: lobe, CSF and treatment pearl?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Culex mosquito; pigs and water birds are amplifying hosts, humans dead-end. Thalamic/basal ganglia lesions, parkinsonian features. Pearl: no person-to-person spread; vaccine preventable.",
+ "chapter": "CNS infections",
+ "front": "Japanese encephalitis: vector, animal hosts and clue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Negri bodies in hippocampus/Purkinje cells. Hydrophobia/aerophobia, hypersalivation. Wash wound 15 min with soap, vaccine + rabies immunoglobulin for category III. Pearl: once symptoms appear, almost always fatal.",
+ "chapter": "CNS infections",
+ "front": "Rabies: Negri bodies, hydrophobia and post-exposure steps?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Tetanospasmin blocks inhibitory glycine/GABA release in spinal cord. Trismus (lockjaw), risus sardonicus, opisthotonos, spasms with clear consciousness. Pearl: treatment = wound care, metronidazole, human tetanus immunoglobulin, spasm control.",
+ "chapter": "CNS infections",
+ "front": "Tetanus: toxin mechanism and clinical clue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Botulinum toxin blocks acetylcholine release at neuromuscular junction. Descending flaccid paralysis, diplopia, ptosis, dry mouth, normal sensation/consciousness. Pearl: infant botulism from honey (floppy baby).",
+ "chapter": "CNS infections",
+ "front": "Botulism: toxin mechanism and descending paralysis clue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Plasmodium falciparum; fever, impaired consciousness, seizures, hypoglycaemia, severe anaemia. IV artesunate is drug of choice. Pearl: retinopathy helps confirm cerebral malaria in children.",
+ "chapter": "CNS infections",
+ "front": "Cerebral malaria: parasite, clue and treatment?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Larval Taenia solium in brain; degenerating cyst causes seizures/oedema. Albendazole + steroids, but steroids first/with, plus antiepileptics. Pearl: check eyes before treatment to exclude ocular cysts.",
+ "chapter": "CNS infections",
+ "front": "Neurocysticercosis: cause, stage causing seizures and treatment caution?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Multiple ring-enhancing lesions, basal ganglia predilection, CD4 <100. Treatment: sulfadiazine + pyrimethamine (or TMP-SMX). Pearl: single lesion favouring lymphoma if no response.",
+ "chapter": "CNS infections",
+ "front": "Toxoplasma encephalitis in HIV: imaging, CD4 and treatment?",
+ "subject": "Microbiology"
+},
+{
+ "back": "India ink shows encapsulated yeast; cryptococcal antigen in CSF/serum is sensitive. Raised opening pressure needs therapeutic LP drainage. Pearl: induction amphotericin B + flucytosine.",
+ "chapter": "CNS infections",
+ "front": "Cryptococcal meningitis: stain, antigen, opening pressure management?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Lymphocytic CSF, very low glucose, high protein, cobweb clot. Basal exudates, hydrocephalus, infarcts. Treat as CNS TB with steroids initially. Pearl: cranial nerve VI palsy is common.",
+ "chapter": "CNS infections",
+ "front": "TB meningitis: CSF, imaging and treatment duration pearl?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Contiguous sinus/ear/dental infection, haematogenous, trauma. Streptococci, anaerobes, Staphylococcus aureus. Avoid LP due to herniation risk; MRI ring lesion with restricted diffusion. Pearl: fever + focal deficit + headache.",
+ "chapter": "CNS infections",
+ "front": "Brain abscess: sources, organisms and why LP is avoided?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Subdural empyema spreads rapidly over hemisphere, often sinusitis, neurosurgical emergency. Epidural abscess is more localised, often post-craniotomy/sinus. Pearl: both need urgent imaging, antibiotics and drainage.",
+ "chapter": "CNS infections",
+ "front": "Subdural empyema vs epidural abscess: key difference?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Hearing loss, seizures, hydrocephalus, subdural effusion/empyema, SIADH, DIC in meningococcaemia. Pearl: hearing assessment after recovery, especially pneumococcus/Hib.",
+ "chapter": "CNS infections",
+ "front": "Acute bacterial meningitis complications to remember?",
+ "subject": "Microbiology"
+},
+{
+ "back": "GBS: albuminocytologic dissociation - high protein, normal cells. Polio: pleocytosis initially, asymmetric flaccid paralysis, fever. Pearl: GBS is ascending, areflexic, post-Campylobacter diarrhoea.",
+ "chapter": "CNS infections",
+ "front": "CSF in Guillain-Barre syndrome vs polio?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Type 1 most paralytogenic historically. OPV is live oral, gives gut immunity, rare VAPP; IPV is killed injectable, no VAPP. Pearl: India is polio-free since 2014 certification.",
+ "chapter": "CNS infections",
+ "front": "Poliovirus: type causing most paralysis and vaccine difference?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Paramyxovirus; parotitis, aseptic meningitis, orchitis in post-pubertal males, pancreatitis, deafness. Pearl: CSF lymphocytic with low glucose sometimes - can mimic bacterial/TB.",
+ "chapter": "CNS infections",
+ "front": "Mumps meningitis/encephalitis and orchitis clue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Acute post-measles encephalitis is immune-mediated days after rash. SSPE occurs years later: behavioural change, myoclonus, periodic EEG complexes, defective measles virus. Pearl: SSPE is fatal and vaccine-preventable.",
+ "chapter": "CNS infections",
+ "front": "Measles CNS complications: SSPE vs acute encephalitis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Naegleria: primary amoebic meningoencephalitis after warm freshwater nasal exposure, fulminant, neutrophilic CSF. Acanthamoeba: granulomatous amoebic encephalitis in immunocompromised, subacute. Pearl: Naegleria trophozoites motile in wet mount.",
+ "chapter": "CNS infections",
+ "front": "Naegleria fowleri vs Acanthamoeba CNS disease?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Rat lungworm from raw snails/slugs; eosinophils in CSF, severe headache, paraesthesia. Pearl: eosinophilic meningitis also Gnathostoma and coccidioidal meningitis.",
+ "chapter": "CNS infections",
+ "front": "Angiostrongylus eosinophilic meningitis clue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Encapsulated organisms: Streptococcus pneumoniae, Neisseria meningitidis, Hib. Vaccinate and consider antibiotic prophylaxis. Pearl: overwhelming post-splenectomy infection can be fulminant.",
+ "chapter": "CNS infections",
+ "front": "CNS infection in asplenic patient: organism and prevention?",
+ "subject": "Microbiology"
+}
 ];
