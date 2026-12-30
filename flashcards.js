@@ -2729,5 +2729,185 @@ window.FLASHCARDS = [
  "chapter": "CNS infections",
  "front": "CNS infection in asplenic patient: organism and prevention?",
  "subject": "Microbiology"
+},
+{
+ "back": "Gram-positive: thick peptidoglycan, teichoic acid, no outer membrane. Gram-negative: thin peptidoglycan, outer membrane with LPS (endotoxin). Pearl: LPS lipid A causes fever, shock, DIC.",
+ "chapter": "General microbiology",
+ "front": "Gram-positive vs Gram-negative cell wall: key difference?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Antiphagocytic virulence factor. Streptococcus pneumoniae, Neisseria meningitidis, Haemophilus influenzae, Klebsiella, Bacillus anthracis, Cryptococcus (fungus). Pearl: capsule is vaccine target.",
+ "chapter": "General microbiology",
+ "front": "Bacterial capsule: function and classic encapsulated organisms?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Flagella: motility, H antigen. Pili/fimbriae: adhesion, conjugation (sex pilus). Pearl: E. coli P pili attach to urinary tract, type 1 pili to mannose.",
+ "chapter": "General microbiology",
+ "front": "Flagella vs pili (fimbriae): function and antigen?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Endospore is most resistant to heat/chemicals. Bacillus and Clostridium species. Killed by autoclaving 121C for 15 min at 15 psi. Pearl: spores survive boiling.",
+ "chapter": "General microbiology",
+ "front": "Bacterial spore: most resistant form, examples and killing?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Sterilisation kills all microbes including spores. Disinfection kills most pathogens on inanimate objects, not spores reliably. Antisepsis is disinfection on living tissue. Pearl: autoclave is gold standard.",
+ "chapter": "General microbiology",
+ "front": "Sterilisation vs disinfection vs antisepsis?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Autoclave: saturated steam 121C, 15 psi, 15 min - media, dressings, instruments. Hot air oven: 160C for 2 hours - glassware, oils, powders. Pearl: steam penetrates better than dry heat.",
+ "chapter": "General microbiology",
+ "front": "Autoclave vs hot air oven: temperature, time and use?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Autoclave: Geobacillus stearothermophilus spores. Hot air oven / ethylene oxide: Bacillus atrophaeus (subtilis var niger) spores. Pearl: chemical indicator only shows exposure, biological proves killing.",
+ "chapter": "General microbiology",
+ "front": "Biological indicators for sterilisation?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Enriched: blood agar, chocolate agar. Selective: MacConkey (bile salts, crystal violet), TCBS, Lowenstein-Jensen. Differential: MacConkey lactose fermenters pink. Pearl: chocolate agar has X and V factors for Haemophilus.",
+ "chapter": "General microbiology",
+ "front": "Culture media: enriched, selective, differential examples?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Alpha (partial, green): Streptococcus pneumoniae, viridans streptococci. Beta (complete): Streptococcus pyogenes, Staphylococcus aureus. Gamma (none): Enterococcus faecalis. Pearl: optochin separates pneumococcus from viridans.",
+ "chapter": "General microbiology",
+ "front": "Blood agar haemolysis: alpha, beta, gamma examples?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Robertson cooked meat medium, GasPak jar, anaerobic chamber. Methylene blue indicator turns colourless when anaerobic. Pearl: Clostridium tetani shows swarming growth and drumstick spores.",
+ "chapter": "General microbiology",
+ "front": "Anaerobic culture methods and indicator?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Ziehl-Neelsen: carbol fuchsin with heat, acid-alcohol decolouriser, methylene blue counterstain - acid-fast due to mycolic acid. Auramine-rhodamine fluorescent stain is more sensitive for screening. Pearl: Kinyoun is cold ZN method.",
+ "chapter": "General microbiology",
+ "front": "Stain for Mycobacterium: ZN stain principle and auramine?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Hanging drop shows true motility (darting in Vibrio, tumbling in Listeria). Semisolid agar shows diffuse growth away from stab line. Pearl: Brownian movement is not true motility.",
+ "chapter": "General microbiology",
+ "front": "Motility tests: hanging drop vs semisolid agar?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Exotoxin: Gram-positive and negative, protein, heat labile, highly potent, toxoid possible. Endotoxin: Gram-negative LPS, heat stable, fever/shock, no toxoid. Pearl: tetanus/diphtheria toxins are exotoxins.",
+ "chapter": "General microbiology",
+ "front": "Exotoxin vs endotoxin: source, nature, heat stability?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Inactivated exotoxin retaining antigenicity: tetanus toxoid, diphtheria toxoid (in DPT). Pearl: toxoid induces antitoxin antibodies, not antibacterial immunity alone.",
+ "chapter": "General microbiology",
+ "front": "Toxoid vaccines examples and principle?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Transformation: uptake of free DNA (pneumococcus Griffith). Transduction: bacteriophage transfers DNA. Conjugation: direct contact via sex pilus, plasmid transfer. Pearl: conjugation spreads antibiotic resistance fastest.",
+ "chapter": "General microbiology",
+ "front": "Bacterial genetics: transformation, transduction, conjugation?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Plasmid: extrachromosomal DNA, R plasmid carries resistance. Transposon: jumping gene moves between DNA molecules. Integron: captures gene cassettes. Pearl: ESBL and carbapenemase genes often plasmid-borne.",
+ "chapter": "General microbiology",
+ "front": "Plasmid vs transposon vs integron in resistance?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Cell wall: beta-lactams, vancomycin. Protein 30S: aminoglycosides, tetracyclines; 50S: macrolides, chloramphenicol, linezolid. DNA: fluoroquinolones, metronidazole. Folate: sulfonamides, trimethoprim. Pearl: bactericidal vs bacteriostatic depends on drug and dose.",
+ "chapter": "General microbiology",
+ "front": "Antibiotic mechanisms: cell wall, protein, DNA, folate?",
+ "subject": "Microbiology"
+},
+{
+ "back": "MRSA: mecA altered PBP2a. VRE: vanA altered D-Ala-D-Lac target. ESBL: beta-lactamase hydrolysing cephalosporins, inhibited by clavulanate. CRE: carbapenemase (NDM, KPC, OXA-48). Pearl: hand hygiene and isolation stop spread.",
+ "chapter": "General microbiology",
+ "front": "MRSA, VRE, ESBL, CRE: resistance mechanism one line each?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Kirby-Bauer: zone diameter on Mueller-Hinton agar, qualitative sensitive/resistant. MIC: lowest concentration inhibiting growth, quantitative. E-test: strip gives MIC value. Pearl: MIC guides dose in serious infection.",
+ "chapter": "General microbiology",
+ "front": "Kirby-Bauer disc diffusion vs MIC vs E-test?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Sterile: blood, CSF, pleural/peritoneal fluid, deep tissues. Colonised: skin, mouth, gut, vagina, upper respiratory tract. Pearl: Staphylococcus epidermidis is skin flora but causes line infection.",
+ "chapter": "General microbiology",
+ "front": "Normal flora: sites sterile vs colonised?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Infection by low-virulence organism in immunocompromised host: Candida, Aspergillus, Pneumocystis, Cryptococcus, CMV. Pearl: CD4 count predicts HIV opportunistic infections.",
+ "chapter": "General microbiology",
+ "front": "Opportunistic infection: definition and examples?",
+ "subject": "Microbiology"
+},
+{
+ "back": "I IgE anaphylaxis/asthma. II cytotoxic antibody: AIHA, Goodpasture, transfusion reaction. III immune complex: SLE, serum sickness, Arthus. IV T-cell delayed: Mantoux, contact dermatitis, graft rejection. Pearl: type IV has no antibody.",
+ "chapter": "General microbiology",
+ "front": "Hypersensitivity types I-IV with classic examples?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Classical: C1qrs, immune complexes. Alternative: C3, factor B/D. Lectin: MBL. C3 deficiency: recurrent pyogenic infections. C5-C9 deficiency: recurrent Neisseria. C1 inhibitor deficiency: hereditary angioedema. Pearl: C3b is main opsonin.",
+ "chapter": "General microbiology",
+ "front": "Complement pathways and deficiency clues?",
+ "subject": "Microbiology"
+},
+{
+ "back": "IgG: crosses placenta, secondary response, opsonisation. IgA: secretory mucosal. IgM: primary response, pentamer, best complement activator. IgE: allergy, parasites. IgD: B-cell receptor. Pearl: IgM in newborn suggests congenital infection.",
+ "chapter": "General microbiology",
+ "front": "Immunoglobulin classes: IgG, IgA, IgM, IgE, IgD pearls?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Live: BCG, OPV, MMR, yellow fever - strong immunity, avoid in immunocompromised/pregnancy. Killed: IPV, hepatitis A, rabies. Subunit/recombinant: hepatitis B, HPV. Pearl: live vaccines need cold chain carefully.",
+ "chapter": "General microbiology",
+ "front": "Live attenuated vs killed vs subunit vaccines?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Most vaccines 2-8C. OPV and measles/MMR freezer sensitive, store frozen at -20C at higher levels. BCG and diluents protect from light. Pearl: shake test detects freeze damage in adsorbed vaccines (DPT, hepatitis B).",
+ "chapter": "General microbiology",
+ "front": "Cold chain and vaccine storage temperature pearl?",
+ "subject": "Microbiology"
+},
+{
+ "back": "PCR detects nucleic acid, earliest and most sensitive, window period shortest. ELISA detects antigen/antibody. Culture is gold standard for many bacteria but slow. Pearl: HIV diagnosis uses 4th generation ELISA (p24 + antibody) then confirmatory algorithm.",
+ "chapter": "General microbiology",
+ "front": "ELISA vs PCR vs culture: sensitivity and window?",
+ "subject": "Microbiology"
+},
+{
+ "back": "BSL-1: non-pathogenic E. coli K12. BSL-2: most clinical labs, HIV, hepatitis. BSL-3: Mycobacterium tuberculosis, SARS-CoV-2 culture. BSL-4: Ebola, Marburg. Pearl: TB culture needs BSL-3 with negative pressure.",
+ "chapter": "General microbiology",
+ "front": "Biosafety levels BSL-1 to BSL-4 examples?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Yellow: anatomical, soiled, chemical waste - incineration. Red: contaminated recyclable plastic - autoclave/shred. White translucent: sharps - puncture proof. Blue: glassware, metallic implants. Pearl: never recap needles, use hub cutter.",
+ "chapter": "General microbiology",
+ "front": "Biomedical waste colour coding India: yellow, red, white, blue?",
+ "subject": "Microbiology"
+},
+{
+ "back": "Commonest: urinary tract infection (catheter associated). Also ventilator pneumonia, bloodstream line infection, surgical site. Prevention: hand hygiene, aseptic technique, early catheter/line removal, antibiotic stewardship. Pearl: hand hygiene is single most effective measure.",
+ "chapter": "General microbiology",
+ "front": "Hospital-acquired infection: commonest site, organism and prevention?",
+ "subject": "Microbiology"
 }
 ];
